@@ -1,0 +1,24 @@
+ninja_required_version = 1.3
+cxx = c++
+
+cflags = -pthread -B /home4/intern/zxshang4/anaconda3/envs/test/compiler_compat -Wno-unused-result -Wsign-compare -DNDEBUG -fwrapv -O3 -Wall -fPIC -O3 -isystem /home4/intern/zxshang4/anaconda3/envs/test/include -fPIC -O3 -isystem /home4/intern/zxshang4/anaconda3/envs/test/include -fPIC -I/home4/intern/zxshang4/anaconda3/envs/test/lib/python3.10/site-packages/torch_npu/include -I/home4/intern/zxshang4/anaconda3/envs/test/lib/python3.10/site-packages/torch/include -I/home4/intern/zxshang4/anaconda3/envs/test/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -I/home4/intern/zxshang4/anaconda3/envs/test/lib/python3.10/site-packages/torch/include/TH -I/home4/intern/zxshang4/anaconda3/envs/test/lib/python3.10/site-packages/torch/include/THC -I/home4/intern/zxshang4/anaconda3/envs/test/include/python3.10 -c
+post_cflags = -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=npu_quant -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++17
+cuda_dlink_post_cflags = 
+ldflags = 
+
+rule compile
+  command = $cxx -MMD -MF $out.d $cflags -c $in -o $out $post_cflags
+  depfile = $out.d
+  deps = gcc
+
+
+
+
+
+build /train28/bitbrain/permanent/zxshang4/codes/hif8/hif8_npu/quant/base/cusrc/build/temp.linux-aarch64-3.10/npu_quant.o: compile /train28/bitbrain/permanent/zxshang4/codes/hif8/hif8_npu/quant/base/cusrc/npu_quant.cpp
+
+
+
+
+
+

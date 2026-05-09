@@ -1,0 +1,4882 @@
+[
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Vof6Sc742FA_segment_41.mp4",
+        "cap": "",
+        "num_frames": 81,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/lDtxBwKQLPk_segment_16.mp4",
+        "cap": "",
+        "num_frames": 103,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/lDBzBR0wncU_segment_15.mp4",
+        "cap": "",
+        "num_frames": 127,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/40cLWFtx2JQ_segment_11.mp4",
+        "cap": "",
+        "num_frames": 117,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/k5Fma2ZtglA_segment_6.mp4",
+        "cap": "",
+        "num_frames": 139,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/k5NBJtW4wBE_segment_45.mp4",
+        "cap": "",
+        "num_frames": 402,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/k5T3HNxZRgY_segment_26.mp4",
+        "cap": "",
+        "num_frames": 97,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/52Xif5_F_-M_segment_15.mp4",
+        "cap": "",
+        "num_frames": 294,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/52Ly5DmDsvk_segment_67.mp4",
+        "cap": "",
+        "num_frames": 216,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VFG6ox59coE_segment_3.mp4",
+        "cap": "",
+        "num_frames": 159,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VEy3tHaSlnQ_segment_383.mp4",
+        "cap": "",
+        "num_frames": 64,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VFPVLUIhYhU_segment_7.mp4",
+        "cap": "",
+        "num_frames": 219,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VF71pyq9Iqo_segment_4.mp4",
+        "cap": "",
+        "num_frames": 528,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VFQhzhjnXgs_segment_8.mp4",
+        "cap": "",
+        "num_frames": 105,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VFZEdD4Zex8_segment_5.mp4",
+        "cap": "",
+        "num_frames": 147,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VFbYadm_mrw_segment_1.mp4",
+        "cap": "",
+        "num_frames": 77,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/er4OEVCBk6E_segment_0.mp4",
+        "cap": "",
+        "num_frames": 137,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/eqmPsB3P2-Q_segment_46.mp4",
+        "cap": "",
+        "num_frames": 66,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/epRgg_ueP6M_segment_2.mp4",
+        "cap": "",
+        "num_frames": 84,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pBLxvVi58Nw_segment_36.mp4",
+        "cap": "",
+        "num_frames": 91,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pBhD__Dc-jc_segment_12.mp4",
+        "cap": "",
+        "num_frames": 64,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/8LbSR5zu52Q_segment_0.mp4",
+        "cap": "",
+        "num_frames": 322,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Ap8R03CffZU_segment_47.mp4",
+        "cap": "",
+        "num_frames": 177,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/l_sKqEfIkuQ_segment_5.mp4",
+        "cap": "",
+        "num_frames": 681,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/XZ-SZXcyuFw_segment_12.mp4",
+        "cap": "",
+        "num_frames": 105,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/XYrChXbirqg_segment_96.mp4",
+        "cap": "",
+        "num_frames": 271,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/aQ6GYTLfLic_segment_247.mp4",
+        "cap": "",
+        "num_frames": 121,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/bFROI7tfbt0_segment_1.mp4",
+        "cap": "",
+        "num_frames": 123,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/hSrAB9a3TTA_segment_4.mp4",
+        "cap": "",
+        "num_frames": 464,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BceacnUfSL8_segment_0.mp4",
+        "cap": "",
+        "num_frames": 229,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bbf_th6-9TU_segment_4.mp4",
+        "cap": "",
+        "num_frames": 104,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bc6_EpKCez8_segment_19.mp4",
+        "cap": "",
+        "num_frames": 226,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BcfJjV0MpXY_segment_3.mp4",
+        "cap": "",
+        "num_frames": 74,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bbxr3-S69-w_segment_7.mp4",
+        "cap": "",
+        "num_frames": 147,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/ErL-HFmuL7o_segment_65.mp4",
+        "cap": "",
+        "num_frames": 138,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BnIrT18jYIw_segment_2.mp4",
+        "cap": "",
+        "num_frames": 111,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BnkX1EMAoR0_segment_19.mp4",
+        "cap": "",
+        "num_frames": 169,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bo0MToMZF1k_segment_1.mp4",
+        "cap": "",
+        "num_frames": 73,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BnCPogz78Ik_segment_10.mp4",
+        "cap": "",
+        "num_frames": 65,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/I_362pk_opg_segment_18.mp4",
+        "cap": "",
+        "num_frames": 185,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/IbNJTLCitDM_segment_42.mp4",
+        "cap": "",
+        "num_frames": 76,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/eJm9_MXaFmY_segment_0.mp4",
+        "cap": "",
+        "num_frames": 101,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D1s-cZbEBJc_segment_2.mp4",
+        "cap": "",
+        "num_frames": 235,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FsywAgJ42Ug_segment_5.mp4",
+        "cap": "",
+        "num_frames": 417,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Ku1-_MOzkTE_segment_8.mp4",
+        "cap": "",
+        "num_frames": 449,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/peizm3vJ-Do_segment_7.mp4",
+        "cap": "",
+        "num_frames": 241,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pitF26VwP24_segment_29.mp4",
+        "cap": "",
+        "num_frames": 175,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Gdja8fM3QSw_segment_11.mp4",
+        "cap": "",
+        "num_frames": 95,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/gr7OD73azSo_segment_17.mp4",
+        "cap": "",
+        "num_frames": 122,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wCi_dj3VfR4_segment_63.mp4",
+        "cap": "",
+        "num_frames": 113,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wCgkyyxaAoo_segment_335.mp4",
+        "cap": "",
+        "num_frames": 280,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wDVJy5cfRl4_segment_118.mp4",
+        "cap": "",
+        "num_frames": 329,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wCb9CwaCgjw_segment_2.mp4",
+        "cap": "",
+        "num_frames": 869,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wDdfGQbqqCo_segment_13.mp4",
+        "cap": "",
+        "num_frames": 97,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_yTUuWwyz_E_segment_11.mp4",
+        "cap": "",
+        "num_frames": 240,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/frWCdDJCCdA_segment_1.mp4",
+        "cap": "",
+        "num_frames": 246,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_UqbQ9xiM6Q_segment_11.mp4",
+        "cap": "",
+        "num_frames": 170,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_Uo2PA3UHK4_segment_5.mp4",
+        "cap": "",
+        "num_frames": 130,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/kYNq9-Pfesw_segment_195.mp4",
+        "cap": "",
+        "num_frames": 81,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/kYPhaOZv9rk_segment_85.mp4",
+        "cap": "",
+        "num_frames": 217,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/9LDVQYfeseo_segment_43.mp4",
+        "cap": "",
+        "num_frames": 81,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/9LCU7pbht_k_segment_5.mp4",
+        "cap": "",
+        "num_frames": 86,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VpEoQb3Fxl8_segment_35.mp4",
+        "cap": "",
+        "num_frames": 84,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Vos8imgZW4M_segment_0.mp4",
+        "cap": "",
+        "num_frames": 139,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/lDZepP22Ai4_segment_75.mp4",
+        "cap": "",
+        "num_frames": 111,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/419mibN54H8_segment_106.mp4",
+        "cap": "",
+        "num_frames": 75,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/40wSjzj4rtw_segment_2.mp4",
+        "cap": "",
+        "num_frames": 88,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qdtlMBWrxg8_segment_10.mp4",
+        "cap": "",
+        "num_frames": 446,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qeDJqPpa7yg_segment_4.mp4",
+        "cap": "",
+        "num_frames": 69,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qdmBXKrumk4_segment_4.mp4",
+        "cap": "",
+        "num_frames": 137,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qe1fOWDRypo_segment_25.mp4",
+        "cap": "",
+        "num_frames": 62,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/52M5sciGKw0_segment_1.mp4",
+        "cap": "",
+        "num_frames": 214,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/52UnmhfqsRo_segment_15.mp4",
+        "cap": "",
+        "num_frames": 66,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/52S84-w8lHY_segment_12.mp4",
+        "cap": "",
+        "num_frames": 66,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/52Y2Ye4n0FQ_segment_59.mp4",
+        "cap": "",
+        "num_frames": 68,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BQ8i_YCabXk_segment_1.mp4",
+        "cap": "",
+        "num_frames": 119,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BQBMQg2D6bg_segment_9.mp4",
+        "cap": "",
+        "num_frames": 169,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FO4v1IaE-LY_segment_83.mp4",
+        "cap": "",
+        "num_frames": 66,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FNw0tjDhG4w_segment_13.mp4",
+        "cap": "",
+        "num_frames": 248,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FOG1Fwu9FuA_segment_50.mp4",
+        "cap": "",
+        "num_frames": 264,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VEu3RmQUfAk_segment_75.mp4",
+        "cap": "",
+        "num_frames": 249,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VEy-7Q1RN_o_segment_4.mp4",
+        "cap": "",
+        "num_frames": 88,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/ephA8GWXxj0_segment_46.mp4",
+        "cap": "",
+        "num_frames": 67,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/epKnXZlTMmc_segment_13.mp4",
+        "cap": "",
+        "num_frames": 86,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3uQ8ipVFpTc_segment_10.mp4",
+        "cap": "",
+        "num_frames": 82,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pB2K30WpbBU_segment_29.mp4",
+        "cap": "",
+        "num_frames": 144,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/8TuJ6dY5y4I_segment_10.mp4",
+        "cap": "",
+        "num_frames": 286,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/XYsWeKDC8YA_segment_10.mp4",
+        "cap": "",
+        "num_frames": 520,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/bFXKCYE5bNk_segment_36.mp4",
+        "cap": "",
+        "num_frames": 120,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BcZGwyLhF1k_segment_37.mp4",
+        "cap": "",
+        "num_frames": 431,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BcsnqOnx8_k_segment_2.mp4",
+        "cap": "",
+        "num_frames": 501,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Ds7QNDZCvlQ_segment_13.mp4",
+        "cap": "",
+        "num_frames": 89,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/DrsTrL1qt0c_segment_6.mp4",
+        "cap": "",
+        "num_frames": 240,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/DEI_2LNtsyM_segment_11.mp4",
+        "cap": "",
+        "num_frames": 424,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/JCHOyimTP_o_segment_16.mp4",
+        "cap": "",
+        "num_frames": 152,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bnwgw6nCEHU_segment_105.mp4",
+        "cap": "",
+        "num_frames": 354,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BnI0OMAV2vY_segment_18.mp4",
+        "cap": "",
+        "num_frames": 143,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/IZd_kxSKXxs_segment_20.mp4",
+        "cap": "",
+        "num_frames": 79,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/WNQ3dLHuZj4_segment_102.mp4",
+        "cap": "",
+        "num_frames": 84,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/WNQ3dLHuZj4_segment_34.mp4",
+        "cap": "",
+        "num_frames": 161,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/WN_6tUQALjY_segment_17.mp4",
+        "cap": "",
+        "num_frames": 64,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/WNW1qzf4qbk_segment_3.mp4",
+        "cap": "",
+        "num_frames": 460,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/WN_Uge4GeYY_segment_21.mp4",
+        "cap": "",
+        "num_frames": 1279,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/WNoifDk1IL4_segment_17.mp4",
+        "cap": "",
+        "num_frames": 69,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/nXI5Orl2y5w_segment_2.mp4",
+        "cap": "",
+        "num_frames": 107,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KqBUanSUiZc_segment_267.mp4",
+        "cap": "",
+        "num_frames": 73,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Kpu2jUF8hpw_segment_55.mp4",
+        "cap": "",
+        "num_frames": 431,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Kq4Oh33tJpI_segment_58.mp4",
+        "cap": "",
+        "num_frames": 254,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KqOo78SWcBA_segment_38.mp4",
+        "cap": "",
+        "num_frames": 99,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/L2A-zqaXJ3I_segment_27.mp4",
+        "cap": "",
+        "num_frames": 264,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/L2WjZeAo1DI_segment_84.mp4",
+        "cap": "",
+        "num_frames": 127,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/L2HsxaJV7UM_segment_35.mp4",
+        "cap": "",
+        "num_frames": 65,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/eJl9MSP4gwk_segment_7.mp4",
+        "cap": "",
+        "num_frames": 144,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/jn2qYLahFFU_segment_0.mp4",
+        "cap": "",
+        "num_frames": 240,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/jnMvCaO3_hI_segment_3.mp4",
+        "cap": "",
+        "num_frames": 66,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qKa2PCr5Bvw_segment_0.mp4",
+        "cap": "",
+        "num_frames": 69,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D0zwmgPWBd0_segment_6.mp4",
+        "cap": "",
+        "num_frames": 356,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D1TdS71N6tY_segment_5.mp4",
+        "cap": "",
+        "num_frames": 124,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FtCMwkqhLEg_segment_4.mp4",
+        "cap": "",
+        "num_frames": 326,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KtLqRLPR_GU_segment_39.mp4",
+        "cap": "",
+        "num_frames": 195,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wD3-NGxCCxQ_segment_21.mp4",
+        "cap": "",
+        "num_frames": 70,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wDhqnB2wNtA_segment_30.mp4",
+        "cap": "",
+        "num_frames": 175,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wDHXOgA4FOs_segment_5.mp4",
+        "cap": "",
+        "num_frames": 89,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_yD-X84B-1s_segment_17.mp4",
+        "cap": "",
+        "num_frames": 516,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_ySFcSgmo-Q_segment_35.mp4",
+        "cap": "",
+        "num_frames": 89,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/23_OVVCrZx8_segment_17.mp4",
+        "cap": "",
+        "num_frames": 68,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/kYOlZRIuEh0_segment_111.mp4",
+        "cap": "",
+        "num_frames": 162,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/lDU_VLbnn4A_segment_13.mp4",
+        "cap": "",
+        "num_frames": 82,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/40WE-guSrrc_segment_17.mp4",
+        "cap": "",
+        "num_frames": 106,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/40PM1EgXrbQ_segment_9.mp4",
+        "cap": "",
+        "num_frames": 120,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/40iuube0LcQ_segment_8.mp4",
+        "cap": "",
+        "num_frames": 361,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qdqqVYwUJ6c_segment_39.mp4",
+        "cap": "",
+        "num_frames": 81,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Uu-l6RBxPQc_segment_20.mp4",
+        "cap": "",
+        "num_frames": 193,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/k5WaJhK37k0_segment_4.mp4",
+        "cap": "",
+        "num_frames": 238,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/k5ldfG19-2M_segment_46.mp4",
+        "cap": "",
+        "num_frames": 63,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/k55SIvRL7xo_segment_30.mp4",
+        "cap": "",
+        "num_frames": 233,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/tyw5Rcwd2Qc_segment_22.mp4",
+        "cap": "",
+        "num_frames": 400,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/52R3EE87PjI_segment_22.mp4",
+        "cap": "",
+        "num_frames": 377,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/52VrU4-v8ZU_segment_117.mp4",
+        "cap": "",
+        "num_frames": 74,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/52ZGHhW17eE_segment_1.mp4",
+        "cap": "",
+        "num_frames": 80,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/52M1xukVGfc_segment_45.mp4",
+        "cap": "",
+        "num_frames": 443,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BQCFsJAHTSo_segment_4.mp4",
+        "cap": "",
+        "num_frames": 315,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BQ5GaHyBXLc_segment_13.mp4",
+        "cap": "",
+        "num_frames": 492,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BQNGTfonBTg_segment_54.mp4",
+        "cap": "",
+        "num_frames": 83,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FOKcR2ITtiM_segment_6.mp4",
+        "cap": "",
+        "num_frames": 432,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FONh2-jiHOY_segment_9.mp4",
+        "cap": "",
+        "num_frames": 122,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VEnDvbeIwN4_segment_33.mp4",
+        "cap": "",
+        "num_frames": 185,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/er1G-WVLL1U_segment_39.mp4",
+        "cap": "",
+        "num_frames": 199,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/epdQyITBah8_segment_29.mp4",
+        "cap": "",
+        "num_frames": 82,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/baWwj7GBV38_segment_1.mp4",
+        "cap": "",
+        "num_frames": 65,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/baYsTAvsOeE_segment_4.mp4",
+        "cap": "",
+        "num_frames": 141,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3uCGhAG4_LM_segment_7.mp4",
+        "cap": "",
+        "num_frames": 136,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pBudxreBUEc_segment_0.mp4",
+        "cap": "",
+        "num_frames": 180,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pB26OspX4us_segment_6.mp4",
+        "cap": "",
+        "num_frames": 291,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pBZC7_cPmbU_segment_8.mp4",
+        "cap": "",
+        "num_frames": 192,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pBB18xLhk-U_segment_29.mp4",
+        "cap": "",
+        "num_frames": 318,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/8Lhgruor0Z0_segment_20.mp4",
+        "cap": "",
+        "num_frames": 311,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Ap75faGB-FU_segment_19.mp4",
+        "cap": "",
+        "num_frames": 572,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/l_EheJ9GkyU_segment_30.mp4",
+        "cap": "",
+        "num_frames": 151,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/XZ8NQm7hQTs_segment_34.mp4",
+        "cap": "",
+        "num_frames": 62,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qX_zsnCbWd4_segment_8.mp4",
+        "cap": "",
+        "num_frames": 415,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3xymhAtsy2A_segment_46.mp4",
+        "cap": "",
+        "num_frames": 161,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3y75zBl37f8_segment_90.mp4",
+        "cap": "",
+        "num_frames": 106,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bbh6HpXr3RQ_segment_12.mp4",
+        "cap": "",
+        "num_frames": 206,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bc_MvJTUxoQ_segment_3.mp4",
+        "cap": "",
+        "num_frames": 152,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Ds-saSoYCsg_segment_38.mp4",
+        "cap": "",
+        "num_frames": 267,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/ErI6n2BiBLw_segment_28.mp4",
+        "cap": "",
+        "num_frames": 132,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/ErBrnyvy60Y_segment_5.mp4",
+        "cap": "",
+        "num_frames": 73,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/EqkdEL2U0e4_segment_4.mp4",
+        "cap": "",
+        "num_frames": 121,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/JCHy24CvLTM_segment_2.mp4",
+        "cap": "",
+        "num_frames": 139,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/1Q6izM66XdQ_segment_1.mp4",
+        "cap": "",
+        "num_frames": 664,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BnkX1EMAoR0_segment_161.mp4",
+        "cap": "",
+        "num_frames": 140,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BnDICO8J2KA_segment_4.mp4",
+        "cap": "",
+        "num_frames": 106,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/IbDjCfp9S_Y_segment_182.mp4",
+        "cap": "",
+        "num_frames": 85,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/IbIri1-VC0w_segment_10.mp4",
+        "cap": "",
+        "num_frames": 112,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/WOA2pB_Ss2M_segment_8.mp4",
+        "cap": "",
+        "num_frames": 66,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/naia0r4unwQ_segment_2.mp4",
+        "cap": "",
+        "num_frames": 241,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Kq4Oh33tJpI_segment_34.mp4",
+        "cap": "",
+        "num_frames": 552,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KqMBJ5gVQp0_segment_17.mp4",
+        "cap": "",
+        "num_frames": 181,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/L2BEw_pECpk_segment_8.mp4",
+        "cap": "",
+        "num_frames": 231,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/L2WVScjVemM_segment_15.mp4",
+        "cap": "",
+        "num_frames": 305,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D0v_gW0KAow_segment_1.mp4",
+        "cap": "",
+        "num_frames": 129,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D1KCubP6_cA_segment_3.mp4",
+        "cap": "",
+        "num_frames": 89,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Ktvm7Wh4zew_segment_3.mp4",
+        "cap": "",
+        "num_frames": 65,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KtXmuVAypn8_segment_6.mp4",
+        "cap": "",
+        "num_frames": 481,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KtuzOe2dxBw_segment_13.mp4",
+        "cap": "",
+        "num_frames": 101,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/gqx9tVQD6nI_segment_10.mp4",
+        "cap": "",
+        "num_frames": 496,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/grBWg-niOsA_segment_37.mp4",
+        "cap": "",
+        "num_frames": 335,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wDXNmJg4LdU_segment_68.mp4",
+        "cap": "",
+        "num_frames": 200,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_xiyggWNrik_segment_25.mp4",
+        "cap": "",
+        "num_frames": 417,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/fsKI9J8gRLQ_segment_1.mp4",
+        "cap": "",
+        "num_frames": 142,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/fqbUHKyIqHQ_segment_13.mp4",
+        "cap": "",
+        "num_frames": 140,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_UWbfUyDkWU_segment_23.mp4",
+        "cap": "",
+        "num_frames": 320,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/9MBib7RiBrA_segment_4.mp4",
+        "cap": "",
+        "num_frames": 144,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/9LsJ1JDVNow_segment_46.mp4",
+        "cap": "",
+        "num_frames": 474,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/H4gklHxpzFI_segment_12.mp4",
+        "cap": "",
+        "num_frames": 74,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/H4iiBTPDNfM_segment_20.mp4",
+        "cap": "",
+        "num_frames": 508,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/lDnzJJjMuVo_segment_127.mp4",
+        "cap": "",
+        "num_frames": 77,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/lDnzJJjMuVo_segment_84.mp4",
+        "cap": "",
+        "num_frames": 97,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/lEJ2UQ0l6PA_segment_20.mp4",
+        "cap": "",
+        "num_frames": 301,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/40UmmVa0uI0_segment_22.mp4",
+        "cap": "",
+        "num_frames": 581,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/41jJS_uPSH0_segment_31.mp4",
+        "cap": "",
+        "num_frames": 209,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qdaZkxSJlpo_segment_30.mp4",
+        "cap": "",
+        "num_frames": 131,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qdaZkxSJlpo_segment_32.mp4",
+        "cap": "",
+        "num_frames": 198,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qdSRvSvsoQU_segment_60.mp4",
+        "cap": "",
+        "num_frames": 63,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qeLaiORGp18_segment_12.mp4",
+        "cap": "",
+        "num_frames": 151,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Utx_PAv4D88_segment_57.mp4",
+        "cap": "",
+        "num_frames": 87,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/nKcUrUkqhZU_segment_22.mp4",
+        "cap": "",
+        "num_frames": 471,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/nKjcewrTuKU_segment_7.mp4",
+        "cap": "",
+        "num_frames": 150,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/tz9u-oX4CWE_segment_69.mp4",
+        "cap": "",
+        "num_frames": 419,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FOF1q-MA6cs_segment_3.mp4",
+        "cap": "",
+        "num_frames": 112,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FOMgYccO9WA_segment_29.mp4",
+        "cap": "",
+        "num_frames": 170,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VFrtsIDo2mE_segment_15.mp4",
+        "cap": "",
+        "num_frames": 81,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VEppQi6jLa0_segment_27.mp4",
+        "cap": "",
+        "num_frames": 200,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VFmfyb9GhK0_segment_1.mp4",
+        "cap": "",
+        "num_frames": 600,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VFh7RYvuvYM_segment_4.mp4",
+        "cap": "",
+        "num_frames": 200,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VEy-7Q1RN_o_segment_12.mp4",
+        "cap": "",
+        "num_frames": 66,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/eqdUvQpVlDM_segment_2.mp4",
+        "cap": "",
+        "num_frames": 320,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/epjD_cn0yKg_segment_7.mp4",
+        "cap": "",
+        "num_frames": 73,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/eqymKA9nTp4_segment_50.mp4",
+        "cap": "",
+        "num_frames": 199,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/babaYreu8vk_segment_48.mp4",
+        "cap": "",
+        "num_frames": 395,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3tyHfqFG99k_segment_1.mp4",
+        "cap": "",
+        "num_frames": 958,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pBrEGe-TpA8_segment_6.mp4",
+        "cap": "",
+        "num_frames": 355,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/8U49gsRQg7M_segment_6.mp4",
+        "cap": "",
+        "num_frames": 80,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/XYrChXbirqg_segment_68.mp4",
+        "cap": "",
+        "num_frames": 243,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/bFeBTWGh5N8_segment_23.mp4",
+        "cap": "",
+        "num_frames": 64,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/hSpi9w-OT9A_segment_8.mp4",
+        "cap": "",
+        "num_frames": 130,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3y3Dwk7k7n4_segment_4.mp4",
+        "cap": "",
+        "num_frames": 346,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3y3Dwk7k7n4_segment_47.mp4",
+        "cap": "",
+        "num_frames": 137,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/ErL-HFmuL7o_segment_30.mp4",
+        "cap": "",
+        "num_frames": 157,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/ErPV5Kps6cs_segment_8.mp4",
+        "cap": "",
+        "num_frames": 69,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Eqnu3spT2qU_segment_12.mp4",
+        "cap": "",
+        "num_frames": 129,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/1QRpEPP0fKY_segment_10.mp4",
+        "cap": "",
+        "num_frames": 262,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BnkX1EMAoR0_segment_78.mp4",
+        "cap": "",
+        "num_frames": 72,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/IbOGqKGe_z0_segment_18.mp4",
+        "cap": "",
+        "num_frames": 411,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/IZp7bSzIV60_segment_1.mp4",
+        "cap": "",
+        "num_frames": 512,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/WNOZWLPxTiM_segment_47.mp4",
+        "cap": "",
+        "num_frames": 88,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/nafxhxTt8mw_segment_10.mp4",
+        "cap": "",
+        "num_frames": 71,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KqMuXPze6Wc_segment_9.mp4",
+        "cap": "",
+        "num_frames": 65,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/L29oY9R3KIg_segment_10.mp4",
+        "cap": "",
+        "num_frames": 119,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pJw6-5CVJ-Q_segment_5.mp4",
+        "cap": "",
+        "num_frames": 163,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pJvwyFWp34E_segment_0.mp4",
+        "cap": "",
+        "num_frames": 201,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D20KKQZqZXU_segment_12.mp4",
+        "cap": "",
+        "num_frames": 91,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FtI2Qt0ZqJU_segment_4.mp4",
+        "cap": "",
+        "num_frames": 109,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FtNWzlfEQgY_segment_8.mp4",
+        "cap": "",
+        "num_frames": 77,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KuDu41-j4ng_segment_2.mp4",
+        "cap": "",
+        "num_frames": 445,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/gr6VgP0qEPI_segment_13.mp4",
+        "cap": "",
+        "num_frames": 125,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/O8FmDS0FKR0_segment_21.mp4",
+        "cap": "",
+        "num_frames": 72,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/O8BcNxuRjwo_segment_19.mp4",
+        "cap": "",
+        "num_frames": 142,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_xlFua-rZFY_segment_33.mp4",
+        "cap": "",
+        "num_frames": 709,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/frwLp7hJOVQ_segment_16.mp4",
+        "cap": "",
+        "num_frames": 216,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/fs3uPShElpI_segment_5.mp4",
+        "cap": "",
+        "num_frames": 516,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/9M3IodnUTv8_segment_11.mp4",
+        "cap": "",
+        "num_frames": 149,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VoeL9TRgrH8_segment_42.mp4",
+        "cap": "",
+        "num_frames": 68,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/419mibN54H8_segment_60.mp4",
+        "cap": "",
+        "num_frames": 146,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/41Ib0PzjY9c_segment_62.mp4",
+        "cap": "",
+        "num_frames": 88,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/41Q20-HLaIQ_segment_68.mp4",
+        "cap": "",
+        "num_frames": 187,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/40OvpbALZ6I_segment_0.mp4",
+        "cap": "",
+        "num_frames": 428,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qdhHd-K7CDg_segment_53.mp4",
+        "cap": "",
+        "num_frames": 155,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qe1fOWDRypo_segment_212.mp4",
+        "cap": "",
+        "num_frames": 434,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/k5bW6Md6EHI_segment_394.mp4",
+        "cap": "",
+        "num_frames": 135,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/52M5sciGKw0_segment_18.mp4",
+        "cap": "",
+        "num_frames": 226,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FNr2SvPwzyc_segment_53.mp4",
+        "cap": "",
+        "num_frames": 355,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FOG1Fwu9FuA_segment_39.mp4",
+        "cap": "",
+        "num_frames": 400,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VF4glaZLCzU_segment_59.mp4",
+        "cap": "",
+        "num_frames": 117,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/eqfWu8Hui-c_segment_14.mp4",
+        "cap": "",
+        "num_frames": 118,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/epTQSGSgro0_segment_73.mp4",
+        "cap": "",
+        "num_frames": 69,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3u6Ij6YB9A0_segment_17.mp4",
+        "cap": "",
+        "num_frames": 172,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3uHAZ-oSH4E_segment_33.mp4",
+        "cap": "",
+        "num_frames": 95,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3u2iW6Moafc_segment_4.mp4",
+        "cap": "",
+        "num_frames": 77,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3uBu2JPTMTI_segment_20.mp4",
+        "cap": "",
+        "num_frames": 67,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pBe6xEPi42k_segment_66.mp4",
+        "cap": "",
+        "num_frames": 126,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/5Byi8OEizYI_segment_0.mp4",
+        "cap": "",
+        "num_frames": 805,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/8LpYzE8ywwM_segment_1.mp4",
+        "cap": "",
+        "num_frames": 113,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/AotwaOfqt8U_segment_21.mp4",
+        "cap": "",
+        "num_frames": 186,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/ikgSvXASU1c_segment_0.mp4",
+        "cap": "",
+        "num_frames": 373,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/XZ3Oj2tPx90_segment_12.mp4",
+        "cap": "",
+        "num_frames": 96,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/bFOy-EI4wnM_segment_10.mp4",
+        "cap": "",
+        "num_frames": 98,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/bFQm7YPbFxk_segment_10.mp4",
+        "cap": "",
+        "num_frames": 144,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BceqiEFvLjU_segment_0.mp4",
+        "cap": "",
+        "num_frames": 202,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/DEBK6rMP0Y0_segment_0.mp4",
+        "cap": "",
+        "num_frames": 71,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/1QHCGGCqMQU_segment_13.mp4",
+        "cap": "",
+        "num_frames": 412,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/1QFMZKrwEBk_segment_10.mp4",
+        "cap": "",
+        "num_frames": 64,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bo8QkpXWouo_segment_3.mp4",
+        "cap": "",
+        "num_frames": 65,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BnPyjC9eBaQ_segment_49.mp4",
+        "cap": "",
+        "num_frames": 128,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bnz3cq8nglk_segment_2.mp4",
+        "cap": "",
+        "num_frames": 153,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/IZgObgov5EQ_segment_11.mp4",
+        "cap": "",
+        "num_frames": 465,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/IZuYhwozw9Y_segment_34.mp4",
+        "cap": "",
+        "num_frames": 365,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/IZuJKfiU7YU_segment_14.mp4",
+        "cap": "",
+        "num_frames": 61,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/JSOcRgxBl0M_segment_26.mp4",
+        "cap": "",
+        "num_frames": 145,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KpjVACzT3wg_segment_22.mp4",
+        "cap": "",
+        "num_frames": 93,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/L2dMZBkzjz8_segment_11.mp4",
+        "cap": "",
+        "num_frames": 71,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/L2ZD2_8JFsQ_segment_6.mp4",
+        "cap": "",
+        "num_frames": 251,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D1YwYkUSOLg_segment_4.mp4",
+        "cap": "",
+        "num_frames": 78,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KtmgQ2SlanA_segment_7.mp4",
+        "cap": "",
+        "num_frames": 360,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/GdR1UKpcDhw_segment_18.mp4",
+        "cap": "",
+        "num_frames": 80,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/GdxSyDfCG7Q_segment_20.mp4",
+        "cap": "",
+        "num_frames": 192,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/GeAZdp5sj9Q_segment_40.mp4",
+        "cap": "",
+        "num_frames": 256,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wCgkyyxaAoo_segment_377.mp4",
+        "cap": "",
+        "num_frames": 341,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wCd3JIILLnI_segment_25.mp4",
+        "cap": "",
+        "num_frames": 121,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wDhWYWqRN_A_segment_9.mp4",
+        "cap": "",
+        "num_frames": 529,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_y7RjdsI_tc_segment_9.mp4",
+        "cap": "",
+        "num_frames": 93,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_xUB3cH2gz4_segment_5.mp4",
+        "cap": "",
+        "num_frames": 82,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_xiyggWNrik_segment_16.mp4",
+        "cap": "",
+        "num_frames": 238,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/23ZiGwdLm08_segment_2.mp4",
+        "cap": "",
+        "num_frames": 499,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_UpY1mHS368_segment_2.mp4",
+        "cap": "",
+        "num_frames": 145,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/7WEcpLi7kB4_segment_8.mp4",
+        "cap": "",
+        "num_frames": 111,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/7WFgxpWJXQo_segment_103.mp4",
+        "cap": "",
+        "num_frames": 634,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/9LeN_oQ7dGw_segment_15.mp4",
+        "cap": "",
+        "num_frames": 100,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/9LeN_oQ7dGw_segment_87.mp4",
+        "cap": "",
+        "num_frames": 91,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/9LwgvXX2uCE_segment_7.mp4",
+        "cap": "",
+        "num_frames": 499,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/9LRUK2dSUsI_segment_0.mp4",
+        "cap": "",
+        "num_frames": 144,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VpIiBFJ1Hb0_segment_22.mp4",
+        "cap": "",
+        "num_frames": 1073,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/lDs8h7hf9OA_segment_38.mp4",
+        "cap": "",
+        "num_frames": 478,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/lDLvqVo9jPk_segment_11.mp4",
+        "cap": "",
+        "num_frames": 140,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/414jjDBRXE0_segment_11.mp4",
+        "cap": "",
+        "num_frames": 143,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qePMI8v1cgk_segment_4.mp4",
+        "cap": "",
+        "num_frames": 233,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qdKGBlnuwlI_segment_6.mp4",
+        "cap": "",
+        "num_frames": 377,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/k5acoPC6D1w_segment_24.mp4",
+        "cap": "",
+        "num_frames": 65,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/k5a0956ire8_segment_4.mp4",
+        "cap": "",
+        "num_frames": 169,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/nLC6lfyHNxQ_segment_29.mp4",
+        "cap": "",
+        "num_frames": 65,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VFGSpkmJXjQ_segment_17.mp4",
+        "cap": "",
+        "num_frames": 130,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/eqlyrYqjIYY_segment_3.mp4",
+        "cap": "",
+        "num_frames": 720,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/epdQyITBah8_segment_31.mp4",
+        "cap": "",
+        "num_frames": 440,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3uB9wsdTa7A_segment_0.mp4",
+        "cap": "",
+        "num_frames": 359,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pB2HoEv3l8Q_segment_23.mp4",
+        "cap": "",
+        "num_frames": 77,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/AozYNkTgvW0_segment_26.mp4",
+        "cap": "",
+        "num_frames": 64,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/ik1OCJLa850_segment_5.mp4",
+        "cap": "",
+        "num_frames": 121,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/ik9-8hWYs2Q_segment_22.mp4",
+        "cap": "",
+        "num_frames": 116,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Ly_e2pQJot8_segment_1.mp4",
+        "cap": "",
+        "num_frames": 88,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/XZ8NQm7hQTs_segment_87.mp4",
+        "cap": "",
+        "num_frames": 335,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/XYrChXbirqg_segment_85.mp4",
+        "cap": "",
+        "num_frames": 69,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/hSkCF4_ihTY_segment_15.mp4",
+        "cap": "",
+        "num_frames": 90,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3y9KjDB1Etc_segment_14.mp4",
+        "cap": "",
+        "num_frames": 81,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bc9dO_Naj_E_segment_9.mp4",
+        "cap": "",
+        "num_frames": 187,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bc_cGdTwgog_segment_1.mp4",
+        "cap": "",
+        "num_frames": 83,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Ds-saSoYCsg_segment_22.mp4",
+        "cap": "",
+        "num_frames": 350,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bnxmjjjlmv0_segment_4.mp4",
+        "cap": "",
+        "num_frames": 139,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BnkotMKVJSo_segment_22.mp4",
+        "cap": "",
+        "num_frames": 119,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BnI0OMAV2vY_segment_157.mp4",
+        "cap": "",
+        "num_frames": 143,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/IZuGZjvOZg8_segment_40.mp4",
+        "cap": "",
+        "num_frames": 199,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/WNofOVl7HJY_segment_30.mp4",
+        "cap": "",
+        "num_frames": 243,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Kq-Bbf1S3mg_segment_37.mp4",
+        "cap": "",
+        "num_frames": 65,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/L2EAn0bIVio_segment_24.mp4",
+        "cap": "",
+        "num_frames": 328,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/L2oCy5zdGBs_segment_1.mp4",
+        "cap": "",
+        "num_frames": 62,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pJubjW6U5Kc_segment_130.mp4",
+        "cap": "",
+        "num_frames": 101,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pJvwyFWp34E_segment_7.mp4",
+        "cap": "",
+        "num_frames": 302,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D0mYTDD3qW0_segment_21.mp4",
+        "cap": "",
+        "num_frames": 169,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D14ed6KyAYM_segment_6.mp4",
+        "cap": "",
+        "num_frames": 360,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D1J_NqmSh5A_segment_0.mp4",
+        "cap": "",
+        "num_frames": 481,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D1my5dHKWoM_segment_55.mp4",
+        "cap": "",
+        "num_frames": 185,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D0vt8hqW3Bg_segment_0.mp4",
+        "cap": "",
+        "num_frames": 167,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D1eoO-dLJdU_segment_18.mp4",
+        "cap": "",
+        "num_frames": 82,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Fsrcb3HlKyE_segment_0.mp4",
+        "cap": "",
+        "num_frames": 415,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FsYAO-9P2ww_segment_6.mp4",
+        "cap": "",
+        "num_frames": 158,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KtKNS89iiDA_segment_3.mp4",
+        "cap": "",
+        "num_frames": 353,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KtzFWOJMVTU_segment_2.mp4",
+        "cap": "",
+        "num_frames": 70,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/GdNCbDAWJU8_segment_11.mp4",
+        "cap": "",
+        "num_frames": 107,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/GdteQX1t_Dk_segment_12.mp4",
+        "cap": "",
+        "num_frames": 279,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wDd8qlsTRkk_segment_265.mp4",
+        "cap": "",
+        "num_frames": 106,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_xlFua-rZFY_segment_43.mp4",
+        "cap": "",
+        "num_frames": 121,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/fqV4_N80h_A_segment_34.mp4",
+        "cap": "",
+        "num_frames": 300,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/236VBCHLrao_segment_0.mp4",
+        "cap": "",
+        "num_frames": 232,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/kYPgoEK6iPo_segment_10.mp4",
+        "cap": "",
+        "num_frames": 240,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/lE3ScNyy6MY_segment_4.mp4",
+        "cap": "",
+        "num_frames": 62,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/4117enF4_Ds_segment_6.mp4",
+        "cap": "",
+        "num_frames": 596,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/40Uu2JdwwdY_segment_11.mp4",
+        "cap": "",
+        "num_frames": 428,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/40gTKDFHDbk_segment_8.mp4",
+        "cap": "",
+        "num_frames": 414,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/41f7vjAywj0_segment_71.mp4",
+        "cap": "",
+        "num_frames": 93,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Uu2vM5Hjshs_segment_83.mp4",
+        "cap": "",
+        "num_frames": 135,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/k5A-LvXhN-4_segment_24.mp4",
+        "cap": "",
+        "num_frames": 92,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/k5oL4QKb6Sk_segment_8.mp4",
+        "cap": "",
+        "num_frames": 87,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FO0f-lkvFU0_segment_9.mp4",
+        "cap": "",
+        "num_frames": 154,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VFrEmCU-WEs_segment_57.mp4",
+        "cap": "",
+        "num_frames": 70,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/epQxddBs7FQ_segment_21.mp4",
+        "cap": "",
+        "num_frames": 110,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/eqfKYZWTgGA_segment_14.mp4",
+        "cap": "",
+        "num_frames": 1440,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/q1u2LBJ6550_segment_12.mp4",
+        "cap": "",
+        "num_frames": 88,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pBBDTIEYWNY_segment_2.mp4",
+        "cap": "",
+        "num_frames": 318,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pBo2ngQNS2s_segment_11.mp4",
+        "cap": "",
+        "num_frames": 212,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/5BydrDtMEJY_segment_7.mp4",
+        "cap": "",
+        "num_frames": 64,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/ik47dPS8Z0U_segment_0.mp4",
+        "cap": "",
+        "num_frames": 82,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/XZ8NQm7hQTs_segment_40.mp4",
+        "cap": "",
+        "num_frames": 94,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/bFKzRJ3-JGw_segment_36.mp4",
+        "cap": "",
+        "num_frames": 264,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/bFlbol3V120_segment_3.mp4",
+        "cap": "",
+        "num_frames": 280,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/bFJCUTB-NBw_segment_42.mp4",
+        "cap": "",
+        "num_frames": 257,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/bFZU68gqayA_segment_88.mp4",
+        "cap": "",
+        "num_frames": 199,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qXbx70CszMg_segment_13.mp4",
+        "cap": "",
+        "num_frames": 122,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BcRXf-PLNtk_segment_40.mp4",
+        "cap": "",
+        "num_frames": 113,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BcUeUs72O7Q_segment_46.mp4",
+        "cap": "",
+        "num_frames": 70,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BckyrcymtUk_segment_91.mp4",
+        "cap": "",
+        "num_frames": 240,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BcLnlYig_2w_segment_14.mp4",
+        "cap": "",
+        "num_frames": 256,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Eqhnf4SjRqY_segment_21.mp4",
+        "cap": "",
+        "num_frames": 307,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/JCT0N3H9V98_segment_0.mp4",
+        "cap": "",
+        "num_frames": 1436,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bnwgw6nCEHU_segment_74.mp4",
+        "cap": "",
+        "num_frames": 150,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BoIL8uUd3aM_segment_22.mp4",
+        "cap": "",
+        "num_frames": 367,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BnI0OMAV2vY_segment_102.mp4",
+        "cap": "",
+        "num_frames": 165,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bo5vPMEc6v0_segment_10.mp4",
+        "cap": "",
+        "num_frames": 272,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/IbDjCfp9S_Y_segment_181.mp4",
+        "cap": "",
+        "num_frames": 69,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/IbDjCfp9S_Y_segment_183.mp4",
+        "cap": "",
+        "num_frames": 97,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/WNwGiR5uMZQ_segment_145.mp4",
+        "cap": "",
+        "num_frames": 156,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/WNKbLskTwvQ_segment_23.mp4",
+        "cap": "",
+        "num_frames": 816,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KprMPKn-Mho_segment_44.mp4",
+        "cap": "",
+        "num_frames": 135,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/jn5c4Jpo0kQ_segment_80.mp4",
+        "cap": "",
+        "num_frames": 112,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/jnC0adFyrqU_segment_20.mp4",
+        "cap": "",
+        "num_frames": 106,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D1MZjBp8L4U_segment_48.mp4",
+        "cap": "",
+        "num_frames": 98,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D1u-7k1b-ws_segment_2.mp4",
+        "cap": "",
+        "num_frames": 149,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FtVKlo-1XUY_segment_7.mp4",
+        "cap": "",
+        "num_frames": 67,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FsWysoVR6is_segment_17.mp4",
+        "cap": "",
+        "num_frames": 555,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FtGdc5_HfpA_segment_26.mp4",
+        "cap": "",
+        "num_frames": 81,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FtGdc5_HfpA_segment_29.mp4",
+        "cap": "",
+        "num_frames": 279,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Ktb87iEYfrU_segment_46.mp4",
+        "cap": "",
+        "num_frames": 65,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Ge5S2CEsKww_segment_41.mp4",
+        "cap": "",
+        "num_frames": 104,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wDFPCr8PKqw_segment_178.mp4",
+        "cap": "",
+        "num_frames": 224,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wDFPCr8PKqw_segment_62.mp4",
+        "cap": "",
+        "num_frames": 247,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wDP3YuV1BDE_segment_6.mp4",
+        "cap": "",
+        "num_frames": 240,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wDOdM1-V0b4_segment_19.mp4",
+        "cap": "",
+        "num_frames": 947,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_xWuwNFDio4_segment_1.mp4",
+        "cap": "",
+        "num_frames": 314,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_y7j6mF_PC4_segment_0.mp4",
+        "cap": "",
+        "num_frames": 138,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/fsMdey_itxI_segment_36.mp4",
+        "cap": "",
+        "num_frames": 408,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/fsI_Gs8EuWo_segment_20.mp4",
+        "cap": "",
+        "num_frames": 101,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/kYPhaOZv9rk_segment_4.mp4",
+        "cap": "",
+        "num_frames": 142,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/kYSGrzi9bSI_segment_7.mp4",
+        "cap": "",
+        "num_frames": 67,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/9M8FzipwYtk_segment_3.mp4",
+        "cap": "",
+        "num_frames": 88,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/9MHqpyN6iAk_segment_2.mp4",
+        "cap": "",
+        "num_frames": 401,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/H4i9v1Pz3a8_segment_3.mp4",
+        "cap": "",
+        "num_frames": 77,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/lDlxQGm8KyQ_segment_8.mp4",
+        "cap": "",
+        "num_frames": 420,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/lEDdyJDgebs_segment_32.mp4",
+        "cap": "",
+        "num_frames": 175,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qdSRvSvsoQU_segment_89.mp4",
+        "cap": "",
+        "num_frames": 68,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qe1fOWDRypo_segment_206.mp4",
+        "cap": "",
+        "num_frames": 128,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/qe1fOWDRypo_segment_296.mp4",
+        "cap": "",
+        "num_frames": 65,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Uu4T_zsgwWs_segment_1.mp4",
+        "cap": "",
+        "num_frames": 455,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Uu4HTzTZsQA_segment_34.mp4",
+        "cap": "",
+        "num_frames": 480,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/k5PpKrP2boI_segment_6.mp4",
+        "cap": "",
+        "num_frames": 178,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/52HS0Wv9xvM_segment_32.mp4",
+        "cap": "",
+        "num_frames": 152,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BQBMQg2D6bg_segment_3.mp4",
+        "cap": "",
+        "num_frames": 96,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FNqZfcSAmwU_segment_10.mp4",
+        "cap": "",
+        "num_frames": 132,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VEu3RmQUfAk_segment_72.mp4",
+        "cap": "",
+        "num_frames": 241,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VG3GVh7Tb0w_segment_4.mp4",
+        "cap": "",
+        "num_frames": 217,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VFmGrV-1YY0_segment_2.mp4",
+        "cap": "",
+        "num_frames": 161,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/VFA8M8_b-Kk_segment_55.mp4",
+        "cap": "",
+        "num_frames": 77,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/epb-NLilBaQ_segment_96.mp4",
+        "cap": "",
+        "num_frames": 137,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/eqfKYZWTgGA_segment_8.mp4",
+        "cap": "",
+        "num_frames": 716,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/epLj9wgG6_Q_segment_435.mp4",
+        "cap": "",
+        "num_frames": 290,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pyjSqbvS1S4_segment_4.mp4",
+        "cap": "",
+        "num_frames": 287,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3u9lW4FzqJE_segment_0.mp4",
+        "cap": "",
+        "num_frames": 443,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/8LmSn6hN5Bs_segment_63.mp4",
+        "cap": "",
+        "num_frames": 86,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Ap5hoCTkTUM_segment_3.mp4",
+        "cap": "",
+        "num_frames": 71,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/ik7KrSvPq4s_segment_54.mp4",
+        "cap": "",
+        "num_frames": 407,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/XYxu9jB_RuM_segment_14.mp4",
+        "cap": "",
+        "num_frames": 269,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/bFZkdKn4zo4_segment_25.mp4",
+        "cap": "",
+        "num_frames": 339,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/hSowUgt8Ck0_segment_44.mp4",
+        "cap": "",
+        "num_frames": 121,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/3y0_hyjEJec_segment_15.mp4",
+        "cap": "",
+        "num_frames": 128,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Bc9dO_Naj_E_segment_0.mp4",
+        "cap": "",
+        "num_frames": 124,
+        "fps": 50,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BcutSw2gOyg_segment_94.mp4",
+        "cap": "",
+        "num_frames": 169,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/BcutSw2gOyg_segment_99.mp4",
+        "cap": "",
+        "num_frames": 69,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/JC3iuGhT6-8_segment_1.mp4",
+        "cap": "",
+        "num_frames": 536,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/JCVBAm6wSo4_segment_4.mp4",
+        "cap": "",
+        "num_frames": 109,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/1QRpEPP0fKY_segment_64.mp4",
+        "cap": "",
+        "num_frames": 144,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/1QTbi1hortU_segment_1.mp4",
+        "cap": "",
+        "num_frames": 81,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/IbOGqKGe_z0_segment_9.mp4",
+        "cap": "",
+        "num_frames": 311,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/IbDjCfp9S_Y_segment_286.mp4",
+        "cap": "",
+        "num_frames": 89,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/WNofOVl7HJY_segment_34.mp4",
+        "cap": "",
+        "num_frames": 243,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/WOJMuBI2TQ0_segment_6.mp4",
+        "cap": "",
+        "num_frames": 626,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KqN8MUX7fn4_segment_13.mp4",
+        "cap": "",
+        "num_frames": 280,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/L2lIuZ2sxfg_segment_3.mp4",
+        "cap": "",
+        "num_frames": 436,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/L2RgLt49eZk_segment_99.mp4",
+        "cap": "",
+        "num_frames": 76,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/eJYHzOgeAxs_segment_7.mp4",
+        "cap": "",
+        "num_frames": 87,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pK229q4OrBs_segment_12.mp4",
+        "cap": "",
+        "num_frames": 75,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pK2Y_bdNo9M_segment_7.mp4",
+        "cap": "",
+        "num_frames": 228,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/D22QtrfAlUA_segment_0.mp4",
+        "cap": "",
+        "num_frames": 129,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Ft6hqvw05cY_segment_22.mp4",
+        "cap": "",
+        "num_frames": 227,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/FtMrH68RAmQ_segment_6.mp4",
+        "cap": "",
+        "num_frames": 443,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/KtXIQu5G2Xg_segment_0.mp4",
+        "cap": "",
+        "num_frames": 676,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Ku6ZeRENKNo_segment_8.mp4",
+        "cap": "",
+        "num_frames": 210,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/Ku-xWZQFG3c_segment_18.mp4",
+        "cap": "",
+        "num_frames": 81,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pett6Bfy85I_segment_5.mp4",
+        "cap": "",
+        "num_frames": 424,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/pf8I3-3dIqE_segment_10.mp4",
+        "cap": "",
+        "num_frames": 975,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/GdpWaMPIqgM_segment_8.mp4",
+        "cap": "",
+        "num_frames": 64,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wCgkyyxaAoo_segment_459.mp4",
+        "cap": "",
+        "num_frames": 113,
+        "fps": 25,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wDVakkEIyOs_segment_8.mp4",
+        "cap": "",
+        "num_frames": 96,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wD18yX7wCyk_segment_0.mp4",
+        "cap": "",
+        "num_frames": 628,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/wD0RPECHMBM_segment_33.mp4",
+        "cap": "",
+        "num_frames": 153,
+        "fps": 60,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_yf7QJFmTu0_segment_20.mp4",
+        "cap": "",
+        "num_frames": 133,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/fqY3Qy43XbM_segment_32.mp4",
+        "cap": "",
+        "num_frames": 143,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/frSiuRNbv_M_segment_12.mp4",
+        "cap": "",
+        "num_frames": 78,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_V7iru4Uf-8_segment_19.mp4",
+        "cap": "",
+        "num_frames": 160,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/9LkS2gHanlI_segment_12.mp4",
+        "cap": "",
+        "num_frames": 297,
+        "fps": 24,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    },
+    {
+        "path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/9Ls0kwuuLHo_segment_6.mp4",
+        "cap": "",
+        "num_frames": 105,
+        "fps": 30,
+        "resolution": {
+            "height": 720,
+            "width": 1280
+        }
+    }
+]

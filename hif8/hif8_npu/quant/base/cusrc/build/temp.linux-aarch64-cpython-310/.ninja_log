@@ -1,0 +1,4 @@
+# ninja log v7
+2	34923	1763345894442153201	/train28/bitbrain/permanent/zxshang4/codes/hif8/hif8_npu/quant/base/cusrc/build/temp.linux-aarch64-cpython-310/npu_quant.o	af05b6ea8db9e852
+1760	33670	1763346694186847739	/train28/bitbrain/permanent/zxshang4/codes/hif8/hif8_npu/quant/base/cusrc/build/temp.linux-aarch64-cpython-310/npu_quant.o	e9ed6d730b4692d1
+1809	31098	1763347739870603822	/train28/bitbrain/permanent/zxshang4/codes/hif8/hif8_npu/quant/base/cusrc/build/temp.linux-aarch64-cpython-310/npu_quant.o	af05b6ea8db9e852

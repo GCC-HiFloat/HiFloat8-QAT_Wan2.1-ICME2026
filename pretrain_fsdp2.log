@@ -1,0 +1,1168 @@
+ATB_HOME_PATH=/opt/lib_arm/Ascend/8.5.0_release/nnal/atb/latest/atb/cxx_abi_1
+TOOLCHAIN_HOME=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/toolkit
+ASCEND_TOOLKIT_HOME=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0
+PYTHONPATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/python/site-packages:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/opp/built-in/op_impl/ai_core/tbe::/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/bin/python:/train28/bitbrain/permanent/gblu2/version_release/wan2.1/decord/python:/train28/bitbrain/permanent/gblu2/version_release/wan2.1/decord/python:/train28/bitbrain/permanent/gblu2/version_release/wan2.1/decord/python:/train28/bitbrain/permanent/gblu2/version_release/wan2.1/decord/python
+ASCEND_OPP_PATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/opp
+LD_LIBRARY_PATH=/opt/lib_arm/Ascend/8.5.0_release/nnal/atb/latest/atb/cxx_abi_1/lib:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/tools/aml/lib64:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/tools/aml/lib64/plugin:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/lib64:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/lib64/plugin/opskernel:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/lib64/plugin/nnengine:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/opp/built-in/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64
+ASCEND_AICPU_PATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0
+PATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/bin:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/compiler/ccec_compiler/bin:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/tools/ccec_compiler/bin:/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/bin:/home3/bitbrain/gblu2/.local/node/bin:/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/bin:/home3/bitbrain/gblu2/miniforge3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/dls_cli_arm:/home3/bitbrain/gblu2/.local/bin:/home3/bitbrain/gblu2/bin
+ASCEND_HOME_PATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+W0430 15:03:27.873000 386986 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/run.py:766] 
+W0430 15:03:27.873000 386986 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/run.py:766] *****************************************
+W0430 15:03:27.873000 386986 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/run.py:766] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0430 15:03:27.873000 386986 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/run.py:766] *****************************************
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/contrib/transfer_to_npu.py:345: ImportWarning: 
+    *************************************************************************************************************
+    The torch.Tensor.cuda and torch.nn.Module.cuda are replaced with torch.Tensor.npu and torch.nn.Module.npu now..
+    The torch.cuda.DoubleTensor is replaced with torch.npu.FloatTensor cause the double type is not supported now..
+    The backend in torch.distributed.init_process_group set to hccl now..
+    The torch.cuda.* and torch.cuda.amp.* are replaced with torch.npu.* and torch.npu.amp.* now..
+    The device parameters have been replaced with npu in the function below:
+    torch.logspace, torch.randint, torch.hann_window, torch.rand, torch.full_like, torch.ones_like, torch.rand_like, torch.randperm, torch.arange, torch.frombuffer, torch.normal, torch._empty_per_channel_affine_quantized, torch.empty_strided, torch.empty_like, torch.scalar_tensor, torch.tril_indices, torch.bartlett_window, torch.ones, torch.sparse_coo_tensor, torch.randn, torch.kaiser_window, torch.tensor, torch.triu_indices, torch.as_tensor, torch.zeros, torch.randint_like, torch.full, torch.eye, torch._sparse_csr_tensor_unsafe, torch.empty, torch._sparse_coo_tensor_unsafe, torch.blackman_window, torch.zeros_like, torch.range, torch.sparse_csr_tensor, torch.randn_like, torch.from_file, torch._cudnn_init_dropout_state, torch._empty_affine_quantized, torch.linspace, torch.hamming_window, torch.empty_quantized, torch._pin_memory, torch.load, torch.set_default_device, torch.get_device_module, torch.sparse_compressed_tensor, torch.Tensor.new_empty, torch.Tensor.new_empty_strided, torch.Tensor.new_full, torch.Tensor.new_ones, torch.Tensor.new_tensor, torch.Tensor.new_zeros, torch.Tensor.to, torch.Tensor.pin_memory, torch.nn.Module.to, torch.nn.Module.to_empty
+    *************************************************************************************************************
+    
+  warnings.warn(msg, ImportWarning)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/contrib/transfer_to_npu.py:276: RuntimeWarning: torch.jit.script and torch.jit.script_method will be disabled by transfer_to_npu, which currently does not support them, if you need to enable them, please do not use transfer_to_npu.
+  warnings.warn(msg, RuntimeWarning)
+[Rank 5 | Local Rank 5] 2026-04-30 15:04:48,469 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+[Rank 2 | Local Rank 2] 2026-04-30 15:04:48,469 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+[Rank 3 | Local Rank 3] 2026-04-30 15:04:48,469 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+[Rank 7 | Local Rank 7] 2026-04-30 15:04:48,469 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+[Rank 4 | Local Rank 4] 2026-04-30 15:04:48,469 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+[Rank 1 | Local Rank 1] 2026-04-30 15:04:48,469 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+[Rank 0 | Local Rank 0] 2026-04-30 15:04:48,470 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+[Rank 6 | Local Rank 6] 2026-04-30 15:04:48,472 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+WARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/transformer attempts to traverse to an disallowed directory
+WARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/transformer attempts to traverse to an disallowed directoryWARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/transformer attempts to traverse to an disallowed directoryWARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/transformer attempts to traverse to an disallowed directoryWARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/transformer attempts to traverse to an disallowed directory
+WARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/transformer attempts to traverse to an disallowed directory
+
+
+WARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/transformer attempts to traverse to an disallowed directoryWARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/transformer attempts to traverse to an disallowed directory
+
+
+WARNING: [dataset_param.tokenizer_config.from_pretrained] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/tokenizer attempts to traverse to an disallowed directory
+WARNING: [dataset_param.tokenizer_config.from_pretrained] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/tokenizer attempts to traverse to an disallowed directory
+WARNING: [dataset_param.tokenizer_config.from_pretrained] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/tokenizer attempts to traverse to an disallowed directoryWARNING: [dataset_param.tokenizer_config.from_pretrained] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/tokenizer attempts to traverse to an disallowed directory
+
+WARNING: [dataset_param.tokenizer_config.from_pretrained] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/tokenizer attempts to traverse to an disallowed directory
+WARNING: [dataset_param.tokenizer_config.from_pretrained] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/tokenizer attempts to traverse to an disallowed directory
+WARNING: [dataset_param.tokenizer_config.from_pretrained] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/tokenizer attempts to traverse to an disallowed directory
+[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json
+[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json
+[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json
+[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json
+
+[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json
+
+[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json
+
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json
+
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json
+[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json
+
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+
+
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+
+[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json
+[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json[INFO] the original value of normalization is None, now changed as 40 which comes from model.json
+
+[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json
+
+
+[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json
+[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json
+[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json
+[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json
+[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json
+[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json
+WARNING: [dataset_param.tokenizer_config.from_pretrained] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/tokenizer attempts to traverse to an disallowed directory
+[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json
+[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json
+[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json
+using world size: 8, data-parallel size: 8, context-parallel size: 1, hierarchical context-parallel sizes: Nonetensor-model-parallel size: 1, encoder-tensor-model-parallel size: 0, pipeline-model-parallel size: 1, encoder-pipeline-model-parallel size: 0
+WARNING: overriding default arguments for vision_pretraining:False                        with vision_pretraining:False
+Number of virtual stages per pipeline stage: None
+using torch.float32 for parameters ...
+------------------------ arguments ------------------------
+WARNING: one_logger package is required to enable e2e metrics tracking. please go to https://confluence.nvidia.com/display/MLWFO/Package+Repositories for details to install it
+  account_for_embedding_in_pipeline_split ......... False
+  account_for_loss_in_pipeline_split .............. False
+  accumulate_allreduce_grads_in_fp32 .............. False
+  adam_beta1 ...................................... 0.9
+  adam_beta2 ...................................... 0.999
+  adam_eps ........................................ 1e-08
+  adaptive_cp_dynamic_attn_mask ................... False
+  adaptive_cp_manually_set_mask_list .............. False
+  adaptive_cp_only_reschedule ..................... False
+  adaptive_cp_without_coarse ...................... False
+  add_bias_linear ................................. True
+  add_position_embedding .......................... True
+  add_qkv_bias .................................... True
+  adlr_autoresume ................................. False
+  adlr_autoresume_interval ........................ 1000
+  ai_framework .................................... pytorch
+  alibi_diagonal_opposite ......................... False
+  alibi_fusion_attn_type .......................... None
+  align_grad_reduce ............................... True
+  align_param_gather .............................. False
+  allow_internal_format ........................... False
+  allow_tf32 ...................................... False
+  app_tag_run_name ................................ None
+  app_tag_run_version ............................. 0.0.0
+  apply_layernorm_1p .............................. False
+  apply_query_key_layer_scaling ................... False
+  apply_residual_connection_post_layernorm ........ False
+  apply_rope_fusion ............................... True
+  async_log_allreduce ............................. False
+  async_save ...................................... None
+  async_tensor_model_parallel_allreduce ........... True
+  attention_backend ............................... AttnBackend.auto
+  attention_dropout ............................... 0.1
+  attention_mask_on_cpu ........................... False
+  attention_mask_type ............................. general
+  attention_softmax_in_fp32 ....................... False
+  auto_detect_ckpt_format ......................... False
+  auto_settings ................................... False
+  auto_settings_log_level ......................... info
+  auto_settings_ranks ............................. 8
+  auto_settings_type .............................. white
+  auto_settings_work_dir .......................... /train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master
+  automated_pipeline .............................. False
+  automated_pipeline_perf ......................... False
+  balanced_moe_experts ............................ False
+  balanced_moe_hot_expert_num ..................... 3
+  barrier_with_L1_time ............................ True
+  bert_binary_head ................................ True
+  bert_embedder_type .............................. megatron
+  bert_load ....................................... None
+  bf16 ............................................ False
+  bias_dropout_fusion ............................. True
+  bias_gelu_fusion ................................ True
+  bias_swiglu_fusion .............................. True
+  biencoder_projection_dim ........................ 0
+  biencoder_shared_query_context_model ............ False
+  block_data_path ................................. None
+  calc_ft_timeouts ................................ False
+  calculate_per_sample_loss ....................... False
+  calculate_per_token_loss ........................ False
+  calculate_square_loss ........................... False
+  calculate_token_loss ............................ False
+  check_for_large_grads ........................... False
+  check_for_nan_in_loss_and_grad .................. True
+  check_for_spiky_loss ............................ False
+  check_weight_hash_across_dp_replicas_interval ... None
+  ckpt_assume_constant_structure .................. False
+  ckpt_convert_format ............................. None
+  ckpt_convert_save ............................... None
+  ckpt_convert_update_legacy_dist_opt_format ...... False
+  ckpt_format ..................................... torch_dcp
+  ckpt_fully_parallel_load ........................ False
+  ckpt_fully_parallel_save ........................ True
+  ckpt_fully_parallel_save_deprecated ............. False
+  ckpt_step ....................................... None
+  classes_fraction ................................ 1.0
+  clip_grad ....................................... 1.0
+  clone_scatter_output_in_embedding ............... True
+  coc_fused_kernel ................................ False
+  coc_mode ........................................ -1
+  coc_parallel_num ................................ 1
+  compress_dense .................................. disable
+  config_logger_dir ............................... 
+  consumed_train_samples .......................... 0
+  consumed_valid_samples .......................... 0
+  context_parallel_algo ........................... ulysses_cp_algo
+  context_parallel_cache_interval ................. 0
+  context_parallel_kv_cache_policy ................ None
+  context_parallel_size ........................... 1
+  cp_comm_type .................................... ['p2p']
+  cp_window_size .................................. 1
+  create_attention_mask_in_dataloader ............. False
+  cross_entropy_fusion_impl ....................... native
+  cross_entropy_loss_fusion ....................... False
+  cuda_graph_scope ................................ full
+  cuda_graph_warmup_steps ......................... 3
+  curr_forward_iteration .......................... 0
+  data_args_path .................................. None
+  data_balance_sorting_algo ....................... post_global_balancing_greedy_without_pad
+  data_cache_path ................................. None
+  data_parallel_random_init ....................... False
+  data_parallel_sharding_strategy ................. no_shard
+  data_parallel_size .............................. 8
+  data_path ....................................... None
+  data_per_class_fraction ......................... 1.0
+  data_sharding ................................... True
+  dataloader_type ................................. external
+  ddp_average_in_collective ....................... False
+  ddp_bucket_size ................................. None
+  ddp_num_buckets ................................. None
+  ddp_pad_buckets_for_high_nccl_busbw ............. False
+  decoder_first_pipeline_num_layers ............... None
+  decoder_last_pipeline_num_layers ................ None
+  decoder_num_layers .............................. None
+  decoder_seq_length .............................. None
+  decoupled_lr .................................... None
+  decoupled_min_lr ................................ None
+  decrease_batch_size_if_needed ................... False
+  defer_embedding_wgrad_compute ................... False
+  deprecated_use_mcore_models ..................... False
+  deterministic_mode .............................. False
+  dino_bottleneck_size ............................ 256
+  dino_freeze_last_layer .......................... 1
+  dino_head_hidden_size ........................... 2048
+  dino_local_crops_number ......................... 10
+  dino_local_img_size ............................. 96
+  dino_norm_last_layer ............................ False
+  dino_teacher_temp ............................... 0.07
+  dino_warmup_teacher_temp ........................ 0.04
+  dino_warmup_teacher_temp_epochs ................. 30
+  disable_bf16_reduced_precision_matmul ........... False
+  disable_gloo_group .............................. False
+  disable_straggler_on_startup .................... False
+  dist_ckpt_format_deprecated ..................... None
+  dist_ckpt_strictness ............................ assume_ok_unexpected
+  dist_train ...................................... False
+  distribute_saved_activations .................... False
+  distributed_backend ............................. nccl
+  distributed_timeout_minutes ..................... 20
+  downcast_to_bf16 ................................ False
+  dpo_beta ........................................ 0.1
+  dpo_label_smoothing ............................. 0.0
+  dpo_loss_type ................................... sigmoid
+  dualpipev_dw_detach ............................. False
+  dynamic_batch_buffer_size ....................... 200
+  ema_decay ....................................... 0.9999
+  embedding_path .................................. None
+  empty_unused_memory_level ....................... 0
+  enable_backward_overlap_ag_with_matmul .......... False
+  enable_cuda_graph ............................... False
+  enable_dummy_optimizer .......................... False
+  enable_expert_placement ......................... False
+  enable_fine_grained_expert_placement ............ False
+  enable_ft_package ............................... False
+  enable_gloo_process_groups ...................... True
+  enable_one_logger ............................... True
+  enable_overlap_ag_with_matmul ................... False
+  enable_overlap_matmul_with_rs ................... False
+  enable_recompute_layers_per_pp_rank ............. False
+  encoder_dp_balance .............................. False
+  encoder_num_layers .............................. 40
+  encoder_pipeline_model_parallel_size ............ 0
+  encoder_seq_length .............................. 3072
+  encoder_tensor_model_parallel_size .............. 0
+  end_weight_decay ................................ 0.01
+  eod_mask_loss ................................... False
+  error_injection_rate ............................ 0
+  error_injection_type ............................ transient_error
+  eval_interval ................................... 10000
+  eval_iters ...................................... 10
+  evidence_data_path .............................. None
+  exit_duration_in_mins ........................... None
+  exit_interval ................................... None
+  exit_on_missing_checkpoint ...................... False
+  exit_signal_handler ............................. False
+  exp_avg_dtype ................................... torch.float32
+  exp_avg_sq_dtype ................................ torch.float32
+  expert_model_parallel_size ...................... 1
+  expert_placement_freq ........................... 50
+  expert_tensor_parallel_size ..................... 1
+  external_cuda_graph ............................. False
+  ffn_hidden_size ................................. 20480
+  fill_neg_inf .................................... False
+  fine_grained_expert_placement_thre .............. 0.08
+  finetune ........................................ False
+  first_last_layers_bf16 .......................... False
+  flash_decode .................................... False
+  fp16 ............................................ False
+  fp16_lm_cross_entropy ........................... False
+  fp32_residual_connection ........................ False
+  fp8 ............................................. None
+  fp8_amax_compute_algo ........................... most_recent
+  fp8_amax_history_len ............................ 1
+  fp8_interval .................................... 1
+  fp8_margin ...................................... 0
+  fp8_param_gather ................................ False
+  fp8_recipe ...................................... delayed
+  fp8_wgrad ....................................... True
+  fsdp2_config_path ............................... examples/wan2.1/fsdp2_config.yaml
+  gemm_gradient_accumulation_fusion ............... False
+  global_batch_size ............................... 8
+  grad_reduce_in_bf16 ............................. False
+  gradient_accumulation_fusion .................... False
+  gradient_reduce_div_fusion ...................... True
+  group_query_attention ........................... False
+  hccl_ep_group_buffer_adaptive_factor ............ -1.0
+  hccl_group_buffer ............................... None
+  hccl_group_buffer_adaptive ...................... False
+  hccl_slice_size ................................. 10485760
+  head_lr_mult .................................... 1.0
+  hetero_encoder_mbs_scale ........................ 1
+  hetero_parallel ................................. False
+  heterogeneous_layers_config_encoded_json ........ None
+  heterogeneous_layers_config_path ................ None
+  hidden_dropout .................................. 0.1
+  hidden_size ..................................... 5120
+  hierarchical_context_parallel_sizes ............. None
+  hybrid_attention_ratio .......................... 0.0
+  hybrid_mlp_ratio ................................ 0.0
+  hybrid_override_pattern ......................... None
+  hysteresis ...................................... 2
+  ict_head_size ................................... None
+  ict_load ........................................ None
+  img_h ........................................... 224
+  img_w ........................................... 224
+  indexer_batch_size .............................. 128
+  indexer_log_interval ............................ 1000
+  inference_batch_times_seqlen_threshold .......... -1
+  inference_dynamic_batching ...................... False
+  inference_dynamic_batching_buffer_guaranteed_fraction  0.2
+  inference_dynamic_batching_buffer_overflow_factor  None
+  inference_dynamic_batching_buffer_size_gb ....... 40.0
+  inference_dynamic_batching_max_requests_override  None
+  inference_dynamic_batching_max_tokens_override .. None
+  inference_max_batch_size ........................ 8
+  inference_max_seq_length ........................ 2560
+  inference_rng_tracker ........................... False
+  init_method_std ................................. 0.02
+  init_method_xavier_uniform ...................... False
+  init_model_with_meta_device ..................... False
+  initial_loss_scale .............................. 4294967296
+  is_hybrid_model ................................. False
+  iter_per_epoch .................................. 1250
+  iterations_to_skip .............................. []
+  jit_compile ..................................... False
+  keep_fp8_transpose_cache_when_using_custom_fsdp . False
+  kv_channels ..................................... 128
+  kv_lora_rank .................................... 32
+  layerzero ....................................... False
+  layerzero_config ................................ None
+  lazy_mpu_init ................................... None
+  load ............................................ /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/transformer
+  load_base_model ................................. None
+  local_rank ...................................... 0
+  log_interval .................................... 1
+  log_loss_scale_to_tensorboard ................... True
+  log_memory_to_tensorboard ....................... False
+  log_num_zeros_in_grad ........................... False
+  log_params_norm ................................. False
+  log_progress .................................... False
+  log_straggler ................................... False
+  log_throughput .................................. False
+  log_timers_to_tensorboard ....................... False
+  log_tps ......................................... False
+  log_validation_ppl_to_tensorboard ............... False
+  log_world_size_to_tensorboard ................... False
+  logging_level ................................... None
+  lora_alpha ...................................... 16
+  lora_apply_modules .............................. ['all']
+  lora_dropout .................................... 0.0
+  lora_mixed_training ............................. False
+  lora_r .......................................... 8
+  lora_register_forward_hook ...................... ['word_embeddings', 'input_layernorm', 'final_layernorm']
+  lora_target_modules ............................. []
+  lora_target_parameters .......................... []
+  loss_scale ...................................... None
+  loss_scale_window ............................... 1000
+  lr .............................................. 1e-05
+  lr_decay_iters .................................. None
+  lr_decay_samples ................................ None
+  lr_decay_style .................................. constant
+  lr_mult ......................................... 1.0
+  lr_scale_modules ................................ []
+  lr_warmup_fraction .............................. None
+  lr_warmup_init .................................. 0.0
+  lr_warmup_iters ................................. 0
+  lr_warmup_samples ............................... 0
+  lr_wsd_decay_iters .............................. None
+  lr_wsd_decay_samples ............................ None
+  lr_wsd_decay_style .............................. exponential
+  main_grads_dtype ................................ torch.float32
+  main_params_dtype ............................... torch.float32
+  make_vocab_size_divisible_by .................... 128
+  mamba_head_dim .................................. 64
+  mamba_num_groups ................................ 8
+  mamba_state_dim ................................. 128
+  manual_gc ....................................... False
+  manual_gc_eval .................................. True
+  manual_gc_interval .............................. 0
+  mask_factor ..................................... 1.0
+  mask_prob ....................................... 0.15
+  mask_type ....................................... random
+  masked_softmax_fusion ........................... True
+  master_addr ..................................... 127.0.0.1
+  master_port ..................................... 29500
+  matched_adamw_rms ............................... 0.2
+  max_position_embeddings ......................... 3072
+  max_seq_len ..................................... 2048
+  max_tokens_to_oom ............................... 12000
+  mbs_data_balance_sorting_algo ................... post_mbs_balancing_greedy_without_pad
+  megatron_cp_in_bnsd ............................. False
+  memory_snapshot_path ............................ snapshot.pickle
+  merge_file ...................................... None
+  micro_batch_size ................................ 1
+  microbatch_group_size_per_vp_stage .............. None
+  min_loss_scale .................................. 1.0
+  min_lr .......................................... 1e-05
+  mm .............................................. <mindspeed_mm.configs.config.MMConfig object at 0x40012da4f490>
+  mm_data ......................................... ./examples/wan2.1/14b/t2v/feature_data.json
+  mm_model ........................................ ./examples/wan2.1/14b/t2v/pretrain_model_fsdp2.json
+  mm_tool ......................................... ./mindspeed_mm/tools/tools.json
+  mmap_bin_files .................................. True
+  mock_data ....................................... False
+  moe_allgather_overlap_comm ...................... False
+  moe_alltoall_overlap_comm ....................... False
+  moe_aux_loss_coeff .............................. 0.0
+  moe_enable_deepep ............................... False
+  moe_expert_capacity_factor ...................... None
+  moe_extended_tp ................................. False
+  moe_fb_overlap .................................. False
+  moe_ffn_hidden_size ............................. 20480
+  moe_grouped_gemm ................................ False
+  moe_input_jitter_eps ............................ None
+  moe_layer_freq .................................. 1
+  moe_layer_recompute ............................. False
+  moe_pad_expert_input_to_capacity ................ False
+  moe_per_layer_logging ........................... False
+  moe_permutation_async_comm ...................... False
+  moe_permute_fusion .............................. False
+  moe_router_bias_update_rate ..................... 0.001
+  moe_router_dtype ................................ None
+  moe_router_enable_expert_bias ................... False
+  moe_router_group_topk ........................... None
+  moe_router_load_balancing_type .................. aux_loss
+  moe_router_num_groups ........................... None
+  moe_router_pre_softmax .......................... False
+  moe_router_score_function ....................... softmax
+  moe_router_topk ................................. 2
+  moe_router_topk_scaling_factor .................. None
+  moe_shared_expert_intermediate_size ............. None
+  moe_shared_expert_overlap ....................... False
+  moe_token_dispatcher_type ....................... allgather
+  moe_token_drop_policy ........................... probs
+  moe_tp_extend_ep ................................ False
+  moe_unperm2_mem_optim_swap ...................... False
+  moe_use_legacy_grouped_gemm ..................... False
+  moe_use_upcycling ............................... False
+  moe_z_loss_coeff ................................ None
+  moe_zero_memory ................................. disable
+  moe_zero_memory_num_layers ...................... None
+  mrope_section ................................... None
+  mscale .......................................... 1.0
+  mscale_all_dim .................................. 1.0
+  mtp_loss_scaling_factor ......................... 0.1
+  mtp_num_layers .................................. None
+  multi_head_latent_attention ..................... False
+  multi_latent_attention .......................... False
+  muon_momentum ................................... 0.95
+  n_shared_experts ................................ None
+  nccl_communicator_config_path ................... None
+  next_tockens .................................... 0
+  nnodes .......................................... 1
+  no_load_optim ................................... True
+  no_load_rng ..................................... True
+  no_persist_layer_norm ........................... False
+  no_save_optim ................................... True
+  no_save_rng ..................................... True
+  node_rank ....................................... 0
+  non_persistent_ckpt_type ........................ None
+  non_persistent_global_ckpt_dir .................. None
+  non_persistent_local_ckpt_algo .................. fully_parallel
+  non_persistent_local_ckpt_dir ................... None
+  non_persistent_save_interval .................... None
+  noop_layers ..................................... None
+  norm_epsilon .................................... 1e-05
+  normalization ................................... RMSNorm
+  nproc_per_node .................................. 1
+  npu_deterministic ............................... False
+  ns_steps ........................................ 5
+  num_attention_heads ............................. 40
+  num_channels .................................... 3
+  num_classes ..................................... 1000
+  num_dataset_builder_threads ..................... 1
+  num_distributed_optimizer_instances ............. 1
+  num_experts ..................................... None
+  num_layers ...................................... 40
+  num_layers_at_end_in_bf16 ....................... 1
+  num_layers_at_start_in_bf16 ..................... 1
+  num_layers_per_virtual_pipeline_stage ........... None
+  num_query_groups ................................ 1
+  num_virtual_stages_per_pipeline_rank ............ None
+  num_workers ..................................... 8
+  one_logger_async ................................ False
+  one_logger_project .............................. megatron-lm
+  one_logger_run_name ............................. None
+  onnx_safe ....................................... None
+  op_cal_tflops ................................... False
+  openai_gelu ..................................... False
+  optimization_level .............................. 2
+  optimize_send_recv_comm ......................... False
+  optimizer ....................................... adam
+  optimizer_cpu_offload ........................... False
+  optimizer_offload_fraction ...................... 1.0
+  optimizer_selection ............................. fused_torch_adamw
+  output_bert_embeddings .......................... False
+  overlap_cpu_optimizer_d2h_h2d ................... False
+  overlap_grad_reduce ............................. False
+  overlap_p2p_comm ................................ False
+  overlap_p2p_comm_warmup_flush ................... False
+  overlap_param_gather ............................ False
+  overlap_param_gather_with_optimizer_step ........ False
+  override_opt_param_scheduler .................... False
+  padded_vocab_size ............................... None
+  param_and_grad_buffer_pad ....................... None
+  params_dtype .................................... torch.float32
+  patch_dim ....................................... 16
+  per_split_data_args_path ........................ None
+  perform_initialization .......................... True
+  pin_cpu_grads ................................... True
+  pin_cpu_params .................................. True
+  pipeline_model_parallel_comm_backend ............ None
+  pipeline_model_parallel_size .................... 1
+  pipeline_model_parallel_split_rank .............. None
+  pipeline_num_transformer_layers ................. None
+  position_embedding_type ......................... rope
+  pre_tockens ..................................... 65536
+  pref_ftx ........................................ 0.0
+  pretrained_checkpoint ........................... None
+  print_expert_load ............................... False
+  prof_file ....................................... None
+  profile ......................................... False
+  profile_level ................................... level0
+  profile_ranks ................................... [0]
+  profile_record_shapes ........................... False
+  profile_save_path ............................... ./profile_dir
+  profile_stage ................................... None
+  profile_step_end ................................ 12
+  profile_step_start .............................. 10
+  profile_subgraph_seg ............................ False
+  profile_with_cpu ................................ False
+  profile_with_memory ............................. False
+  profile_with_stack .............................. False
+  q_lora_rank ..................................... None
+  qk_head_dim ..................................... 128
+  qk_layernorm .................................... False
+  qk_nope_head_dim ................................ None
+  qk_pos_emb_head_dim ............................. 64
+  qk_rope_head_dim ................................ None
+  query_in_block_prob ............................. 0.1
+  rampup_batch_size ............................... None
+  rank ............................................ 0
+  recompute_activation_function ................... False
+  recompute_activation_function_num_layers ........ None
+  recompute_granularity ........................... None
+  recompute_in_advance ............................ False
+  recompute_in_bubble ............................. False
+  recompute_method ................................ None
+  recompute_module_list ........................... None
+  recompute_modules ............................... None
+  recompute_norm .................................. False
+  recompute_norm_num_layers ....................... None
+  recompute_num_layers ............................ None
+  recompute_num_layers_skip_core_attention ........ 0
+  recompute_skip_core_attention ................... False
+  record_memory_history ........................... False
+  reduce_recompute_for_last_chunk ................. False
+  ref_model ....................................... None
+  relative_attention_max_distance ................. 128
+  relative_attention_num_buckets .................. 32
+  replication ..................................... False
+  replication_factor .............................. 2
+  replication_jump ................................ None
+  rerun_mode ...................................... disabled
+  reset_attention_mask ............................ False
+  reset_bucket_group_order ........................ False
+  reset_position_ids .............................. False
+  result_rejected_tracker_filename ................ None
+  retriever_report_topk_accuracies ................ []
+  retriever_score_scaling ......................... False
+  retriever_seq_length ............................ 256
+  retro_add_retriever ............................. False
+  retro_attention_gate ............................ 1
+  retro_cyclic_train_iters ........................ None
+  retro_encoder_attention_dropout ................. 0.1
+  retro_encoder_hidden_dropout .................... 0.1
+  retro_encoder_layers ............................ 2
+  retro_num_neighbors ............................. 2
+  retro_num_retrieved_chunks ...................... 2
+  retro_project_dir ............................... None
+  retro_verify_neighbor_count ..................... True
+  reuse_fp32_param ................................ False
+  rope_scaling_factor ............................. 8.0
+  rotary_base ..................................... 500000
+  rotary_interleaved .............................. False
+  rotary_percent .................................. 1.0
+  rotary_scaling_factor ........................... 1.0
+  rotary_seq_len_interpolation_factor ............. None
+  run_workload_inspector_server ................... False
+  s3_cache_path ................................... None
+  sample_rate ..................................... 1.0
+  save ............................................ /train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/output-fsdp2
+  save_interval ................................... 10000
+  scatter_gather_tensors_in_pipeline .............. True
+  schedules_method ................................ None
+  seed ............................................ 1234
+  seq_length ...................................... 3072
+  sequence_parallel ............................... False
+  sgd_momentum .................................... 0.9
+  short_seq_prob .................................. 0.1
+  simulated_nnodes ................................ None
+  simulated_nproc_per_node ........................ None
+  skip_train ...................................... False
+  skipped_train_samples ........................... 0
+  smart_swap ...................................... False
+  sparse_mode ..................................... 0
+  spec ............................................ None
+  split ........................................... None
+  square_alibi_mask ............................... False
+  squared_relu .................................... False
+  stage ........................................... None
+  start_weight_decay .............................. 0.01
+  straggler_ctrlr_port ............................ 65535
+  straggler_minmax_count .......................... 1
+  suggested_communication_unit_size ............... None
+  swap_attention .................................. False
+  swap_modules .................................... input_norm,self_attention,post_attention_norm
+  swap_optimizer .................................. False
+  swap_optimizer_times ............................ 16
+  swiglu .......................................... False
+  swin_backbone_type .............................. tiny
+  target_nnodes ................................... 1
+  te_rng_tracker .................................. False
+  tensor_model_parallel_size ...................... 1
+  tensorboard_dir ................................. None
+  tensorboard_log_interval ........................ 1
+  tensorboard_queue_size .......................... 1000
+  test_data_path .................................. None
+  test_mode ....................................... False
+  tiktoken_num_special_tokens ..................... 1000
+  tiktoken_pattern ................................ None
+  tiktoken_special_tokens ......................... None
+  timing_log_level ................................ 0
+  timing_log_option ............................... minmax
+  titles_data_path ................................ None
+  tokenizer_model ................................. None
+  tokenizer_name_or_path .......................... None
+  tokenizer_not_use_fast .......................... True
+  tokenizer_type .................................. NullTokenizer
+  tp_2d ........................................... False
+  tp_comm_bootstrap_backend ....................... nccl
+  tp_comm_bulk_dgrad .............................. True
+  tp_comm_bulk_wgrad .............................. True
+  tp_comm_overlap ................................. False
+  tp_comm_overlap_ag .............................. True
+  tp_comm_overlap_cfg ............................. None
+  tp_comm_overlap_rs .............................. True
+  tp_comm_overlap_rs_dgrad ........................ False
+  tp_comm_split_ag ................................ True
+  tp_comm_split_rs ................................ True
+  tp_x ............................................ 1
+  tp_y ............................................ 1
+  train_data_path ................................. None
+  train_iters ..................................... 5000
+  train_samples ................................... None
+  train_sync_interval ............................. None
+  trans_hot_expert_group_num ...................... 4
+  transformer_impl ................................ transformer_engine
+  transformer_pipeline_model_parallel_size ........ 1
+  trust_remote_code ............................... False
+  ulysses_degree_in_cp ............................ None
+  unaligned_linear ................................ False
+  untie_embeddings_and_output_weights ............. True
+  use_ascend_coc .................................. False
+  use_ascend_mc2 .................................. False
+  use_checkpoint_args ............................. False
+  use_checkpoint_opt_param_scheduler .............. False
+  use_cp_send_recv_overlap ........................ False
+  use_cpu_initialization .......................... True
+  use_custom_fsdp ................................. False
+  use_data_balance ................................ False
+  use_deter_comp .................................. False
+  use_dist_ckpt ................................... True
+  use_dist_ckpt_deprecated ........................ False
+  use_distributed_optimizer ....................... False
+  use_flash_attn .................................. False
+  use_fused_moe_token_permute_and_unpermute ....... False
+  use_fused_ring_attention_update ................. False
+  use_fused_rmsnorm ............................... True
+  use_fused_rotary_pos_emb ........................ False
+  use_fused_swiglu ................................ False
+  use_fusion_attn_v2 .............................. False
+  use_image_mbs_data_balance ...................... False
+  use_legacy_models ............................... False
+  use_mp_args_from_checkpoint_args ................ False
+  use_multiparameter_pipeline_model_parallel ...... False
+  use_one_sent_docs ............................... False
+  use_persistent_ckpt_worker ...................... False
+  use_precision_aware_optimizer ................... False
+  use_pytorch_profiler ............................ False
+  use_ring_exchange_p2p ........................... False
+  use_rope_scaling ................................ False
+  use_rotary_position_embeddings .................. False
+  use_tokenizer_model_from_checkpoint_args ........ True
+  use_torch_fsdp2 ................................. True
+  use_torch_optimizer_for_cpu_offload ............. False
+  use_tp_pp_dp_mapping ............................ False
+  use_txt_dynamic_batching ........................ False
+  use_ulysses_allgather_kv ........................ False
+  v_head_dim ...................................... 128
+  valid_data_path ................................. None
+  variable_seq_lengths ............................ False
+  virtual_optimizer ............................... None
+  virtual_pipeline_model_parallel_size ............ None
+  vision_backbone_type ............................ vit
+  vision_pretraining .............................. False
+  vision_pretraining_type ......................... classify
+  vocab_extra_ids ................................. 0
+  vocab_file ...................................... None
+  vocab_size ...................................... 0
+  wandb_exp_name .................................. 
+  wandb_project ................................... 
+  wandb_save_dir .................................. 
+  weight_decay .................................... 0.01
+  weight_decay_exclude_modules .................... []
+  weight_decay_incr_style ......................... constant
+  wgrad_deferral_limit ............................ 0
+  world_size ...................................... 8
+  yaml_cfg ........................................ None
+-------------------- end of arguments ---------------------
+[Rank 0 | Local Rank 0] 2026-04-30 15:05:10,632 INFO [megatron.core.num_microbatches_calculator:228] => setting number of microbatches to constant 1
+> building NullTokenizer tokenizer ...
+ > padded vocab (size: 1) with 127 dummy tokens (new size: 128)
+[Rank 0 | Local Rank 0] 2026-04-30 15:05:10,632 WARNING [megatron.core.rerun_state_machine:239] => RerunStateMachine initialized in mode disabled
+> initializing torch distributed ...
+[W430 15:05:10.390681020 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:10.391630199 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:10.423577438 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:10.469901738 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:10.470893277 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:10.471831676 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:11.472813395 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:11.473296649 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:11.473735873 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:11.475305417 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:11.475810662 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:11.476355817 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:11.478131063 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:11.479021661 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:11.479918409 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W430 15:05:11.480798117 compiler_depend.ts:1060] Warning: The watchdog timeout 1200000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+> initialized tensor model parallel with size 1
+> initialized pipeline model parallel with size 1
+> setting random seeds to 1234 ...
+> compiling dataset index builder ...
+make: Entering directory '/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/datasets'
+make: Nothing to be done for 'default'.
+make: Leaving directory '/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/datasets'
+>>> done with dataset index builder. Compilation time: 1.011 seconds
+time to initialize megatron (seconds): 43.876
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[after megatron is initialized] datetime: 2026-04-30 15:05:15 
+building SoRA model ...
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/fsdp/wrap.py:480: FutureWarning: Please specify CheckpointImpl.NO_REENTRANT as CheckpointImpl.REENTRANT will soon be removed as the default and eventually deprecated.
+  return wrapper_cls(module, **kwargs)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/fsdp/wrap.py:480: FutureWarning: Please specify CheckpointImpl.NO_REENTRANT as CheckpointImpl.REENTRANT will soon be removed as the default and eventually deprecated.
+  return wrapper_cls(module, **kwargs)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/fsdp/wrap.py:480: FutureWarning: Please specify CheckpointImpl.NO_REENTRANT as CheckpointImpl.REENTRANT will soon be removed as the default and eventually deprecated.
+  return wrapper_cls(module, **kwargs)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/fsdp/wrap.py:480: FutureWarning: Please specify CheckpointImpl.NO_REENTRANT as CheckpointImpl.REENTRANT will soon be removed as the default and eventually deprecated.
+  return wrapper_cls(module, **kwargs)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/fsdp/wrap.py:480: FutureWarning: Please specify CheckpointImpl.NO_REENTRANT as CheckpointImpl.REENTRANT will soon be removed as the default and eventually deprecated.
+  return wrapper_cls(module, **kwargs)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/fsdp/wrap.py:480: FutureWarning: Please specify CheckpointImpl.NO_REENTRANT as CheckpointImpl.REENTRANT will soon be removed as the default and eventually deprecated.
+  return wrapper_cls(module, **kwargs)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/fsdp/wrap.py:480: FutureWarning: Please specify CheckpointImpl.NO_REENTRANT as CheckpointImpl.REENTRANT will soon be removed as the default and eventually deprecated.
+  return wrapper_cls(module, **kwargs)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/timm/models/layers/__init__.py:48: DeprecationWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", DeprecationWarning)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/timm/models/layers/__init__.py:48: DeprecationWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", DeprecationWarning)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/timm/models/layers/__init__.py:48: DeprecationWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", DeprecationWarning)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/timm/models/layers/__init__.py:48: DeprecationWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", DeprecationWarning)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/timm/models/layers/__init__.py:48: DeprecationWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", DeprecationWarning)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/timm/models/layers/__init__.py:48: DeprecationWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", DeprecationWarning)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/timm/models/layers/__init__.py:48: DeprecationWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", DeprecationWarning)
+ > number of parameters on (tensor, pipeline) model parallel rank (0, 0): 14288491584
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/fsdp/wrap.py:480: FutureWarning: Please specify CheckpointImpl.NO_REENTRANT as CheckpointImpl.REENTRANT will soon be removed as the default and eventually deprecated.
+  return wrapper_cls(module, **kwargs)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/timm/models/layers/__init__.py:48: DeprecationWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", DeprecationWarning)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/contrib/transfer_to_npu.py:182: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:335.)
+  return fn(*args, **kwargs)
+Loading from /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/transformer ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00 (1095/1095) Wan21Bridge
+[Rank 0 | Local Rank 0] 2026-04-30 15:11:15,391 INFO [megatron.core.optimizer:532] => Setting up optimizer with config OptimizerConfig(optimizer='adam', lr=1e-05, min_lr=1e-05, decoupled_lr=None, decoupled_min_lr=None, weight_decay=0.01, fp16=False, bf16=False, params_dtype=torch.float32, use_precision_aware_optimizer=False, main_grads_dtype=torch.float32, main_params_dtype=torch.float32, exp_avg_dtype=torch.float32, exp_avg_sq_dtype=torch.float32, loss_scale=None, initial_loss_scale=4294967296, min_loss_scale=1.0, loss_scale_window=1000, hysteresis=2, adam_beta1=0.9, adam_beta2=0.999, adam_eps=1e-08, sgd_momentum=0.9, use_distributed_optimizer=False, overlap_param_gather_with_optimizer_step=False, optimizer_cpu_offload=False, optimizer_offload_fraction=1.0, use_torch_optimizer_for_cpu_offload=False, overlap_cpu_optimizer_d2h_h2d=False, pin_cpu_grads=True, pin_cpu_params=True, clip_grad=1.0, log_num_zeros_in_grad=False, barrier_with_L1_time=True, timers=<megatron.core.timers.Timers object at 0x40012dacf490>, config_logger_dir='')
+[Rank 0 | Local Rank 0] 2026-04-30 15:11:15,420 INFO [megatron.core.optimizer_param_scheduler:532] => > learning rate decay style: constant
+WARNING: could not find the metadata file /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/transformer/latest_checkpointed_iteration.txt
+    will not load any checkpoints and will start from random
+(min, max) time across ranks (ms):
+    load-checkpoint ................................: (185.24, 185.94)
+[after model, optimizer, and learning rate scheduler are built] datetime: 2026-04-30 15:11:18 
+> building train, validation, and test datasets ...
+ > datasets target sizes (minimum size):
+    train:      40000
+    validation: 80
+    test:       80
+[INFO] initialize `batch_size`/`num_workers`/`seed` from argument parser rather than `data.json`
+[after dataloaders are built] datetime: 2026-04-30 15:11:18 
+done with setup ...
+training ...
+(min, max) time across ranks (ms):
+    model-and-optimizer-setup ......................: (362627.78, 362629.61)
+    train/valid/test-data-iterators-setup ..........: (22.46, 22.53)
+[before the start of training step] datetime: 2026-04-30 15:11:18 
+[2026-04-30 15:11:18] [WARNING] [402656] profiler.py: Invalid parameter export_type: None, reset it to text.
+[2026-04-30 15:11:18] [WARNING] [402656] profiler.py: Profiler won't be using warmup, this can skew profiler results
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 234, in <module>
+[rank0]:     pretrain(
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 286, in pretrain
+[rank0]:     iteration, num_floating_point_operations_so_far = train(
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 113, in wrapper
+[rank0]:     return step_fn(*args, **kwargs)
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 540, in train
+[rank0]:     loss_dict, skipped_iter, grad_norm, num_zeros_in_grad = train_step(
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 126, in wrapper
+[rank0]:     ret = step_fn(*args, **kwargs)
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 756, in train_step
+[rank0]:     losses_reduced = forward_backward_func(
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 498, in forward_backward_no_pipelining
+[rank0]:     output_tensor, num_tokens = forward_step(
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 277, in forward_step
+[rank0]:     output_tensor, loss_func = forward_step_func(data_iterator, model)
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 122, in forward_step
+[rank0]:     if mpu.is_pipeline_first_stage():
+[rank0]: UnboundLocalError: local variable 'mpu' referenced before assignment
+[rank6]: Traceback (most recent call last):
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 234, in <module>
+[rank6]:     pretrain(
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 286, in pretrain
+[rank6]:     iteration, num_floating_point_operations_so_far = train(
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 113, in wrapper
+[rank6]:     return step_fn(*args, **kwargs)
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 540, in train
+[rank6]:     loss_dict, skipped_iter, grad_norm, num_zeros_in_grad = train_step(
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 126, in wrapper
+[rank6]:     ret = step_fn(*args, **kwargs)
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 756, in train_step
+[rank6]:     losses_reduced = forward_backward_func(
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 498, in forward_backward_no_pipelining
+[rank6]:     output_tensor, num_tokens = forward_step(
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 277, in forward_step
+[rank6]:     output_tensor, loss_func = forward_step_func(data_iterator, model)
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 122, in forward_step
+[rank6]:     if mpu.is_pipeline_first_stage():
+[rank6]: UnboundLocalError: local variable 'mpu' referenced before assignment
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 234, in <module>
+[rank2]:     pretrain(
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 286, in pretrain
+[rank2]:     iteration, num_floating_point_operations_so_far = train(
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 113, in wrapper
+[rank2]:     return step_fn(*args, **kwargs)
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 540, in train
+[rank2]:     loss_dict, skipped_iter, grad_norm, num_zeros_in_grad = train_step(
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 126, in wrapper
+[rank2]:     ret = step_fn(*args, **kwargs)
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 756, in train_step
+[rank2]:     losses_reduced = forward_backward_func(
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 498, in forward_backward_no_pipelining
+[rank2]:     output_tensor, num_tokens = forward_step(
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 277, in forward_step
+[rank2]:     output_tensor, loss_func = forward_step_func(data_iterator, model)
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 122, in forward_step
+[rank2]:     if mpu.is_pipeline_first_stage():
+[rank2]: UnboundLocalError: local variable 'mpu' referenced before assignment
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 234, in <module>
+[rank1]:     pretrain(
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 286, in pretrain
+[rank1]:     iteration, num_floating_point_operations_so_far = train(
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 113, in wrapper
+[rank1]:     return step_fn(*args, **kwargs)
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 540, in train
+[rank1]:     loss_dict, skipped_iter, grad_norm, num_zeros_in_grad = train_step(
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 126, in wrapper
+[rank1]:     ret = step_fn(*args, **kwargs)
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 756, in train_step
+[rank1]:     losses_reduced = forward_backward_func(
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 498, in forward_backward_no_pipelining
+[rank1]:     output_tensor, num_tokens = forward_step(
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 277, in forward_step
+[rank1]:     output_tensor, loss_func = forward_step_func(data_iterator, model)
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 122, in forward_step
+[rank1]:     if mpu.is_pipeline_first_stage():
+[rank1]: UnboundLocalError: local variable 'mpu' referenced before assignment
+[rank7]: Traceback (most recent call last):
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 234, in <module>
+[rank7]:     pretrain(
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 286, in pretrain
+[rank7]:     iteration, num_floating_point_operations_so_far = train(
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 113, in wrapper
+[rank7]:     return step_fn(*args, **kwargs)
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 540, in train
+[rank7]:     loss_dict, skipped_iter, grad_norm, num_zeros_in_grad = train_step(
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 126, in wrapper
+[rank7]:     ret = step_fn(*args, **kwargs)
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 756, in train_step
+[rank7]:     losses_reduced = forward_backward_func(
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 498, in forward_backward_no_pipelining
+[rank7]:     output_tensor, num_tokens = forward_step(
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 277, in forward_step
+[rank7]:     output_tensor, loss_func = forward_step_func(data_iterator, model)
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 122, in forward_step
+[rank7]:     if mpu.is_pipeline_first_stage():
+[rank7]: UnboundLocalError: local variable 'mpu' referenced before assignment
+[rank5]: Traceback (most recent call last):
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 234, in <module>
+[rank5]:     pretrain(
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 286, in pretrain
+[rank5]:     iteration, num_floating_point_operations_so_far = train(
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 113, in wrapper
+[rank5]:     return step_fn(*args, **kwargs)
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 540, in train
+[rank5]:     loss_dict, skipped_iter, grad_norm, num_zeros_in_grad = train_step(
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 126, in wrapper
+[rank5]:     ret = step_fn(*args, **kwargs)
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 756, in train_step
+[rank5]:     losses_reduced = forward_backward_func(
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 498, in forward_backward_no_pipelining
+[rank5]:     output_tensor, num_tokens = forward_step(
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 277, in forward_step
+[rank5]:     output_tensor, loss_func = forward_step_func(data_iterator, model)
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 122, in forward_step
+[rank5]:     if mpu.is_pipeline_first_stage():
+[rank5]: UnboundLocalError: local variable 'mpu' referenced before assignment
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 234, in <module>
+[rank3]:     pretrain(
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 286, in pretrain
+[rank3]:     iteration, num_floating_point_operations_so_far = train(
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 113, in wrapper
+[rank3]:     return step_fn(*args, **kwargs)
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 540, in train
+[rank3]:     loss_dict, skipped_iter, grad_norm, num_zeros_in_grad = train_step(
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 126, in wrapper
+[rank3]:     ret = step_fn(*args, **kwargs)
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 756, in train_step
+[rank3]:     losses_reduced = forward_backward_func(
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 498, in forward_backward_no_pipelining
+[rank3]:     output_tensor, num_tokens = forward_step(
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 277, in forward_step
+[rank3]:     output_tensor, loss_func = forward_step_func(data_iterator, model)
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 122, in forward_step
+[rank3]:     if mpu.is_pipeline_first_stage():
+[rank3]: UnboundLocalError: local variable 'mpu' referenced before assignment
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 234, in <module>
+[rank4]:     pretrain(
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 286, in pretrain
+[rank4]:     iteration, num_floating_point_operations_so_far = train(
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 113, in wrapper
+[rank4]:     return step_fn(*args, **kwargs)
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 540, in train
+[rank4]:     loss_dict, skipped_iter, grad_norm, num_zeros_in_grad = train_step(
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/utils/auto_setting.py", line 126, in wrapper
+[rank4]:     ret = step_fn(*args, **kwargs)
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 756, in train_step
+[rank4]:     losses_reduced = forward_backward_func(
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 498, in forward_backward_no_pipelining
+[rank4]:     output_tensor, num_tokens = forward_step(
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/pipeline_parallel/schedules.py", line 277, in forward_step
+[rank4]:     output_tensor, loss_func = forward_step_func(data_iterator, model)
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 122, in forward_step
+[rank4]:     if mpu.is_pipeline_first_stage():
+[rank4]: UnboundLocalError: local variable 'mpu' referenced before assignment
+[ERROR] 2026-04-30-15:11:21 (PID:402661, Device:5, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+[ERROR] 2026-04-30-15:11:21 (PID:402657, Device:1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+[ERROR] 2026-04-30-15:11:21 (PID:402658, Device:2, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+[ERROR] 2026-04-30-15:11:22 (PID:402662, Device:6, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+[ERROR] 2026-04-30-15:11:22 (PID:402660, Device:4, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+[ERROR] 2026-04-30-15:11:22 (PID:402659, Device:3, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+[ERROR] 2026-04-30-15:11:22 (PID:402656, Device:0, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+[ERROR] 2026-04-30-15:11:22 (PID:402663, Device:7, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+W0430 15:11:26.305000 386986 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 402656 closing signal SIGTERM
+W0430 15:11:26.311000 386986 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 402657 closing signal SIGTERM
+W0430 15:11:26.311000 386986 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 402658 closing signal SIGTERM
+W0430 15:11:26.312000 386986 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 402659 closing signal SIGTERM
+W0430 15:11:26.312000 386986 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 402660 closing signal SIGTERM
+W0430 15:11:26.313000 386986 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 402662 closing signal SIGTERM
+W0430 15:11:26.313000 386986 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 402663 closing signal SIGTERM
+E0430 15:11:27.124000 386986 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 5 (pid: 402661) of binary: /home3/bitbrain/gblu2/miniforge3/envs/wan2.1/bin/python3.1
+Traceback (most recent call last):
+  File "/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+  File "/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
+    return f(*args, **kwargs)
+  File "/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/run.py", line 892, in main
+    run(args)
+  File "/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/run.py", line 883, in run
+    elastic_launch(
+  File "/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 139, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 270, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+pretrain_sora.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-04-30_15:11:26
+  host      : dlp2-24-206
+  rank      : 5 (local_rank: 5)
+  exitcode  : 1 (pid: 402661)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+[ERROR] 2026-04-30-15:11:27 (PID:386986, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+find: ‘/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/output-fsdp2’: No such file or directory

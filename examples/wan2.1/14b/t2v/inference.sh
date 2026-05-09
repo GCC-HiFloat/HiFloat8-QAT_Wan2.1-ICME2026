@@ -1,0 +1,76 @@
+# source /usr/local/Ascend/cann/set_env.sh
+set -e
+source /home3/bitbrain/gblu2/miniforge3/bin/activate
+ENV=wan2.1
+conda activate $ENV
+export PATH=/home3/bitbrain/gblu2/miniforge3/envs/$ENV/bin:$PATH
+export PYTHONPATH=:/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/bin/python:/train28/bitbrain/permanent/gblu2/version_release/wan2.1/decord/python:/train28/bitbrain/permanent/gblu2/version_release/wan2.1/decord/python:/train28/bitbrain/permanent/gblu2/version_release/wan2.1/decord/python:/train28/bitbrain/permanent/gblu2/version_release/wan2.1/decord/python
+
+export MODULEPATH=/opt/tool/modulefiles_bitbrain/
+module load cann/8.5.0
+env | grep Ascend
+
+export ASCEND_RT_VISIBLE_DEVICES=7
+export CUDA_DEVICE_MAX_CONNECTIONS=1
+export ASCEND_SLOG_PRINT_TO_STDOUT=0
+export ASCEND_GLOBAL_LOG_LEVEL=3
+export TASK_QUEUE_ENABLE=1
+export COMBINED_ENABLE=1
+export CPU_AFFINITY_CONF=1
+export HCCL_CONNECT_TIMEOUT=1200
+export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
+MASTER_ADDR=localhost
+MASTER_PORT=6000
+NNODES=1
+NODE_RANK=0
+NPUS_PER_NODE=1
+WORLD_SIZE=$(($NPUS_PER_NODE * $NNODES))
+
+TP=1
+PP=1
+CP=1
+MBS=1
+GBS=$(($WORLD_SIZE*$MBS/$CP/$TP))
+
+MM_MODEL="examples/wan2.1/14b/t2v/inference_model.json"
+# LOAD_PATH="/train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers-Convert"  # ensure the wandit weight be converted
+# LOAD_PATH="/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/output_raw_v2/iter_0000200_convert"  # 推理视频正常，效果比原始权重稍差
+# LOAD_PATH="/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/output_curr_scaling_v2/iter_0000200_convert"
+# LOAD_PATH="/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/output_raw_v2/iter_0001000_convert"
+# LOAD_PATH="/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/output_curr_scaling_v2/iter_0001000_convert"
+LOAD_PATH="/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/output_delay_scaling/iter_0001000_convert"
+DISTRIBUTED_ARGS="
+    --nproc_per_node $NPUS_PER_NODE \
+    --nnodes $NNODES \
+    --node_rank $NODE_RANK \
+    --master_addr $MASTER_ADDR \
+    --master_port $MASTER_PORT
+"
+MM_ARGS="
+ --mm-model $MM_MODEL
+"
+
+GPT_ARGS="
+    --tensor-model-parallel-size ${TP} \
+    --pipeline-model-parallel-size ${PP} \
+    --context-parallel-size ${CP} \
+    --micro-batch-size ${MBS} \
+    --global-batch-size ${GBS} \
+    --lr 5e-6 \
+    --min-lr 5e-6 \
+    --train-iters 5010 \
+    --weight-decay 0 \
+    --clip-grad 0.0 \
+    --adam-beta1 0.9 \
+    --adam-beta2 0.999 \
+    --no-gradient-accumulation-fusion \
+    --no-load-optim \
+    --no-load-rng \
+    --no-save-optim \
+    --no-save-rng \
+    --bf16 \
+    --attention-mask-type general \
+    --load $LOAD_PATH \
+"
+
+torchrun $DISTRIBUTED_ARGS inference_sora.py $MM_ARGS $GPT_ARGS

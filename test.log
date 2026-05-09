@@ -1,0 +1,745 @@
+ATB_HOME_PATH=/opt/lib_arm/Ascend/8.5.0_release/nnal/atb/latest/atb/cxx_abi_1
+TOOLCHAIN_HOME=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/toolkit
+ASCEND_TOOLKIT_HOME=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0
+PYTHONPATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/python/site-packages:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/opp/built-in/op_impl/ai_core/tbe::/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/bin/python:/train28/bitbrain/permanent/gblu2/version_release/wan2.1/decord/python:/train28/bitbrain/permanent/gblu2/version_release/wan2.1/decord/python:/train28/bitbrain/permanent/gblu2/version_release/wan2.1/decord/python:/train28/bitbrain/permanent/gblu2/version_release/wan2.1/decord/python
+ASCEND_OPP_PATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/opp
+LD_LIBRARY_PATH=/opt/lib_arm/Ascend/8.5.0_release/nnal/atb/latest/atb/cxx_abi_1/lib:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/tools/aml/lib64:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/tools/aml/lib64/plugin:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/lib64:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/lib64/plugin/opskernel:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/lib64/plugin/nnengine:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/opp/built-in/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64
+ASCEND_AICPU_PATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0
+PATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/bin:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/compiler/ccec_compiler/bin:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/tools/ccec_compiler/bin:/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/bin:/home3/bitbrain/gblu2/.local/node/bin:/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/bin:/home3/bitbrain/gblu2/miniforge3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/dls_cli_arm:/home3/bitbrain/gblu2/.local/bin:/home3/bitbrain/gblu2/bin
+ASCEND_HOME_PATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/contrib/transfer_to_npu.py:345: ImportWarning: 
+    *************************************************************************************************************
+    The torch.Tensor.cuda and torch.nn.Module.cuda are replaced with torch.Tensor.npu and torch.nn.Module.npu now..
+    The torch.cuda.DoubleTensor is replaced with torch.npu.FloatTensor cause the double type is not supported now..
+    The backend in torch.distributed.init_process_group set to hccl now..
+    The torch.cuda.* and torch.cuda.amp.* are replaced with torch.npu.* and torch.npu.amp.* now..
+    The device parameters have been replaced with npu in the function below:
+    torch.logspace, torch.randint, torch.hann_window, torch.rand, torch.full_like, torch.ones_like, torch.rand_like, torch.randperm, torch.arange, torch.frombuffer, torch.normal, torch._empty_per_channel_affine_quantized, torch.empty_strided, torch.empty_like, torch.scalar_tensor, torch.tril_indices, torch.bartlett_window, torch.ones, torch.sparse_coo_tensor, torch.randn, torch.kaiser_window, torch.tensor, torch.triu_indices, torch.as_tensor, torch.zeros, torch.randint_like, torch.full, torch.eye, torch._sparse_csr_tensor_unsafe, torch.empty, torch._sparse_coo_tensor_unsafe, torch.blackman_window, torch.zeros_like, torch.range, torch.sparse_csr_tensor, torch.randn_like, torch.from_file, torch._cudnn_init_dropout_state, torch._empty_affine_quantized, torch.linspace, torch.hamming_window, torch.empty_quantized, torch._pin_memory, torch.load, torch.set_default_device, torch.get_device_module, torch.sparse_compressed_tensor, torch.Tensor.new_empty, torch.Tensor.new_empty_strided, torch.Tensor.new_full, torch.Tensor.new_ones, torch.Tensor.new_tensor, torch.Tensor.new_zeros, torch.Tensor.to, torch.Tensor.pin_memory, torch.nn.Module.to, torch.nn.Module.to_empty
+    *************************************************************************************************************
+    
+  warnings.warn(msg, ImportWarning)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/contrib/transfer_to_npu.py:276: RuntimeWarning: torch.jit.script and torch.jit.script_method will be disabled by transfer_to_npu, which currently does not support them, if you need to enable them, please do not use transfer_to_npu.
+  warnings.warn(msg, RuntimeWarning)
+[Rank 0 | Local Rank 0] 2026-05-07 13:41:22,318 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/timm/models/layers/__init__.py:48: DeprecationWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", DeprecationWarning)
+WARNING: [text_encoder.from_pretrained] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/text_encoder attempts to traverse to an disallowed directory
+WARNING: [ae.from_pretrained] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/vae attempts to traverse to an disallowed directory
+WARNING: [tokenizer.from_pretrained] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B-Diffusers/tokenizer attempts to traverse to an disallowed directory
+[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json
+[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json
+[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json
+using world size: 1, data-parallel size: 1, context-parallel size: 1, hierarchical context-parallel sizes: Nonetensor-model-parallel size: 1, encoder-tensor-model-parallel size: 0, pipeline-model-parallel size: 1, encoder-pipeline-model-parallel size: 0
+Number of virtual stages per pipeline stage: None
+accumulate and all-reduce gradients in fp32 for bfloat16 data type.
+using torch.bfloat16 for parameters ...
+------------------------ arguments ------------------------
+  account_for_embedding_in_pipeline_split ......... False
+  account_for_loss_in_pipeline_split .............. False
+  accumulate_allreduce_grads_in_fp32 .............. True
+  adam_beta1 ...................................... 0.9
+  adam_beta2 ...................................... 0.999
+  adam_eps ........................................ 1e-08
+  adaptive_cp_dynamic_attn_mask ................... False
+  adaptive_cp_manually_set_mask_list .............. False
+  adaptive_cp_only_reschedule ..................... False
+  adaptive_cp_without_coarse ...................... False
+  add_bias_linear ................................. True
+  add_position_embedding .......................... True
+  add_qkv_bias .................................... True
+  adlr_autoresume ................................. False
+  adlr_autoresume_interval ........................ 1000
+  ai_framework .................................... pytorch
+  alibi_diagonal_opposite ......................... False
+  alibi_fusion_attn_type .......................... None
+  align_grad_reduce ............................... True
+  align_param_gather .............................. False
+  allow_internal_format ........................... False
+  allow_tf32 ...................................... False
+  app_tag_run_name ................................ None
+  app_tag_run_version ............................. 0.0.0
+  apply_layernorm_1p .............................. False
+  apply_query_key_layer_scaling ................... False
+  apply_residual_connection_post_layernorm ........ False
+  apply_rope_fusion ............................... True
+  async_log_allreduce ............................. False
+  async_save ...................................... None
+  async_tensor_model_parallel_allreduce ........... True
+  attention_backend ............................... AttnBackend.auto
+  attention_dropout ............................... 0.1
+  attention_mask_on_cpu ........................... False
+  attention_mask_type ............................. general
+  attention_softmax_in_fp32 ....................... False
+  auto_detect_ckpt_format ......................... False
+  auto_settings ................................... False
+  auto_settings_log_level ......................... info
+  auto_settings_ranks ............................. 8
+  auto_settings_type .............................. white
+  auto_settings_work_dir .......................... /train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master
+  automated_pipeline .............................. False
+  automated_pipeline_perf ......................... False
+  balanced_moe_experts ............................ False
+  balanced_moe_hot_expert_num ..................... 3
+  barrier_with_L1_time ............................ True
+  bert_binary_head ................................ True
+  bert_embedder_type .............................. megatron
+  bert_load ....................................... None
+  bf16 ............................................ True
+  bias_dropout_fusion ............................. True
+  bias_gelu_fusion ................................ True
+  bias_swiglu_fusion .............................. True
+  biencoder_projection_dim ........................ 0
+  biencoder_shared_query_context_model ............ False
+  block_data_path ................................. None
+  calc_ft_timeouts ................................ False
+  calculate_per_sample_loss ....................... False
+  calculate_per_token_loss ........................ False
+  calculate_square_loss ........................... False
+  calculate_token_loss ............................ False
+  check_for_large_grads ........................... False
+  check_for_nan_in_loss_and_grad .................. True
+  check_for_spiky_loss ............................ False
+  check_weight_hash_across_dp_replicas_interval ... None
+  ckpt_assume_constant_structure .................. False
+  ckpt_convert_format ............................. None
+  ckpt_convert_save ............................... None
+  ckpt_convert_update_legacy_dist_opt_format ...... False
+  ckpt_format ..................................... torch_dist
+  ckpt_fully_parallel_load ........................ False
+  ckpt_fully_parallel_save ........................ True
+  ckpt_fully_parallel_save_deprecated ............. False
+  ckpt_step ....................................... None
+  classes_fraction ................................ 1.0
+  clip_grad ....................................... 0.0
+  clone_scatter_output_in_embedding ............... True
+  coc_fused_kernel ................................ False
+  coc_mode ........................................ -1
+  coc_parallel_num ................................ 1
+  compress_dense .................................. disable
+  config_logger_dir ............................... 
+  consumed_train_samples .......................... 0
+  consumed_valid_samples .......................... 0
+  context_parallel_algo ........................... megatron_cp_algo
+  context_parallel_cache_interval ................. 0
+  context_parallel_kv_cache_policy ................ None
+  context_parallel_size ........................... 1
+  cp_comm_type .................................... ['p2p']
+  cp_window_size .................................. 1
+  create_attention_mask_in_dataloader ............. False
+  cross_entropy_fusion_impl ....................... native
+  cross_entropy_loss_fusion ....................... False
+  cuda_graph_scope ................................ full
+  cuda_graph_warmup_steps ......................... 3
+  data_args_path .................................. None
+  data_balance_sorting_algo ....................... post_global_balancing_greedy_without_pad
+  data_cache_path ................................. None
+  data_parallel_random_init ....................... False
+  data_parallel_sharding_strategy ................. no_shard
+  data_parallel_size .............................. 1
+  data_path ....................................... None
+  data_per_class_fraction ......................... 1.0
+  data_sharding ................................... True
+  dataloader_type ................................. single
+  ddp_average_in_collective ....................... False
+  ddp_bucket_size ................................. None
+  ddp_num_buckets ................................. None
+  ddp_pad_buckets_for_high_nccl_busbw ............. False
+  decoder_first_pipeline_num_layers ............... None
+  decoder_last_pipeline_num_layers ................ None
+  decoder_num_layers .............................. None
+  decoder_seq_length .............................. None
+  decoupled_lr .................................... None
+  decoupled_min_lr ................................ None
+  decrease_batch_size_if_needed ................... False
+  defer_embedding_wgrad_compute ................... False
+  deprecated_use_mcore_models ..................... False
+  deterministic_mode .............................. False
+  dino_bottleneck_size ............................ 256
+  dino_freeze_last_layer .......................... 1
+  dino_head_hidden_size ........................... 2048
+  dino_local_crops_number ......................... 10
+  dino_local_img_size ............................. 96
+  dino_norm_last_layer ............................ False
+  dino_teacher_temp ............................... 0.07
+  dino_warmup_teacher_temp ........................ 0.04
+  dino_warmup_teacher_temp_epochs ................. 30
+  disable_bf16_reduced_precision_matmul ........... False
+  disable_gloo_group .............................. False
+  disable_straggler_on_startup .................... False
+  dist_ckpt_format_deprecated ..................... None
+  dist_ckpt_strictness ............................ assume_ok_unexpected
+  dist_train ...................................... False
+  distribute_saved_activations .................... False
+  distributed_backend ............................. nccl
+  distributed_timeout_minutes ..................... 10
+  downcast_to_bf16 ................................ False
+  dpo_beta ........................................ 0.1
+  dpo_label_smoothing ............................. 0.0
+  dpo_loss_type ................................... sigmoid
+  dualpipev_dw_detach ............................. False
+  dynamic_batch_buffer_size ....................... 200
+  ema_decay ....................................... 0.9999
+  embedding_path .................................. None
+  empty_unused_memory_level ....................... 0
+  enable_backward_overlap_ag_with_matmul .......... False
+  enable_cuda_graph ............................... False
+  enable_dummy_optimizer .......................... False
+  enable_expert_placement ......................... False
+  enable_fine_grained_expert_placement ............ False
+  enable_ft_package ............................... False
+  enable_gloo_process_groups ...................... True
+  enable_one_logger ............................... True
+  enable_overlap_ag_with_matmul ................... False
+  enable_overlap_matmul_with_rs ................... False
+  enable_recompute_layers_per_pp_rank ............. False
+  encoder_dp_balance .............................. False
+  encoder_num_layers .............................. 40
+  encoder_pipeline_model_parallel_size ............ 0
+  encoder_seq_length .............................. 3072
+  encoder_tensor_model_parallel_size .............. 0
+  end_weight_decay ................................ 0.0
+  eod_mask_loss ................................... False
+  error_injection_rate ............................ 0
+  error_injection_type ............................ transient_error
+  eval_interval ................................... 1000
+  eval_iters ...................................... 100
+  evidence_data_path .............................. None
+  exit_duration_in_mins ........................... None
+  exit_interval ................................... None
+  exit_on_missing_checkpoint ...................... False
+  exit_signal_handler ............................. False
+  exp_avg_dtype ................................... torch.float32
+  exp_avg_sq_dtype ................................ torch.float32
+  expert_model_parallel_size ...................... 1
+  expert_placement_freq ........................... 50
+  expert_tensor_parallel_size ..................... 1
+  external_cuda_graph ............................. False
+  ffn_hidden_size ................................. 20480
+  fill_neg_inf .................................... False
+  fine_grained_expert_placement_thre .............. 0.08
+  finetune ........................................ False
+  first_last_layers_bf16 .......................... False
+  flash_decode .................................... False
+  fp16 ............................................ False
+  fp16_lm_cross_entropy ........................... False
+  fp32_residual_connection ........................ False
+  fp8 ............................................. None
+  fp8_amax_compute_algo ........................... most_recent
+  fp8_amax_history_len ............................ 1
+  fp8_interval .................................... 1
+  fp8_margin ...................................... 0
+  fp8_param_gather ................................ False
+  fp8_recipe ...................................... delayed
+  fp8_wgrad ....................................... True
+  fsdp2_config_path ............................... None
+  gemm_gradient_accumulation_fusion ............... False
+  global_batch_size ............................... 1
+  grad_reduce_in_bf16 ............................. False
+  gradient_accumulation_fusion .................... False
+  gradient_reduce_div_fusion ...................... True
+  group_query_attention ........................... False
+  hccl_ep_group_buffer_adaptive_factor ............ -1.0
+  hccl_group_buffer ............................... None
+  hccl_group_buffer_adaptive ...................... False
+  hccl_slice_size ................................. 10485760
+  head_lr_mult .................................... 1.0
+  hetero_encoder_mbs_scale ........................ 1
+  hetero_parallel ................................. False
+  heterogeneous_layers_config_encoded_json ........ None
+  heterogeneous_layers_config_path ................ None
+  hidden_dropout .................................. 0.1
+  hidden_size ..................................... 5120
+  hierarchical_context_parallel_sizes ............. None
+  hybrid_attention_ratio .......................... 0.0
+  hybrid_mlp_ratio ................................ 0.0
+  hybrid_override_pattern ......................... None
+  hysteresis ...................................... 2
+  ict_head_size ................................... None
+  ict_load ........................................ None
+  img_h ........................................... 224
+  img_w ........................................... 224
+  indexer_batch_size .............................. 128
+  indexer_log_interval ............................ 1000
+  inference_batch_times_seqlen_threshold .......... -1
+  inference_dynamic_batching ...................... False
+  inference_dynamic_batching_buffer_guaranteed_fraction  0.2
+  inference_dynamic_batching_buffer_overflow_factor  None
+  inference_dynamic_batching_buffer_size_gb ....... 40.0
+  inference_dynamic_batching_max_requests_override  None
+  inference_dynamic_batching_max_tokens_override .. None
+  inference_max_batch_size ........................ 8
+  inference_max_seq_length ........................ 2560
+  inference_rng_tracker ........................... False
+  init_method_std ................................. 0.02
+  init_method_xavier_uniform ...................... False
+  init_model_with_meta_device ..................... False
+  initial_loss_scale .............................. 4294967296
+  is_hybrid_model ................................. False
+  iter_per_epoch .................................. 1250
+  iterations_to_skip .............................. []
+  jit_compile ..................................... False
+  keep_fp8_transpose_cache_when_using_custom_fsdp . False
+  kv_channels ..................................... 128
+  kv_lora_rank .................................... 32
+  layerzero ....................................... False
+  layerzero_config ................................ None
+  lazy_mpu_init ................................... None
+  load ............................................ /train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/output_raw/iter_0001000_convert_v2
+  load_base_model ................................. None
+  local_rank ...................................... 0
+  log_interval .................................... 100
+  log_loss_scale_to_tensorboard ................... True
+  log_memory_to_tensorboard ....................... False
+  log_num_zeros_in_grad ........................... False
+  log_params_norm ................................. False
+  log_progress .................................... False
+  log_straggler ................................... False
+  log_throughput .................................. False
+  log_timers_to_tensorboard ....................... False
+  log_tps ......................................... False
+  log_validation_ppl_to_tensorboard ............... False
+  log_world_size_to_tensorboard ................... False
+  logging_level ................................... None
+  lora_alpha ...................................... 16
+  lora_apply_modules .............................. ['all']
+  lora_dropout .................................... 0.0
+  lora_mixed_training ............................. False
+  lora_r .......................................... 8
+  lora_register_forward_hook ...................... ['word_embeddings', 'input_layernorm', 'final_layernorm']
+  lora_target_modules ............................. []
+  lora_target_parameters .......................... []
+  loss_scale ...................................... None
+  loss_scale_window ............................... 1000
+  lr .............................................. 5e-06
+  lr_decay_iters .................................. None
+  lr_decay_samples ................................ None
+  lr_decay_style .................................. linear
+  lr_mult ......................................... 1.0
+  lr_scale_modules ................................ []
+  lr_warmup_fraction .............................. None
+  lr_warmup_init .................................. 0.0
+  lr_warmup_iters ................................. 0
+  lr_warmup_samples ............................... 0
+  lr_wsd_decay_iters .............................. None
+  lr_wsd_decay_samples ............................ None
+  lr_wsd_decay_style .............................. exponential
+  main_grads_dtype ................................ torch.float32
+  main_params_dtype ............................... torch.float32
+  make_vocab_size_divisible_by .................... 128
+  mamba_head_dim .................................. 64
+  mamba_num_groups ................................ 8
+  mamba_state_dim ................................. 128
+  manual_gc ....................................... False
+  manual_gc_eval .................................. True
+  manual_gc_interval .............................. 0
+  mask_factor ..................................... 1.0
+  mask_prob ....................................... 0.15
+  mask_type ....................................... random
+  masked_softmax_fusion ........................... True
+  master_addr ..................................... 127.0.0.1
+  master_port ..................................... 29500
+  matched_adamw_rms ............................... 0.2
+  max_position_embeddings ......................... 3072
+  max_seq_len ..................................... 2048
+  max_tokens_to_oom ............................... 12000
+  mbs_data_balance_sorting_algo ................... post_mbs_balancing_greedy_without_pad
+  megatron_cp_in_bnsd ............................. False
+  memory_snapshot_path ............................ snapshot.pickle
+  merge_file ...................................... None
+  micro_batch_size ................................ 1
+  microbatch_group_size_per_vp_stage .............. None
+  min_loss_scale .................................. 1.0
+  min_lr .......................................... 5e-06
+  mm .............................................. <mindspeed_mm.configs.config.MMConfig object at 0x4003e7dfa7d0>
+  mm_data ......................................... 
+  mm_model ........................................ examples/wan2.1/14b/t2v/inference_model.json
+  mm_tool ......................................... 
+  mmap_bin_files .................................. True
+  mock_data ....................................... False
+  moe_allgather_overlap_comm ...................... False
+  moe_alltoall_overlap_comm ....................... False
+  moe_aux_loss_coeff .............................. 0.0
+  moe_enable_deepep ............................... False
+  moe_expert_capacity_factor ...................... None
+  moe_extended_tp ................................. False
+  moe_fb_overlap .................................. False
+  moe_ffn_hidden_size ............................. 20480
+  moe_grouped_gemm ................................ False
+  moe_input_jitter_eps ............................ None
+  moe_layer_freq .................................. 1
+  moe_layer_recompute ............................. False
+  moe_pad_expert_input_to_capacity ................ False
+  moe_per_layer_logging ........................... False
+  moe_permutation_async_comm ...................... False
+  moe_permute_fusion .............................. False
+  moe_router_bias_update_rate ..................... 0.001
+  moe_router_dtype ................................ None
+  moe_router_enable_expert_bias ................... False
+  moe_router_group_topk ........................... None
+  moe_router_load_balancing_type .................. aux_loss
+  moe_router_num_groups ........................... None
+  moe_router_pre_softmax .......................... False
+  moe_router_score_function ....................... softmax
+  moe_router_topk ................................. 2
+  moe_router_topk_scaling_factor .................. None
+  moe_shared_expert_intermediate_size ............. None
+  moe_shared_expert_overlap ....................... False
+  moe_token_dispatcher_type ....................... allgather
+  moe_token_drop_policy ........................... probs
+  moe_tp_extend_ep ................................ False
+  moe_unperm2_mem_optim_swap ...................... False
+  moe_use_legacy_grouped_gemm ..................... False
+  moe_use_upcycling ............................... False
+  moe_z_loss_coeff ................................ None
+  moe_zero_memory ................................. disable
+  moe_zero_memory_num_layers ...................... None
+  mrope_section ................................... None
+  mscale .......................................... 1.0
+  mscale_all_dim .................................. 1.0
+  mtp_loss_scaling_factor ......................... 0.1
+  mtp_num_layers .................................. None
+  multi_head_latent_attention ..................... False
+  multi_latent_attention .......................... False
+  muon_momentum ................................... 0.95
+  n_shared_experts ................................ None
+  nccl_communicator_config_path ................... None
+  next_tockens .................................... 0
+  nnodes .......................................... 1
+  no_load_optim ................................... True
+  no_load_rng ..................................... True
+  no_persist_layer_norm ........................... False
+  no_save_optim ................................... True
+  no_save_rng ..................................... True
+  node_rank ....................................... 0
+  non_persistent_ckpt_type ........................ None
+  non_persistent_global_ckpt_dir .................. None
+  non_persistent_local_ckpt_algo .................. fully_parallel
+  non_persistent_local_ckpt_dir ................... None
+  non_persistent_save_interval .................... None
+  noop_layers ..................................... None
+  norm_epsilon .................................... 1e-05
+  normalization ................................... RMSNorm
+  nproc_per_node .................................. 1
+  npu_deterministic ............................... False
+  ns_steps ........................................ 5
+  num_attention_heads ............................. 40
+  num_channels .................................... 3
+  num_classes ..................................... 1000
+  num_dataset_builder_threads ..................... 1
+  num_distributed_optimizer_instances ............. 1
+  num_experts ..................................... None
+  num_layers ...................................... 40
+  num_layers_at_end_in_bf16 ....................... 1
+  num_layers_at_start_in_bf16 ..................... 1
+  num_layers_per_virtual_pipeline_stage ........... None
+  num_query_groups ................................ 1
+  num_virtual_stages_per_pipeline_rank ............ None
+  num_workers ..................................... 2
+  one_logger_async ................................ False
+  one_logger_project .............................. megatron-lm
+  one_logger_run_name ............................. None
+  onnx_safe ....................................... None
+  op_cal_tflops ................................... False
+  openai_gelu ..................................... False
+  optimization_level .............................. 2
+  optimize_send_recv_comm ......................... False
+  optimizer ....................................... adam
+  optimizer_cpu_offload ........................... False
+  optimizer_offload_fraction ...................... 1.0
+  optimizer_selection ............................. fused_adamw
+  output_bert_embeddings .......................... False
+  overlap_cpu_optimizer_d2h_h2d ................... False
+  overlap_grad_reduce ............................. False
+  overlap_p2p_comm ................................ False
+  overlap_p2p_comm_warmup_flush ................... False
+  overlap_param_gather ............................ False
+  overlap_param_gather_with_optimizer_step ........ False
+  override_opt_param_scheduler .................... False
+  padded_vocab_size ............................... None
+  param_and_grad_buffer_pad ....................... None
+  params_dtype .................................... torch.bfloat16
+  patch_dim ....................................... 16
+  per_split_data_args_path ........................ None
+  perform_initialization .......................... True
+  pin_cpu_grads ................................... True
+  pin_cpu_params .................................. True
+  pipeline_model_parallel_comm_backend ............ None
+  pipeline_model_parallel_size .................... 1
+  pipeline_model_parallel_split_rank .............. None
+  pipeline_num_transformer_layers ................. None
+  position_embedding_type ......................... rope
+  pre_tockens ..................................... 65536
+  pref_ftx ........................................ 0.0
+  pretrained_checkpoint ........................... None
+  print_expert_load ............................... False
+  prof_file ....................................... None
+  profile ......................................... False
+  profile_level ................................... level0
+  profile_ranks ................................... [0]
+  profile_record_shapes ........................... False
+  profile_save_path ............................... ./profile_dir
+  profile_stage ................................... None
+  profile_step_end ................................ 12
+  profile_step_start .............................. 10
+  profile_subgraph_seg ............................ False
+  profile_with_cpu ................................ False
+  profile_with_memory ............................. False
+  profile_with_stack .............................. False
+  q_lora_rank ..................................... None
+  qk_head_dim ..................................... 128
+  qk_layernorm .................................... False
+  qk_nope_head_dim ................................ None
+  qk_pos_emb_head_dim ............................. 64
+  qk_rope_head_dim ................................ None
+  query_in_block_prob ............................. 0.1
+  rampup_batch_size ............................... None
+  rank ............................................ 0
+  recompute_activation_function ................... False
+  recompute_activation_function_num_layers ........ None
+  recompute_granularity ........................... None
+  recompute_in_advance ............................ False
+  recompute_in_bubble ............................. False
+  recompute_method ................................ None
+  recompute_module_list ........................... None
+  recompute_modules ............................... None
+  recompute_norm .................................. False
+  recompute_norm_num_layers ....................... None
+  recompute_num_layers ............................ None
+  recompute_num_layers_skip_core_attention ........ 0
+  recompute_skip_core_attention ................... False
+  record_memory_history ........................... False
+  reduce_recompute_for_last_chunk ................. False
+  ref_model ....................................... None
+  relative_attention_max_distance ................. 128
+  relative_attention_num_buckets .................. 32
+  replication ..................................... False
+  replication_factor .............................. 2
+  replication_jump ................................ None
+  rerun_mode ...................................... disabled
+  reset_attention_mask ............................ False
+  reset_bucket_group_order ........................ False
+  reset_position_ids .............................. False
+  result_rejected_tracker_filename ................ None
+  retriever_report_topk_accuracies ................ []
+  retriever_score_scaling ......................... False
+  retriever_seq_length ............................ 256
+  retro_add_retriever ............................. False
+  retro_attention_gate ............................ 1
+  retro_cyclic_train_iters ........................ None
+  retro_encoder_attention_dropout ................. 0.1
+  retro_encoder_hidden_dropout .................... 0.1
+  retro_encoder_layers ............................ 2
+  retro_num_neighbors ............................. 2
+  retro_num_retrieved_chunks ...................... 2
+  retro_project_dir ............................... None
+  retro_verify_neighbor_count ..................... True
+  reuse_fp32_param ................................ False
+  rope_scaling_factor ............................. 8.0
+  rotary_base ..................................... 500000
+  rotary_interleaved .............................. False
+  rotary_percent .................................. 1.0
+  rotary_scaling_factor ........................... 1.0
+  rotary_seq_len_interpolation_factor ............. None
+  run_workload_inspector_server ................... False
+  s3_cache_path ................................... None
+  sample_rate ..................................... 1.0
+  save ............................................ None
+  save_interval ................................... None
+  scatter_gather_tensors_in_pipeline .............. True
+  schedules_method ................................ None
+  seed ............................................ 1234
+  seq_length ...................................... 3072
+  sequence_parallel ............................... False
+  sgd_momentum .................................... 0.9
+  short_seq_prob .................................. 0.1
+  simulated_nnodes ................................ None
+  simulated_nproc_per_node ........................ None
+  skip_train ...................................... False
+  skipped_train_samples ........................... 0
+  smart_swap ...................................... False
+  sparse_mode ..................................... 0
+  spec ............................................ None
+  split ........................................... None
+  square_alibi_mask ............................... False
+  squared_relu .................................... False
+  stage ........................................... None
+  start_weight_decay .............................. 0.0
+  straggler_ctrlr_port ............................ 65535
+  straggler_minmax_count .......................... 1
+  suggested_communication_unit_size ............... None
+  swap_attention .................................. False
+  swap_modules .................................... input_norm,self_attention,post_attention_norm
+  swap_optimizer .................................. False
+  swap_optimizer_times ............................ 16
+  swiglu .......................................... False
+  swin_backbone_type .............................. tiny
+  target_nnodes ................................... 1
+  te_rng_tracker .................................. False
+  tensor_model_parallel_size ...................... 1
+  tensorboard_dir ................................. None
+  tensorboard_log_interval ........................ 1
+  tensorboard_queue_size .......................... 1000
+  test_data_path .................................. None
+  test_mode ....................................... False
+  tiktoken_num_special_tokens ..................... 1000
+  tiktoken_pattern ................................ None
+  tiktoken_special_tokens ......................... None
+  timing_log_level ................................ 0
+  timing_log_option ............................... minmax
+  titles_data_path ................................ None
+  tokenizer_model ................................. None
+  tokenizer_name_or_path .......................... None
+  tokenizer_not_use_fast .......................... True
+  tokenizer_type .................................. NullTokenizer
+  tp_2d ........................................... False
+  tp_comm_bootstrap_backend ....................... nccl
+  tp_comm_bulk_dgrad .............................. True
+  tp_comm_bulk_wgrad .............................. True
+  tp_comm_overlap ................................. False
+  tp_comm_overlap_ag .............................. True
+  tp_comm_overlap_cfg ............................. None
+  tp_comm_overlap_rs .............................. True
+  tp_comm_overlap_rs_dgrad ........................ False
+  tp_comm_split_ag ................................ True
+  tp_comm_split_rs ................................ True
+  tp_x ............................................ 1
+  tp_y ............................................ 1
+  train_data_path ................................. None
+  train_iters ..................................... 5010
+  train_samples ................................... None
+  train_sync_interval ............................. None
+  trans_hot_expert_group_num ...................... 4
+  transformer_impl ................................ transformer_engine
+  transformer_pipeline_model_parallel_size ........ 1
+  trust_remote_code ............................... False
+  ulysses_degree_in_cp ............................ None
+  unaligned_linear ................................ False
+  untie_embeddings_and_output_weights ............. False
+  use_ascend_coc .................................. False
+  use_ascend_mc2 .................................. False
+  use_checkpoint_args ............................. False
+  use_checkpoint_opt_param_scheduler .............. False
+  use_cp_send_recv_overlap ........................ False
+  use_cpu_initialization .......................... None
+  use_custom_fsdp ................................. False
+  use_data_balance ................................ False
+  use_deter_comp .................................. False
+  use_dist_ckpt ................................... True
+  use_dist_ckpt_deprecated ........................ False
+  use_distributed_optimizer ....................... False
+  use_flash_attn .................................. False
+  use_fused_moe_token_permute_and_unpermute ....... False
+  use_fused_ring_attention_update ................. False
+  use_fused_rmsnorm ............................... True
+  use_fused_rotary_pos_emb ........................ False
+  use_fused_swiglu ................................ False
+  use_fusion_attn_v2 .............................. False
+  use_image_mbs_data_balance ...................... False
+  use_legacy_models ............................... False
+  use_mp_args_from_checkpoint_args ................ False
+  use_multiparameter_pipeline_model_parallel ...... False
+  use_one_sent_docs ............................... False
+  use_persistent_ckpt_worker ...................... False
+  use_precision_aware_optimizer ................... False
+  use_pytorch_profiler ............................ False
+  use_ring_exchange_p2p ........................... False
+  use_rope_scaling ................................ False
+  use_rotary_position_embeddings .................. False
+  use_tokenizer_model_from_checkpoint_args ........ True
+  use_torch_fsdp2 ................................. False
+  use_torch_optimizer_for_cpu_offload ............. False
+  use_tp_pp_dp_mapping ............................ False
+  use_txt_dynamic_batching ........................ False
+  use_ulysses_allgather_kv ........................ False
+  v_head_dim ...................................... 128
+  valid_data_path ................................. None
+  variable_seq_lengths ............................ False
+  virtual_optimizer ............................... None
+  virtual_pipeline_model_parallel_size ............ None
+  vision_backbone_type ............................ vit
+  vision_pretraining .............................. False
+  vision_pretraining_type ......................... classify
+  vocab_extra_ids ................................. 0
+  vocab_file ...................................... None
+  vocab_size ...................................... 0
+  wandb_exp_name .................................. 
+  wandb_project ................................... 
+  wandb_save_dir .................................. 
+  weight_decay .................................... 0.0
+  weight_decay_exclude_modules .................... []
+  weight_decay_incr_style ......................... constant
+  wgrad_deferral_limit ............................ 0
+  world_size ...................................... 1
+  yaml_cfg ........................................ None
+-------------------- end of arguments ---------------------
+[Rank 0 | Local Rank 0] 2026-05-07 13:41:35,029 INFO [megatron.core.num_microbatches_calculator:228] => setting number of microbatches to constant 1
+> building NullTokenizer tokenizer ...
+ > padded vocab (size: 1) with 127 dummy tokens (new size: 128)
+WARNING: one_logger package is required to enable e2e metrics tracking. please go to https://confluence.nvidia.com/display/MLWFO/Package+Repositories for details to install it
+[Rank 0 | Local Rank 0] 2026-05-07 13:41:35,030 WARNING [megatron.core.rerun_state_machine:239] => RerunStateMachine initialized in mode disabled
+> initializing torch distributed ...
+[W507 13:41:35.749340314 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.750286772 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.764968918 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.770863072 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.771476058 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.771984873 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.772475937 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.772914381 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.773397176 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.773891860 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.774358875 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.774825029 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.775777458 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.776248492 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.776724977 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W507 13:41:35.777220811 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+> initialized tensor model parallel with size 1
+> initialized pipeline model parallel with size 1
+> setting random seeds to 1234 ...
+> compiling dataset index builder ...
+make: Entering directory '/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/datasets'
+make: Nothing to be done for 'default'.
+make: Leaving directory '/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/datasets'
+>>> done with dataset index builder. Compilation time: 0.998 seconds
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.10it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:03<00:05,  1.88s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:05<00:04,  2.07s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:08<00:02,  2.15s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.90s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.90s/it]
+ loading release checkpoint from /train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/output_raw/iter_0001000_convert_v2
+could not find arguments in the checkpoint ...
+ checkpoint version 0
+ successfully fixed query-key-values ordering for checkpoint version 0
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+  successfully loaded checkpoint from /train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/output_raw/iter_0001000_convert_v2 [ t 1/1, p 1/1 ] at iteration 0
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/contrib/transfer_to_npu.py:182: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:335.)
+  return fn(*args, **kwargs)
+  0%|          | 0/50 [00:00<?, ?it/s][rank0]:[W507 13:43:30.471625704 compiler_depend.ts:164] Warning: Device do not support double dtype now, dtype cast replace with float. (function operator())
+  2%|▏         | 1/50 [01:57<1:35:59, 117.54s/it]  4%|▍         | 2/50 [03:44<1:29:13, 111.53s/it][rank0]:[W507 13:48:59.568737351 compiler_depend.ts:250] Warning: CAUTION: The operator 'aten::_linalg_solve_ex.result' is not currently supported on the NPU backend and will fall back to run on the CPU. This may have performance implications. (function npu_cpu_fallback)
+  6%|▌         | 3/50 [05:32<1:25:58, 109.76s/it]  8%|▊         | 4/50 [07:20<1:23:30, 108.92s/it] 10%|█         | 5/50 [09:07<1:21:21, 108.47s/it] 12%|█▏        | 6/50 [10:55<1:19:20, 108.19s/it] 14%|█▍        | 7/50 [12:43<1:17:24, 108.02s/it] 16%|█▌        | 8/50 [14:30<1:15:32, 107.92s/it] 18%|█▊        | 9/50 [16:18<1:13:41, 107.84s/it] 20%|██        | 10/50 [18:06<1:11:51, 107.78s/it] 22%|██▏       | 11/50 [19:53<1:10:02, 107.75s/it] 24%|██▍       | 12/50 [21:41<1:08:14, 107.74s/it] 26%|██▌       | 13/50 [23:29<1:06:27, 107.78s/it] 28%|██▊       | 14/50 [25:17<1:04:39, 107.75s/it] 30%|███       | 15/50 [27:04<1:02:50, 107.72s/it] 32%|███▏      | 16/50 [28:52<1:01:01, 107.69s/it] 34%|███▍      | 17/50 [30:39<59:13, 107.67s/it]   36%|███▌      | 18/50 [32:27<57:25, 107.68s/it] 38%|███▊      | 19/50 [34:15<55:38, 107.69s/it] 40%|████      | 20/50 [36:03<53:50, 107.67s/it] 42%|████▏     | 21/50 [37:50<52:02, 107.67s/it] 44%|████▍     | 22/50 [39:38<50:14, 107.65s/it] 46%|████▌     | 23/50 [41:25<48:26, 107.65s/it] 48%|████▊     | 24/50 [43:13<46:38, 107.64s/it] 50%|█████     | 25/50 [45:01<44:53, 107.72s/it] 52%|█████▏    | 26/50 [46:49<43:08, 107.86s/it] 54%|█████▍    | 27/50 [48:37<41:22, 107.95s/it] 56%|█████▌    | 28/50 [50:25<39:36, 108.01s/it] 58%|█████▊    | 29/50 [52:14<37:49, 108.07s/it] 60%|██████    | 30/50 [54:02<36:04, 108.24s/it] 62%|██████▏   | 31/50 [55:51<34:17, 108.30s/it] 64%|██████▍   | 32/50 [57:39<32:30, 108.34s/it] 66%|██████▌   | 33/50 [59:28<30:42, 108.37s/it] 68%|██████▊   | 34/50 [1:01:16<28:54, 108.43s/it] 70%|███████   | 35/50 [1:03:05<27:06, 108.43s/it] 72%|███████▏  | 36/50 [1:04:53<25:17, 108.42s/it] 74%|███████▍  | 37/50 [1:06:41<23:29, 108.43s/it] 76%|███████▌  | 38/50 [1:08:30<21:41, 108.42s/it] 78%|███████▊  | 39/50 [1:10:18<19:52, 108.43s/it] 80%|████████  | 40/50 [1:12:07<18:04, 108.42s/it] 82%|████████▏ | 41/50 [1:13:55<16:15, 108.42s/it] 84%|████████▍ | 42/50 [1:15:44<14:27, 108.42s/it] 86%|████████▌ | 43/50 [1:17:32<12:38, 108.41s/it] 88%|████████▊ | 44/50 [1:19:20<10:50, 108.40s/it] 90%|█████████ | 45/50 [1:21:09<09:01, 108.39s/it] 92%|█████████▏| 46/50 [1:22:57<07:13, 108.36s/it] 94%|█████████▍| 47/50 [1:24:45<05:25, 108.36s/it] 96%|█████████▌| 48/50 [1:26:34<03:36, 108.33s/it] 98%|█████████▊| 49/50 [1:28:22<01:48, 108.30s/it]100%|██████████| 50/50 [1:30:10<00:00, 108.25s/it]100%|██████████| 50/50 [1:30:10<00:00, 108.21s/it]
+[Rank 0 | Local Rank 0] 2026-05-07 15:14:00,477 WARNING [imageio_ffmpeg:561] => IMAGEIO FFMPEG_WRITER WARNING: input image is not divisible by macro_block_size=16, resizing from (1282, 722) to (1296, 736) to ensure video compatibility with most codecs and players. To prevent resizing, make your input image divisible by the macro_block_size or set the macro_block_size to 1 (risking incompatibility).
+Inference finished.
+Saved 1 samples to examples/wan2.1/output/infer/14b/t2v_iter/
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute

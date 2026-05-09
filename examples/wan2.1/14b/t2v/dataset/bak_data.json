@@ -1,0 +1,41 @@
+[{
+	"path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_Uo2PA3UHK4_segment_5.mp4",
+	"cap": "Video discrimination1.",
+	"num_frames": 130,
+	"fps": 30,
+	"resolution": {
+		"height": 720,
+		"width": 1280
+	}
+},
+{
+	"path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_UpY1mHS368_segment_2.mp4",
+	"cap": "Video discrimination2.",
+	"num_frames": 145,
+	"fps": 30,
+	"resolution": {
+		"height": 720,
+		"width": 1280
+	}
+},
+{
+	"path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_UqbQ9xiM6Q_segment_11.mp4",
+	"cap": "Video discrimination3.",
+	"num_frames": 170,
+	"fps": 24,
+	"resolution": {
+		"height": 720,
+		"width": 1280
+	}
+},
+{
+	"path": "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/examples/wan2.1/14b/t2v/dataset/videos/_UWbfUyDkWU_segment_23.mp4",
+	"cap": "Video discrimination4.",
+	"num_frames": 320,
+	"fps": 30,
+	"resolution": {
+		"height": 720,
+		"width": 1280
+	}
+}
+]

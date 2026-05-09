@@ -1,0 +1,1987 @@
+ATB_HOME_PATH=/opt/lib_arm/Ascend/8.5.0_release/nnal/atb/latest/atb/cxx_abi_1
+TOOLCHAIN_HOME=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/toolkit
+ASCEND_TOOLKIT_HOME=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0
+PYTHONPATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/python/site-packages:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/opp/built-in/op_impl/ai_core/tbe
+ASCEND_OPP_PATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/opp
+LD_LIBRARY_PATH=/opt/lib_arm/Ascend/8.5.0_release/nnal/atb/latest/atb/cxx_abi_1/lib:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/tools/aml/lib64:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/tools/aml/lib64/plugin:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/lib64:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/lib64/plugin/opskernel:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/lib64/plugin/nnengine:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/opp/built-in/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64
+ASCEND_AICPU_PATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0
+PATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/bin:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/compiler/ccec_compiler/bin:/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/tools/ccec_compiler/bin:/home3/bitbrain/gblu2/.local/node/bin:/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/bin:/home3/bitbrain/gblu2/miniforge3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/dls_cli_arm:/home3/bitbrain/gblu2/.local/bin:/home3/bitbrain/gblu2/bin
+ASCEND_HOME_PATH=/opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+W0428 14:37:27.871000 1274887 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/run.py:766] 
+W0428 14:37:27.871000 1274887 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/run.py:766] *****************************************
+W0428 14:37:27.871000 1274887 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/run.py:766] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0428 14:37:27.871000 1274887 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/run.py:766] *****************************************
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /opt/lib_arm/Ascend/8.5.0_release/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+No ROCm runtime is found, using ROCM_HOME='/opt/rocm'
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/contrib/transfer_to_npu.py:345: ImportWarning: 
+    *************************************************************************************************************
+    The torch.Tensor.cuda and torch.nn.Module.cuda are replaced with torch.Tensor.npu and torch.nn.Module.npu now..
+    The torch.cuda.DoubleTensor is replaced with torch.npu.FloatTensor cause the double type is not supported now..
+    The backend in torch.distributed.init_process_group set to hccl now..
+    The torch.cuda.* and torch.cuda.amp.* are replaced with torch.npu.* and torch.npu.amp.* now..
+    The device parameters have been replaced with npu in the function below:
+    torch.logspace, torch.randint, torch.hann_window, torch.rand, torch.full_like, torch.ones_like, torch.rand_like, torch.randperm, torch.arange, torch.frombuffer, torch.normal, torch._empty_per_channel_affine_quantized, torch.empty_strided, torch.empty_like, torch.scalar_tensor, torch.tril_indices, torch.bartlett_window, torch.ones, torch.sparse_coo_tensor, torch.randn, torch.kaiser_window, torch.tensor, torch.triu_indices, torch.as_tensor, torch.zeros, torch.randint_like, torch.full, torch.eye, torch._sparse_csr_tensor_unsafe, torch.empty, torch._sparse_coo_tensor_unsafe, torch.blackman_window, torch.zeros_like, torch.range, torch.sparse_csr_tensor, torch.randn_like, torch.from_file, torch._cudnn_init_dropout_state, torch._empty_affine_quantized, torch.linspace, torch.hamming_window, torch.empty_quantized, torch._pin_memory, torch.load, torch.set_default_device, torch.get_device_module, torch.sparse_compressed_tensor, torch.Tensor.new_empty, torch.Tensor.new_empty_strided, torch.Tensor.new_full, torch.Tensor.new_ones, torch.Tensor.new_tensor, torch.Tensor.new_zeros, torch.Tensor.to, torch.Tensor.pin_memory, torch.nn.Module.to, torch.nn.Module.to_empty
+    *************************************************************************************************************
+    
+  warnings.warn(msg, ImportWarning)
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch_npu/contrib/transfer_to_npu.py:276: RuntimeWarning: torch.jit.script and torch.jit.script_method will be disabled by transfer_to_npu, which currently does not support them, if you need to enable them, please do not use transfer_to_npu.
+  warnings.warn(msg, RuntimeWarning)
+[Rank 2 | Local Rank 2] 2026-04-28 14:38:51,789 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+[Rank 7 | Local Rank 7] 2026-04-28 14:38:51,789 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+[Rank 1 | Local Rank 1] 2026-04-28 14:38:51,789 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+[Rank 6 | Local Rank 6] 2026-04-28 14:38:51,789 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+[Rank 0 | Local Rank 0] 2026-04-28 14:38:51,789 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+[Rank 3 | Local Rank 3] 2026-04-28 14:38:51,792 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+[Rank 4 | Local Rank 4] 2026-04-28 14:38:51,797 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+[Rank 5 | Local Rank 5] 2026-04-28 14:38:51,804 INFO [mindspeed.megatron_adaptor:33] => start to patch features in megatron adaptor.
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Using /home5/bitbrain/gblu2/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Failed to import decord module. The reason of decord unavailable is No module named 'decord'
+Failed to import decord module. The reason of decord unavailable is No module named 'decord'
+Failed to import decord module. The reason of decord unavailable is No module named 'decord'Failed to import decord module. The reason of decord unavailable is No module named 'decord'
+
+Failed to import decord module. The reason of decord unavailable is No module named 'decord'
+Failed to import decord module. The reason of decord unavailable is No module named 'decord'
+Failed to import decord module. The reason of decord unavailable is No module named 'decord'
+Failed to import decord module. The reason of decord unavailable is No module named 'decord'
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+WARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B attempts to traverse to an disallowed directory
+WARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B attempts to traverse to an disallowed directory
+WARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B attempts to traverse to an disallowed directoryWARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B attempts to traverse to an disallowed directory
+
+WARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B attempts to traverse to an disallowed directoryWARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B attempts to traverse to an disallowed directory
+
+WARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B attempts to traverse to an disallowed directory
+[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json
+
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json
+
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json
+
+[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json
+
+
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json
+[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json[INFO] the original value of normalization is None, now changed as 40 which comes from model.json[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+
+
+
+[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json
+[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json
+
+[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json
+[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json
+
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+
+[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json
+[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json
+
+[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json
+[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json
+[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json
+[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json
+using world size: 8, data-parallel size: 8, context-parallel size: 1, hierarchical context-parallel sizes: Nonetensor-model-parallel size: 1, encoder-tensor-model-parallel size: 0, pipeline-model-parallel size: 1, encoder-pipeline-model-parallel size: 0
+WARNING: overriding default arguments for vision_pretraining:False                        with vision_pretraining:False
+Number of virtual stages per pipeline stage: None
+accumulate and all-reduce gradients in fp32 for bfloat16 data type.
+using torch.bfloat16 for parameters ...
+WARNING: one_logger package is required to enable e2e metrics tracking. please go to https://confluence.nvidia.com/display/MLWFO/Package+Repositories for details to install it
+------------------------ arguments ------------------------
+  account_for_embedding_in_pipeline_split ......... False
+  account_for_loss_in_pipeline_split .............. False
+  accumulate_allreduce_grads_in_fp32 .............. True
+  adam_beta1 ...................................... 0.9
+  adam_beta2 ...................................... 0.999
+  adam_eps ........................................ 1e-08
+  adaptive_cp_dynamic_attn_mask ................... False
+  adaptive_cp_manually_set_mask_list .............. False
+  adaptive_cp_only_reschedule ..................... False
+  adaptive_cp_without_coarse ...................... False
+  add_bias_linear ................................. True
+  add_position_embedding .......................... True
+  add_qkv_bias .................................... True
+  adlr_autoresume ................................. False
+  adlr_autoresume_interval ........................ 1000
+  ai_framework .................................... pytorch
+  alibi_diagonal_opposite ......................... False
+  alibi_fusion_attn_type .......................... None
+  align_grad_reduce ............................... True
+  align_param_gather .............................. False
+  allow_internal_format ........................... False
+  allow_tf32 ...................................... False
+  app_tag_run_name ................................ None
+  app_tag_run_version ............................. 0.0.0
+  apply_layernorm_1p .............................. False
+  apply_query_key_layer_scaling ................... False
+  apply_residual_connection_post_layernorm ........ False
+  apply_rope_fusion ............................... True
+  async_log_allreduce ............................. False
+  async_save ...................................... None
+  async_tensor_model_parallel_allreduce ........... True
+  attention_backend ............................... AttnBackend.auto
+  attention_dropout ............................... 0.1
+  attention_mask_on_cpu ........................... False
+  attention_mask_type ............................. causal
+  attention_softmax_in_fp32 ....................... False
+  auto_detect_ckpt_format ......................... False
+  auto_settings ................................... False
+  auto_settings_log_level ......................... info
+  auto_settings_ranks ............................. 8
+  auto_settings_type .............................. white
+  auto_settings_work_dir .......................... /train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master
+  automated_pipeline .............................. False
+  automated_pipeline_perf ......................... False
+  balanced_moe_experts ............................ False
+  balanced_moe_hot_expert_num ..................... 3
+  barrier_with_L1_time ............................ True
+  bert_binary_head ................................ True
+  bert_embedder_type .............................. megatron
+  bert_load ....................................... None
+  bf16 ............................................ True
+  bias_dropout_fusion ............................. True
+  bias_gelu_fusion ................................ True
+  bias_swiglu_fusion .............................. True
+  biencoder_projection_dim ........................ 0
+  biencoder_shared_query_context_model ............ False
+  block_data_path ................................. None
+  calc_ft_timeouts ................................ False
+  calculate_per_sample_loss ....................... False
+  calculate_per_token_loss ........................ False
+  calculate_square_loss ........................... False
+  calculate_token_loss ............................ False
+  check_for_large_grads ........................... False
+  check_for_nan_in_loss_and_grad .................. True
+  check_for_spiky_loss ............................ False
+  check_weight_hash_across_dp_replicas_interval ... None
+  ckpt_assume_constant_structure .................. False
+  ckpt_convert_format ............................. None
+  ckpt_convert_save ............................... None
+  ckpt_convert_update_legacy_dist_opt_format ...... False
+  ckpt_format ..................................... torch
+  ckpt_fully_parallel_load ........................ False
+  ckpt_fully_parallel_save ........................ True
+  ckpt_fully_parallel_save_deprecated ............. False
+  ckpt_step ....................................... None
+  classes_fraction ................................ 1.0
+  clip_grad ....................................... 1.0
+  clone_scatter_output_in_embedding ............... True
+  coc_fused_kernel ................................ False
+  coc_mode ........................................ -1
+  coc_parallel_num ................................ 1
+  compress_dense .................................. disable
+  config_logger_dir ............................... 
+  consumed_train_samples .......................... 0
+  consumed_valid_samples .......................... 0
+  context_parallel_algo ........................... ulysses_cp_algo
+  context_parallel_cache_interval ................. 0
+  context_parallel_kv_cache_policy ................ None
+  context_parallel_size ........................... 1
+  cp_comm_type .................................... ['p2p']
+  cp_window_size .................................. 1
+  create_attention_mask_in_dataloader ............. False
+  cross_entropy_fusion_impl ....................... native
+  cross_entropy_loss_fusion ....................... False
+  cuda_graph_scope ................................ full
+  cuda_graph_warmup_steps ......................... 3
+  curr_forward_iteration .......................... 0
+  data_args_path .................................. None
+  data_balance_sorting_algo ....................... post_global_balancing_greedy_without_pad
+  data_cache_path ................................. None
+  data_parallel_random_init ....................... False
+  data_parallel_sharding_strategy ................. no_shard
+  data_parallel_size .............................. 8
+  data_path ....................................... None
+  data_per_class_fraction ......................... 1.0
+  data_sharding ................................... True
+  dataloader_type ................................. external
+  ddp_average_in_collective ....................... False
+  ddp_bucket_size ................................. None
+  ddp_num_buckets ................................. None
+  ddp_pad_buckets_for_high_nccl_busbw ............. False
+  decoder_first_pipeline_num_layers ............... None
+  decoder_last_pipeline_num_layers ................ None
+  decoder_num_layers .............................. None
+  decoder_seq_length .............................. None
+  decoupled_lr .................................... None
+  decoupled_min_lr ................................ None
+  decrease_batch_size_if_needed ................... False
+  defer_embedding_wgrad_compute ................... False
+  deprecated_use_mcore_models ..................... False
+  deterministic_mode .............................. False
+  dino_bottleneck_size ............................ 256
+  dino_freeze_last_layer .......................... 1
+  dino_head_hidden_size ........................... 2048
+  dino_local_crops_number ......................... 10
+  dino_local_img_size ............................. 96
+  dino_norm_last_layer ............................ False
+  dino_teacher_temp ............................... 0.07
+  dino_warmup_teacher_temp ........................ 0.04
+  dino_warmup_teacher_temp_epochs ................. 30
+  disable_bf16_reduced_precision_matmul ........... False
+  disable_gloo_group .............................. False
+  disable_straggler_on_startup .................... False
+  dist_ckpt_format_deprecated ..................... None
+  dist_ckpt_strictness ............................ assume_ok_unexpected
+  dist_train ...................................... False
+  distribute_saved_activations .................... False
+  distributed_backend ............................. nccl
+  distributed_timeout_minutes ..................... 10
+  downcast_to_bf16 ................................ False
+  dpo_beta ........................................ 0.1
+  dpo_label_smoothing ............................. 0.0
+  dpo_loss_type ................................... sigmoid
+  dualpipev_dw_detach ............................. False
+  dynamic_batch_buffer_size ....................... 200
+  ema_decay ....................................... 0.9999
+  embedding_path .................................. None
+  empty_unused_memory_level ....................... 0
+  enable_backward_overlap_ag_with_matmul .......... False
+  enable_cuda_graph ............................... False
+  enable_dummy_optimizer .......................... False
+  enable_expert_placement ......................... False
+  enable_fine_grained_expert_placement ............ False
+  enable_ft_package ............................... False
+  enable_gloo_process_groups ...................... True
+  enable_one_logger ............................... True
+  enable_overlap_ag_with_matmul ................... False
+  enable_overlap_matmul_with_rs ................... False
+  enable_recompute_layers_per_pp_rank ............. False
+  encoder_dp_balance .............................. False
+  encoder_num_layers .............................. 40
+  encoder_pipeline_model_parallel_size ............ 0
+  encoder_seq_length .............................. 3072
+  encoder_tensor_model_parallel_size .............. 0
+  end_weight_decay ................................ 0.01
+  eod_mask_loss ................................... False
+  error_injection_rate ............................ 0
+  error_injection_type ............................ transient_error
+  eval_interval ................................... 10000
+  eval_iters ...................................... 10
+  evidence_data_path .............................. None
+  exit_duration_in_mins ........................... None
+  exit_interval ................................... None
+  exit_on_missing_checkpoint ...................... False
+  exit_signal_handler ............................. False
+  exp_avg_dtype ................................... torch.float32
+  exp_avg_sq_dtype ................................ torch.float32
+  expert_model_parallel_size ...................... 1
+  expert_placement_freq ........................... 50
+  expert_tensor_parallel_size ..................... 1
+  external_cuda_graph ............................. False
+  ffn_hidden_size ................................. 20480
+  fill_neg_inf .................................... False
+  fine_grained_expert_placement_thre .............. 0.08
+  finetune ........................................ False
+  first_last_layers_bf16 .......................... False
+  flash_decode .................................... False
+  fp16 ............................................ False
+  fp16_lm_cross_entropy ........................... False
+  fp32_residual_connection ........................ False
+  fp8 ............................................. None
+  fp8_amax_compute_algo ........................... most_recent
+  fp8_amax_history_len ............................ 1
+  fp8_interval .................................... 1
+  fp8_margin ...................................... 0
+  fp8_param_gather ................................ False
+  fp8_recipe ...................................... delayed
+  fp8_wgrad ....................................... True
+  fsdp2_config_path ............................... None
+  gemm_gradient_accumulation_fusion ............... False
+  global_batch_size ............................... 8
+  grad_reduce_in_bf16 ............................. False
+  gradient_accumulation_fusion .................... False
+  gradient_reduce_div_fusion ...................... True
+  group_query_attention ........................... False
+  hccl_ep_group_buffer_adaptive_factor ............ -1.0
+  hccl_group_buffer ............................... None
+  hccl_group_buffer_adaptive ...................... False
+  hccl_slice_size ................................. 10485760
+  head_lr_mult .................................... 1.0
+  hetero_encoder_mbs_scale ........................ 1
+  hetero_parallel ................................. False
+  heterogeneous_layers_config_encoded_json ........ None
+  heterogeneous_layers_config_path ................ None
+  hidden_dropout .................................. 0.1
+  hidden_size ..................................... 5120
+  hierarchical_context_parallel_sizes ............. None
+  hybrid_attention_ratio .......................... 0.0
+  hybrid_mlp_ratio ................................ 0.0
+  hybrid_override_pattern ......................... None
+  hysteresis ...................................... 2
+  ict_head_size ................................... None
+  ict_load ........................................ None
+  img_h ........................................... 224
+  img_w ........................................... 224
+  indexer_batch_size .............................. 128
+  indexer_log_interval ............................ 1000
+  inference_batch_times_seqlen_threshold .......... -1
+  inference_dynamic_batching ...................... False
+  inference_dynamic_batching_buffer_guaranteed_fraction  0.2
+  inference_dynamic_batching_buffer_overflow_factor  None
+  inference_dynamic_batching_buffer_size_gb ....... 40.0
+  inference_dynamic_batching_max_requests_override  None
+  inference_dynamic_batching_max_tokens_override .. None
+  inference_max_batch_size ........................ 8
+  inference_max_seq_length ........................ 2560
+  inference_rng_tracker ........................... False
+  init_method_std ................................. 0.02
+  init_method_xavier_uniform ...................... False
+  init_model_with_meta_device ..................... False
+  initial_loss_scale .............................. 4294967296
+  is_hybrid_model ................................. False
+  iter_per_epoch .................................. 1250
+  iterations_to_skip .............................. []
+  jit_compile ..................................... False
+  keep_fp8_transpose_cache_when_using_custom_fsdp . False
+  kv_channels ..................................... 128
+  kv_lora_rank .................................... 32
+  layerzero ....................................... False
+  layerzero_config ................................ None
+  lazy_mpu_init ................................... None
+  load ............................................ /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B
+  load_base_model ................................. None
+  local_rank ...................................... 0
+  log_interval .................................... 1
+  log_loss_scale_to_tensorboard ................... True
+  log_memory_to_tensorboard ....................... False
+  log_num_zeros_in_grad ........................... False
+  log_params_norm ................................. False
+  log_progress .................................... False
+  log_straggler ................................... False
+  log_throughput .................................. False
+  log_timers_to_tensorboard ....................... False
+  log_tps ......................................... False
+  log_validation_ppl_to_tensorboard ............... False
+  log_world_size_to_tensorboard ................... False
+  logging_level ................................... None
+  lora_alpha ...................................... 16
+  lora_apply_modules .............................. ['all']
+  lora_dropout .................................... 0.0
+  lora_mixed_training ............................. False
+  lora_r .......................................... 16
+  lora_register_forward_hook ...................... ['patch_embedding']
+  lora_target_modules ............................. ['ffn.2', 'ffn.0', 'proj_q', 'proj_k', 'proj_v', 'proj_out']
+  lora_target_parameters .......................... []
+  loss_scale ...................................... None
+  loss_scale_window ............................... 1000
+  lr .............................................. 5e-06
+  lr_decay_iters .................................. None
+  lr_decay_samples ................................ None
+  lr_decay_style .................................. constant
+  lr_mult ......................................... 1.0
+  lr_scale_modules ................................ []
+  lr_warmup_fraction .............................. None
+  lr_warmup_init .................................. 0.0
+  lr_warmup_iters ................................. 0
+  lr_warmup_samples ............................... 0
+  lr_wsd_decay_iters .............................. None
+  lr_wsd_decay_samples ............................ None
+  lr_wsd_decay_style .............................. exponential
+  main_grads_dtype ................................ torch.float32
+  main_params_dtype ............................... torch.float32
+  make_vocab_size_divisible_by .................... 128
+  mamba_head_dim .................................. 64
+  mamba_num_groups ................................ 8
+  mamba_state_dim ................................. 128
+  manual_gc ....................................... False
+  manual_gc_eval .................................. True
+  manual_gc_interval .............................. 0
+  mask_factor ..................................... 1.0
+  mask_prob ....................................... 0.15
+  mask_type ....................................... random
+  masked_softmax_fusion ........................... True
+  master_addr ..................................... 127.0.0.1
+  master_port ..................................... 29500
+  matched_adamw_rms ............................... 0.2
+  max_position_embeddings ......................... 3072
+  max_seq_len ..................................... 2048
+  max_tokens_to_oom ............................... 12000
+  mbs_data_balance_sorting_algo ................... post_mbs_balancing_greedy_without_pad
+  megatron_cp_in_bnsd ............................. False
+  memory_snapshot_path ............................ snapshot.pickle
+  merge_file ...................................... None
+  micro_batch_size ................................ 1
+  microbatch_group_size_per_vp_stage .............. None
+  min_loss_scale .................................. 1.0
+  min_lr .......................................... 5e-06
+  mm .............................................. <mindspeed_mm.configs.config.MMConfig object at 0x4001ae916290>
+  mm_data ......................................... ./examples/wan2.1/14b/t2v/feature_data.json
+  mm_model ........................................ ./examples/wan2.1/14b/t2v/pretrain_model.json
+  mm_tool ......................................... ./mindspeed_mm/tools/tools.json
+  mmap_bin_files .................................. True
+  mock_data ....................................... False
+  moe_allgather_overlap_comm ...................... False
+  moe_alltoall_overlap_comm ....................... False
+  moe_aux_loss_coeff .............................. 0.0
+  moe_enable_deepep ............................... False
+  moe_expert_capacity_factor ...................... None
+  moe_extended_tp ................................. False
+  moe_fb_overlap .................................. False
+  moe_ffn_hidden_size ............................. 20480
+  moe_grouped_gemm ................................ False
+  moe_input_jitter_eps ............................ None
+  moe_layer_freq .................................. 1
+  moe_layer_recompute ............................. False
+  moe_pad_expert_input_to_capacity ................ False
+  moe_per_layer_logging ........................... False
+  moe_permutation_async_comm ...................... False
+  moe_permute_fusion .............................. False
+  moe_router_bias_update_rate ..................... 0.001
+  moe_router_dtype ................................ None
+  moe_router_enable_expert_bias ................... False
+  moe_router_group_topk ........................... None
+  moe_router_load_balancing_type .................. aux_loss
+  moe_router_num_groups ........................... None
+  moe_router_pre_softmax .......................... False
+  moe_router_score_function ....................... softmax
+  moe_router_topk ................................. 2
+  moe_router_topk_scaling_factor .................. None
+  moe_shared_expert_intermediate_size ............. None
+  moe_shared_expert_overlap ....................... False
+  moe_token_dispatcher_type ....................... allgather
+  moe_token_drop_policy ........................... probs
+  moe_tp_extend_ep ................................ False
+  moe_unperm2_mem_optim_swap ...................... False
+  moe_use_legacy_grouped_gemm ..................... False
+  moe_use_upcycling ............................... False
+  moe_z_loss_coeff ................................ None
+  moe_zero_memory ................................. disable
+  moe_zero_memory_num_layers ...................... None
+  mrope_section ................................... None
+  mscale .......................................... 1.0
+  mscale_all_dim .................................. 1.0
+  mtp_loss_scaling_factor ......................... 0.1
+  mtp_num_layers .................................. None
+  multi_head_latent_attention ..................... False
+  multi_latent_attention .......................... False
+  muon_momentum ................................... 0.95
+  n_shared_experts ................................ None
+  nccl_communicator_config_path ................... None
+  next_tockens .................................... 0
+  nnodes .......................................... 1
+  no_load_optim ................................... True
+  no_load_rng ..................................... True
+  no_persist_layer_norm ........................... False
+  no_save_optim ................................... True
+  no_save_rng ..................................... True
+  node_rank ....................................... 0
+  non_persistent_ckpt_type ........................ None
+  non_persistent_global_ckpt_dir .................. None
+  non_persistent_local_ckpt_algo .................. fully_parallel
+  non_persistent_local_ckpt_dir ................... None
+  non_persistent_save_interval .................... None
+  noop_layers ..................................... None
+  norm_epsilon .................................... 1e-05
+  normalization ................................... RMSNorm
+  nproc_per_node .................................. 1
+  npu_deterministic ............................... False
+  ns_steps ........................................ 5
+  num_attention_heads ............................. 40
+  num_channels .................................... 3
+  num_classes ..................................... 1000
+  num_dataset_builder_threads ..................... 1
+  num_distributed_optimizer_instances ............. 1
+  num_experts ..................................... None
+  num_layers ...................................... 40
+  num_layers_at_end_in_bf16 ....................... 1
+  num_layers_at_start_in_bf16 ..................... 1
+  num_layers_per_virtual_pipeline_stage ........... None
+  num_query_groups ................................ 1
+  num_virtual_stages_per_pipeline_rank ............ None
+  num_workers ..................................... 8
+  one_logger_async ................................ False
+  one_logger_project .............................. megatron-lm
+  one_logger_run_name ............................. None
+  onnx_safe ....................................... None
+  op_cal_tflops ................................... False
+  openai_gelu ..................................... False
+  optimization_level .............................. 2
+  optimize_send_recv_comm ......................... False
+  optimizer ....................................... adam
+  optimizer_cpu_offload ........................... False
+  optimizer_offload_fraction ...................... 1.0
+  optimizer_selection ............................. fused_adamw
+  output_bert_embeddings .......................... False
+  overlap_cpu_optimizer_d2h_h2d ................... False
+  overlap_grad_reduce ............................. False
+  overlap_p2p_comm ................................ False
+  overlap_p2p_comm_warmup_flush ................... False
+  overlap_param_gather ............................ False
+  overlap_param_gather_with_optimizer_step ........ False
+  override_opt_param_scheduler .................... False
+  padded_vocab_size ............................... None
+  param_and_grad_buffer_pad ....................... None
+  params_dtype .................................... torch.bfloat16
+  patch_dim ....................................... 16
+  per_split_data_args_path ........................ None
+  perform_initialization .......................... True
+  pin_cpu_grads ................................... True
+  pin_cpu_params .................................. True
+  pipeline_model_parallel_comm_backend ............ None
+  pipeline_model_parallel_size .................... 1
+  pipeline_model_parallel_split_rank .............. None
+  pipeline_num_transformer_layers ................. None
+  position_embedding_type ......................... rope
+  pre_tockens ..................................... 65536
+  pref_ftx ........................................ 0.0
+  pretrained_checkpoint ........................... None
+  print_expert_load ............................... False
+  prof_file ....................................... None
+  profile ......................................... False
+  profile_level ................................... level0
+  profile_ranks ................................... [0]
+  profile_record_shapes ........................... False
+  profile_save_path ............................... ./profile_dir
+  profile_stage ................................... None
+  profile_step_end ................................ 12
+  profile_step_start .............................. 10
+  profile_subgraph_seg ............................ False
+  profile_with_cpu ................................ False
+  profile_with_memory ............................. False
+  profile_with_stack .............................. False
+  q_lora_rank ..................................... None
+  qk_head_dim ..................................... 128
+  qk_layernorm .................................... False
+  qk_nope_head_dim ................................ None
+  qk_pos_emb_head_dim ............................. 64
+  qk_rope_head_dim ................................ None
+  query_in_block_prob ............................. 0.1
+  rampup_batch_size ............................... None
+  rank ............................................ 0
+  recompute_activation_function ................... False
+  recompute_activation_function_num_layers ........ None
+  recompute_granularity ........................... full
+  recompute_in_advance ............................ False
+  recompute_in_bubble ............................. False
+  recompute_method ................................ block
+  recompute_module_list ........................... None
+  recompute_modules ............................... None
+  recompute_norm .................................. False
+  recompute_norm_num_layers ....................... None
+  recompute_num_layers ............................ 40
+  recompute_num_layers_skip_core_attention ........ 0
+  recompute_skip_core_attention ................... False
+  record_memory_history ........................... False
+  reduce_recompute_for_last_chunk ................. False
+  ref_model ....................................... None
+  relative_attention_max_distance ................. 128
+  relative_attention_num_buckets .................. 32
+  replication ..................................... False
+  replication_factor .............................. 2
+  replication_jump ................................ None
+  rerun_mode ...................................... disabled
+  reset_attention_mask ............................ False
+  reset_bucket_group_order ........................ False
+  reset_position_ids .............................. False
+  result_rejected_tracker_filename ................ None
+  retriever_report_topk_accuracies ................ []
+  retriever_score_scaling ......................... False
+  retriever_seq_length ............................ 256
+  retro_add_retriever ............................. False
+  retro_attention_gate ............................ 1
+  retro_cyclic_train_iters ........................ None
+  retro_encoder_attention_dropout ................. 0.1
+  retro_encoder_hidden_dropout .................... 0.1
+  retro_encoder_layers ............................ 2
+  retro_num_neighbors ............................. 2
+  retro_num_retrieved_chunks ...................... 2
+  retro_project_dir ............................... None
+  retro_verify_neighbor_count ..................... True
+  reuse_fp32_param ................................ False
+  rope_scaling_factor ............................. 8.0
+  rotary_base ..................................... 500000
+  rotary_interleaved .............................. False
+  rotary_percent .................................. 1.0
+  rotary_scaling_factor ........................... 1.0
+  rotary_seq_len_interpolation_factor ............. None
+  run_workload_inspector_server ................... False
+  s3_cache_path ................................... None
+  sample_rate ..................................... 1.0
+  save ............................................ /train28/bitbrain/permanent/gblu2/version_release/wan2.1/output-t2v
+  save_interval ................................... 10000
+  scatter_gather_tensors_in_pipeline .............. True
+  schedules_method ................................ None
+  seed ............................................ 1234
+  seq_length ...................................... 3072
+  sequence_parallel ............................... False
+  sgd_momentum .................................... 0.9
+  short_seq_prob .................................. 0.1
+  simulated_nnodes ................................ None
+  simulated_nproc_per_node ........................ None
+  skip_train ...................................... False
+  skipped_train_samples ........................... 0
+  smart_swap ...................................... False
+  sparse_mode ..................................... 0
+  spec ............................................ None
+  split ........................................... None
+  square_alibi_mask ............................... False
+  squared_relu .................................... False
+  stage ........................................... None
+  start_weight_decay .............................. 0.01
+  straggler_ctrlr_port ............................ 65535
+  straggler_minmax_count .......................... 1
+  suggested_communication_unit_size ............... None
+  swap_attention .................................. False
+  swap_modules .................................... input_norm,self_attention,post_attention_norm
+  swap_optimizer .................................. False
+  swap_optimizer_times ............................ 16
+  swiglu .......................................... False
+  swin_backbone_type .............................. tiny
+  target_nnodes ................................... 1
+  te_rng_tracker .................................. False
+  tensor_model_parallel_size ...................... 1
+  tensorboard_dir ................................. None
+  tensorboard_log_interval ........................ 1
+  tensorboard_queue_size .......................... 1000
+  test_data_path .................................. None
+  test_mode ....................................... False
+  tiktoken_num_special_tokens ..................... 1000
+  tiktoken_pattern ................................ None
+  tiktoken_special_tokens ......................... None
+  timing_log_level ................................ 0
+  timing_log_option ............................... minmax
+  titles_data_path ................................ None
+  tokenizer_model ................................. None
+  tokenizer_name_or_path .......................... None
+  tokenizer_not_use_fast .......................... True
+  tokenizer_type .................................. NullTokenizer
+  tp_2d ........................................... False
+  tp_comm_bootstrap_backend ....................... nccl
+  tp_comm_bulk_dgrad .............................. True
+  tp_comm_bulk_wgrad .............................. True
+  tp_comm_overlap ................................. False
+  tp_comm_overlap_ag .............................. True
+  tp_comm_overlap_cfg ............................. None
+  tp_comm_overlap_rs .............................. True
+  tp_comm_overlap_rs_dgrad ........................ False
+  tp_comm_split_ag ................................ True
+  tp_comm_split_rs ................................ True
+  tp_x ............................................ 1
+  tp_y ............................................ 1
+  train_data_path ................................. None
+  train_iters ..................................... 5000
+  train_samples ................................... None
+  train_sync_interval ............................. None
+  trans_hot_expert_group_num ...................... 4
+  transformer_impl ................................ transformer_engine
+  transformer_pipeline_model_parallel_size ........ 1
+  trust_remote_code ............................... False
+  ulysses_degree_in_cp ............................ None
+  unaligned_linear ................................ False
+  untie_embeddings_and_output_weights ............. False
+  use_ascend_coc .................................. False
+  use_ascend_mc2 .................................. False
+  use_checkpoint_args ............................. False
+  use_checkpoint_opt_param_scheduler .............. False
+  use_cp_send_recv_overlap ........................ False
+  use_cpu_initialization .......................... None
+  use_custom_fsdp ................................. False
+  use_data_balance ................................ False
+  use_deter_comp .................................. False
+  use_dist_ckpt ................................... False
+  use_dist_ckpt_deprecated ........................ False
+  use_distributed_optimizer ....................... True
+  use_flash_attn .................................. False
+  use_fused_moe_token_permute_and_unpermute ....... False
+  use_fused_ring_attention_update ................. False
+  use_fused_rmsnorm ............................... True
+  use_fused_rotary_pos_emb ........................ False
+  use_fused_swiglu ................................ False
+  use_fusion_attn_v2 .............................. False
+  use_image_mbs_data_balance ...................... False
+  use_legacy_models ............................... False
+  use_mp_args_from_checkpoint_args ................ False
+  use_multiparameter_pipeline_model_parallel ...... False
+  use_one_sent_docs ............................... False
+  use_persistent_ckpt_worker ...................... False
+  use_precision_aware_optimizer ................... False
+  use_pytorch_profiler ............................ False
+  use_ring_exchange_p2p ........................... False
+  use_rope_scaling ................................ False
+  use_rotary_position_embeddings .................. False
+  use_tokenizer_model_from_checkpoint_args ........ True
+  use_torch_fsdp2 ................................. False
+  use_torch_optimizer_for_cpu_offload ............. False
+  use_tp_pp_dp_mapping ............................ False
+  use_txt_dynamic_batching ........................ False
+  use_ulysses_allgather_kv ........................ False
+  v_head_dim ...................................... 128
+  valid_data_path ................................. None
+  variable_seq_lengths ............................ False
+  virtual_optimizer ............................... None
+  virtual_pipeline_model_parallel_size ............ None
+  vision_backbone_type ............................ vit
+  vision_pretraining .............................. False
+  vision_pretraining_type ......................... classify
+  vocab_extra_ids ................................. 0
+  vocab_file ...................................... None
+  vocab_size ...................................... 0
+  wandb_exp_name .................................. 
+  wandb_project ................................... 
+  wandb_save_dir .................................. 
+  weight_decay .................................... 0.01
+  weight_decay_exclude_modules .................... []
+  weight_decay_incr_style ......................... constant
+  wgrad_deferral_limit ............................ 0
+  world_size ...................................... 8
+  yaml_cfg ........................................ None
+-------------------- end of arguments ---------------------
+[Rank 0 | Local Rank 0] 2026-04-28 14:39:18,101 INFO [megatron.core.num_microbatches_calculator:228] => setting number of microbatches to constant 1
+> building NullTokenizer tokenizer ...
+ > padded vocab (size: 1) with 127 dummy tokens (new size: 128)
+[Rank 0 | Local Rank 0] 2026-04-28 14:39:18,102 WARNING [megatron.core.rerun_state_machine:239] => RerunStateMachine initialized in mode disabled
+> initializing torch distributed ...
+WARNING: [load] /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B attempts to traverse to an disallowed directory
+[INFO] the original value of num_layers is None, now changed as 40 which comes from model.json
+[INFO] the original value of num_heads is None, now changed as 40 which comes from model.json
+[INFO] the original value of normalization is None, now changed as 40 which comes from model.json
+[INFO] the original value of hidden_size is 40, now changed as 5120 which comes from model.json
+[INFO] the original value of normalization is LayerNorm, now changed as RMSNorm which comes from model.json
+[INFO] the original value of use_fused_rmsnorm is False, now changed as True which comes from model.json
+[W428 14:39:18.828890399 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:18.830138351 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:29.021402270 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:29.068228740 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:29.069532362 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:29.070638652 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:29.071720172 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:29.072330178 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:29.072860413 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:29.074558738 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:29.075124034 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:29.075748889 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:29.077803618 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:29.078812217 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:29.079782036 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+[rank0]:[W428 14:39:29.080726295 compiler_depend.ts:1060] Warning: The watchdog timeout 600000ms(which is set by init_process_group) is less than or equal to HCCL execution timeout 1836000ms! The plog may not be recorded. (function ProcessGroupHCCL)
+> initialized tensor model parallel with size 1
+> initialized pipeline model parallel with size 1
+> setting random seeds to 1234 ...
+> compiling dataset index builder ...
+make: Entering directory '/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/datasets'
+make: Nothing to be done for 'default'.
+make: Leaving directory '/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/core/datasets'
+>>> done with dataset index builder. Compilation time: 1.100 seconds
+time to initialize megatron (seconds): 38.130
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[after megatron is initialized] datetime: 2026-04-28 14:39:34 
+building SoRA model ...
+trainable params: 76,677,120 || all params: 14,365,168,704 || trainable%: 0.5337711069042242
+trainable params: 76,677,120 || all params: 14,365,168,704 || trainable%: 0.5337711069042242
+trainable params: 76,677,120 || all params: 14,365,168,704 || trainable%: 0.5337711069042242
+trainable params: 76,677,120 || all params: 14,365,168,704 || trainable%: 0.5337711069042242
+trainable params: 76,677,120 || all params: 14,365,168,704 || trainable%: 0.5337711069042242
+trainable params: 76,677,120 || all params: 14,365,168,704 || trainable%: 0.5337711069042242
+trainable params: 76,677,120 || all params: 14,365,168,704 || trainable%: 0.5337711069042242
+ > number of parameters on (tensor, pipeline) model parallel rank (0, 0): 14365168704
+trainable params: 76,677,120 || all params: 14,365,168,704 || trainable%: 0.5337711069042242
+[Rank 0 | Local Rank 0] 2026-04-28 14:40:31,059 INFO [megatron.core.distributed.distributed_data_parallel:532] => Setting up DistributedDataParallel with config DistributedDataParallelConfig(grad_reduce_in_fp32=True, overlap_grad_reduce=False, overlap_param_gather=False, align_param_gather=False, use_distributed_optimizer=True, num_distributed_optimizer_instances=1, check_for_nan_in_grad=True, check_for_large_grads=False, bucket_size=None, pad_buckets_for_high_nccl_busbw=False, average_in_collective=False, fp8_param_gather=False, use_custom_fsdp=False, data_parallel_sharding_strategy='no_shard', gradient_reduce_div_fusion=True, suggested_communication_unit_size=None, preserve_fp32_weights=True, keep_fp8_transpose_cache_when_using_custom_fsdp=False)
+[Rank 0 | Local Rank 0] 2026-04-28 14:40:31,197 INFO [megatron.core.distributed.param_and_grad_buffer:553] => Number of buckets for gradient all-reduce / reduce-scatter: 1
+Params for bucket 1 (76677120 elements, 76677120 padded size):
+	module.base_model.model.predictor.blocks.34.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.21.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.19.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.11.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.5.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.31.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.26.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.15.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.9.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.4.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.3.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.38.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.29.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.22.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.10.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.0.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.36.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.32.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.24.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.20.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.18.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.14.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.12.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.6.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.38.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.34.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.33.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.30.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.25.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.23.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.16.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.13.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.10.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.7.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.2.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.37.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.21.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.31.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.26.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.19.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.13.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.9.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.7.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.2.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.38.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.29.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.22.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.10.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.39.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.32.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.27.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.24.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.20.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.17.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.14.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.12.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.8.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.6.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.34.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.26.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.19.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.18.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.16.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.13.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.9.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.4.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.1.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.34.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.28.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.21.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.35.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.31.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.26.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.24.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.19.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.15.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.13.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.7.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.2.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.38.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.16.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.10.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.5.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.36.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.32.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.27.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.25.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.21.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.17.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.12.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.8.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.34.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.33.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.30.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.25.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.23.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.13.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.9.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.3.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.37.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.21.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.17.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.11.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.31.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.27.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.24.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.15.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.13.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.9.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.3.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.38.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.34.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.29.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.0.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.39.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.36.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.32.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.27.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.24.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.20.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.17.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.14.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.6.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.2.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.34.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.30.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.25.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.23.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.7.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.4.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.3.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.0.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.37.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.28.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.21.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.11.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.1.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.39.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.35.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.33.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.31.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.26.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.20.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.19.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.15.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.13.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.38.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.29.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.22.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.16.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.10.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.1.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.3.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.39.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.28.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.18.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.14.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.12.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.7.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.6.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.0.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.35.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.33.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.25.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.9.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.7.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.0.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.37.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.28.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.21.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.5.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.1.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.39.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.35.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.31.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.26.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.18.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.15.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.6.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.1.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.39.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.32.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.27.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.25.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.20.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.19.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.17.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.8.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.0.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.35.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.33.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.26.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.16.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.12.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.10.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.2.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.37.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.28.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.21.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.17.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.11.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.5.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.35.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.34.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.26.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.18.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.13.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.6.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.4.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.2.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.38.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.29.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.22.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.36.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.32.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.27.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.25.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.20.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.19.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.14.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.8.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.6.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.35.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.30.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.23.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.15.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.13.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.4.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.34.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.29.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.17.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.13.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.39.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.36.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.34.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.27.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.24.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.20.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.18.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.4.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.2.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.29.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.22.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.10.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.5.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.27.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.17.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.16.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.14.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.12.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.6.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.26.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.38.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.35.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.33.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.19.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.9.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.7.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.4.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.28.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.11.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.35.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.31.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.27.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.24.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.15.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.12.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.6.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.4.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.29.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.22.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.10.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.5.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.34.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.28.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.25.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.21.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.17.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.14.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.3.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.35.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.33.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.30.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.26.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.19.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.15.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.12.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.9.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.7.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.2.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.37.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.28.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.21.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.11.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.5.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.35.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.20.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.18.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.15.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.12.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.9.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.4.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.38.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.30.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.23.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.10.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.5.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.39.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.36.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.32.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.28.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.25.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.21.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.14.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.6.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.3.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.30.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.15.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.2.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.28.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.11.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.5.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.39.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.35.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.27.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.24.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.20.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.9.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.4.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.29.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.22.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.10.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.1.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.25.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.39.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.36.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.34.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.17.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.14.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.12.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.8.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.8.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.6.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.30.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.23.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.19.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.16.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.9.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.7.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.0.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.0.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.29.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.22.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.11.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.1.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.39.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.36.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.31.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.27.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.24.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.20.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.18.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.9.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.6.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.2.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.38.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.29.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.10.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.5.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.1.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.36.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.28.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.8.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.0.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.35.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.33.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.31.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.26.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.23.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.19.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.15.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.9.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.7.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.0.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.37.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.29.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.22.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.18.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.13.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.1.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.36.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.31.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.24.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.20.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.15.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.9.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.6.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.2.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.0.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.38.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.30.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.22.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.16.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.5.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.37.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.28.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.21.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.12.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.8.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.3.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.0.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.38.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.30.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.12.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.9.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.37.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.22.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.11.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.32.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.27.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.17.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.15.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.8.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.7.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.32.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.30.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.22.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.16.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.2.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.39.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.36.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.34.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.25.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.21.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.17.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.5.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.3.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.0.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.33.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.30.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.26.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.23.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.19.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.15.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.13.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.12.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.29.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.22.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.39.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.31.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.27.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.24.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.18.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.14.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.9.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.6.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.4.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.39.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.36.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.34.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.25.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.17.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.12.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.5.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.0.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.38.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.35.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.30.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.26.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.23.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.19.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.15.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.13.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.2.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.37.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.29.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.22.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.11.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.5.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.36.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.31.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.20.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.12.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.8.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.3.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.30.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.23.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.16.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.10.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.4.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.34.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.28.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.25.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.21.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.11.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.7.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.4.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.26.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.35.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.33.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.31.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.19.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.7.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.3.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.2.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.37.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.17.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.11.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.36.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.34.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.31.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.27.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.20.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.18.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.14.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.8.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.6.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.34.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.30.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.23.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.16.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.10.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.1.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.36.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.32.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.25.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.21.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.35.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.31.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.26.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.23.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.13.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.7.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.37.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.22.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.17.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.11.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.5.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.1.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.39.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.32.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.27.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.24.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.20.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.18.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.12.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.9.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.0.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.0.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.23.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.25.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.37.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.33.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.32.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.28.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.21.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.14.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.11.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.8.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.3.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.35.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.26.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.23.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.15.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.7.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.38.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.29.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.22.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.16.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.1.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.24.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.39.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.32.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.27.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.18.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.14.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.13.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.8.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.2.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.30.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.23.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.16.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.10.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.37.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.28.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.25.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.17.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.14.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.12.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.8.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.5.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.3.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.0.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.35.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.33.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.31.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.19.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.4.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.37.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.16.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.36.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.33.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.27.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.20.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.18.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.14.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.8.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.6.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.2.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.0.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.30.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.23.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.19.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.16.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.33.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.32.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.28.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.21.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.17.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.14.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.7.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.6.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.33.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.31.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.26.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.24.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.19.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.15.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.12.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.29.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.37.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.16.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.11.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.20.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.18.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.14.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.8.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.38.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.18.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.25.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.37.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.32.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.28.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.21.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.14.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.8.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.5.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.31.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.26.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.24.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.20.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.12.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.4.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.3.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.1.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.37.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.29.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.22.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.17.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.11.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.5.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.39.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.32.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.27.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.20.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.18.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.12.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.3.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.3.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.38.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.16.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.10.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.1.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.37.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.32.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.28.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.25.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.17.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.14.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.11.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.7.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.38.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.35.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.34.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.19.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.13.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.7.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.4.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.2.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.38.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.29.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.22.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.10.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.24.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.36.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.39.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.32.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.27.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.20.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.18.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.6.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.23.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.13.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.4.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.1.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.34.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.33.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.21.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.17.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.11.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.8.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.3.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.38.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.35.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.26.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.19.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.15.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.7.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.4.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.2.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.38.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.29.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.22.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.16.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.10.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.5.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.1.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.36.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.39.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.33.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.24.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.18.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.13.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.2.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.0.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.30.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.23.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.16.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.10.self_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.32.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.28.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.21.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.11.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.7.ffn.0.lora_A.default.weight
+	module.base_model.model.predictor.blocks.5.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.3.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.3.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.1.self_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.33.cross_attn.proj_v.lora_A.default.weight
+	module.base_model.model.predictor.blocks.31.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.26.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.24.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.20.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.9.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.4.cross_attn.proj_q.lora_A.default.weight
+	module.base_model.model.predictor.blocks.29.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.22.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.16.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.10.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.1.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.25.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.36.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.33.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.32.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.14.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.8.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.6.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.2.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.0.cross_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.30.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.23.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.9.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.25.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.37.self_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.28.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.13.ffn.2.lora_B.default.weight
+	module.base_model.model.predictor.blocks.3.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.1.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.33.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.31.self_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.24.self_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.19.ffn.0.lora_B.default.weight
+	module.base_model.model.predictor.blocks.15.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.9.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.11.self_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.1.cross_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.27.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.39.cross_attn.proj_k.lora_B.default.weight
+	module.base_model.model.predictor.blocks.36.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.34.cross_attn.proj_out.lora_A.default.weight
+	module.base_model.model.predictor.blocks.24.ffn.2.lora_A.default.weight
+	module.base_model.model.predictor.blocks.18.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.13.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.8.cross_attn.proj_v.lora_B.default.weight
+	module.base_model.model.predictor.blocks.6.self_attn.proj_out.lora_B.default.weight
+	module.base_model.model.predictor.blocks.30.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.23.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.15.cross_attn.proj_k.lora_A.default.weight
+	module.base_model.model.predictor.blocks.10.self_attn.proj_q.lora_B.default.weight
+	module.base_model.model.predictor.blocks.4.cross_attn.proj_out.lora_B.default.weight
+[Rank 0 | Local Rank 0] 2026-04-28 14:40:31,327 INFO [megatron.core.optimizer:532] => Setting up optimizer with config OptimizerConfig(optimizer='adam', lr=5e-06, min_lr=5e-06, decoupled_lr=None, decoupled_min_lr=None, weight_decay=0.01, fp16=False, bf16=True, params_dtype=torch.bfloat16, use_precision_aware_optimizer=False, main_grads_dtype=torch.float32, main_params_dtype=torch.float32, exp_avg_dtype=torch.float32, exp_avg_sq_dtype=torch.float32, loss_scale=None, initial_loss_scale=4294967296, min_loss_scale=1.0, loss_scale_window=1000, hysteresis=2, adam_beta1=0.9, adam_beta2=0.999, adam_eps=1e-08, sgd_momentum=0.9, use_distributed_optimizer=True, overlap_param_gather_with_optimizer_step=False, optimizer_cpu_offload=False, optimizer_offload_fraction=1.0, use_torch_optimizer_for_cpu_offload=False, overlap_cpu_optimizer_d2h_h2d=False, pin_cpu_grads=True, pin_cpu_params=True, clip_grad=1.0, log_num_zeros_in_grad=False, barrier_with_L1_time=True, timers=<megatron.core.timers.Timers object at 0x4001aec70af0>, config_logger_dir='')
+[Rank 0 | Local Rank 0] 2026-04-28 14:40:31,391 INFO [megatron.core.optimizer_param_scheduler:532] => > learning rate decay style: constant
+WARNING: could not find the metadata file /train28/bitbrain/permanent/gblu2/version_release/wan2.1/Wan2.1-T2V-14B/latest_checkpointed_iteration.txt
+    will not load any checkpoints and will start from random
+(min, max) time across ranks (ms):
+    load-checkpoint ................................: (14.90, 15.32)
+[after model, optimizer, and learning rate scheduler are built] datetime: 2026-04-28 14:40:34 
+> building train, validation, and test datasets ...
+ > datasets target sizes (minimum size):
+    train:      40000
+    validation: 80
+    test:       80
+[rank6]: Traceback (most recent call last):
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 183, in <module>
+[rank6]:     pretrain(
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 263, in pretrain
+[rank6]:     build_train_valid_test_data_iterators(train_valid_test_dataset_provider)
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2413, in build_train_valid_test_data_iterators
+[rank6]:     build_train_valid_test_data_loaders(
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2374, in build_train_valid_test_data_loaders
+[rank6]:     train_ds, valid_ds, test_ds = build_train_valid_test_datasets(
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2344, in build_train_valid_test_datasets
+[rank6]:     return build_train_valid_test_datasets_provider(train_valid_test_num_samples)
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 160, in train_valid_test_datasets_provider
+[rank6]:     train_dataset = build_mm_dataset(data_config.dataset_param)
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/__init__.py", line 59, in build_mm_dataset
+[rank6]:     return FeatureDataset(basic_param)
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/feature_dataset.py", line 40, in __init__
+[rank6]:     super().__init__(**basic_param)
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/mm_base_dataset.py", line 33, in __init__
+[rank6]:     self.data_samples = self.get_data(self.data_path, return_type=return_type)
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 79, in __call__
+[rank6]:     return self.get_datasamples(data_path, return_type=return_type)
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 100, in get_datasamples
+[rank6]:     return orjson_load(data_path)
+[rank6]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 942, in orjson_load
+[rank6]:     with open(data_path, 'rb') as file:
+[rank6]: FileNotFoundError: [Errno 2] No such file or directory: './sora_features/data.jsonl'
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 183, in <module>
+[rank3]:     pretrain(
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 263, in pretrain
+[rank3]:     build_train_valid_test_data_iterators(train_valid_test_dataset_provider)
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2413, in build_train_valid_test_data_iterators
+[rank3]:     build_train_valid_test_data_loaders(
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2374, in build_train_valid_test_data_loaders
+[rank3]:     train_ds, valid_ds, test_ds = build_train_valid_test_datasets(
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2344, in build_train_valid_test_datasets
+[rank3]:     return build_train_valid_test_datasets_provider(train_valid_test_num_samples)
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 160, in train_valid_test_datasets_provider
+[rank3]:     train_dataset = build_mm_dataset(data_config.dataset_param)
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/__init__.py", line 59, in build_mm_dataset
+[rank3]:     return FeatureDataset(basic_param)
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/feature_dataset.py", line 40, in __init__
+[rank3]:     super().__init__(**basic_param)
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/mm_base_dataset.py", line 33, in __init__
+[rank3]:     self.data_samples = self.get_data(self.data_path, return_type=return_type)
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 79, in __call__
+[rank3]:     return self.get_datasamples(data_path, return_type=return_type)
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 100, in get_datasamples
+[rank3]:     return orjson_load(data_path)
+[rank3]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 942, in orjson_load
+[rank3]:     with open(data_path, 'rb') as file:
+[rank3]: FileNotFoundError: [Errno 2] No such file or directory: './sora_features/data.jsonl'
+[rank7]: Traceback (most recent call last):
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 183, in <module>
+[rank7]:     pretrain(
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 263, in pretrain
+[rank7]:     build_train_valid_test_data_iterators(train_valid_test_dataset_provider)
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2413, in build_train_valid_test_data_iterators
+[rank7]:     build_train_valid_test_data_loaders(
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2374, in build_train_valid_test_data_loaders
+[rank7]:     train_ds, valid_ds, test_ds = build_train_valid_test_datasets(
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2344, in build_train_valid_test_datasets
+[rank7]:     return build_train_valid_test_datasets_provider(train_valid_test_num_samples)
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 160, in train_valid_test_datasets_provider
+[rank7]:     train_dataset = build_mm_dataset(data_config.dataset_param)
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/__init__.py", line 59, in build_mm_dataset
+[rank7]:     return FeatureDataset(basic_param)
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/feature_dataset.py", line 40, in __init__
+[rank7]:     super().__init__(**basic_param)
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/mm_base_dataset.py", line 33, in __init__
+[rank7]:     self.data_samples = self.get_data(self.data_path, return_type=return_type)
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 79, in __call__
+[rank7]:     return self.get_datasamples(data_path, return_type=return_type)
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 100, in get_datasamples
+[rank7]:     return orjson_load(data_path)
+[rank7]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 942, in orjson_load
+[rank7]:     with open(data_path, 'rb') as file:
+[rank7]: FileNotFoundError: [Errno 2] No such file or directory: './sora_features/data.jsonl'
+[rank5]: Traceback (most recent call last):
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 183, in <module>
+[rank5]:     pretrain(
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 263, in pretrain
+[rank5]:     build_train_valid_test_data_iterators(train_valid_test_dataset_provider)
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2413, in build_train_valid_test_data_iterators
+[rank5]:     build_train_valid_test_data_loaders(
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2374, in build_train_valid_test_data_loaders
+[rank5]:     train_ds, valid_ds, test_ds = build_train_valid_test_datasets(
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2344, in build_train_valid_test_datasets
+[rank5]:     return build_train_valid_test_datasets_provider(train_valid_test_num_samples)
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 160, in train_valid_test_datasets_provider
+[rank5]:     train_dataset = build_mm_dataset(data_config.dataset_param)
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/__init__.py", line 59, in build_mm_dataset
+[rank5]:     return FeatureDataset(basic_param)
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/feature_dataset.py", line 40, in __init__
+[rank5]:     super().__init__(**basic_param)
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/mm_base_dataset.py", line 33, in __init__
+[rank5]:     self.data_samples = self.get_data(self.data_path, return_type=return_type)
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 79, in __call__
+[rank5]:     return self.get_datasamples(data_path, return_type=return_type)
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 100, in get_datasamples
+[rank5]:     return orjson_load(data_path)
+[rank5]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 942, in orjson_load
+[rank5]:     with open(data_path, 'rb') as file:
+[rank5]: FileNotFoundError: [Errno 2] No such file or directory: './sora_features/data.jsonl'
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 183, in <module>
+[rank1]:     pretrain(
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 263, in pretrain
+[rank1]:     build_train_valid_test_data_iterators(train_valid_test_dataset_provider)
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2413, in build_train_valid_test_data_iterators
+[rank1]:     build_train_valid_test_data_loaders(
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2374, in build_train_valid_test_data_loaders
+[rank1]:     train_ds, valid_ds, test_ds = build_train_valid_test_datasets(
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2344, in build_train_valid_test_datasets
+[rank1]:     return build_train_valid_test_datasets_provider(train_valid_test_num_samples)
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 160, in train_valid_test_datasets_provider
+[rank1]:     train_dataset = build_mm_dataset(data_config.dataset_param)
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/__init__.py", line 59, in build_mm_dataset
+[rank1]:     return FeatureDataset(basic_param)
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/feature_dataset.py", line 40, in __init__
+[rank1]:     super().__init__(**basic_param)
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/mm_base_dataset.py", line 33, in __init__
+[rank1]:     self.data_samples = self.get_data(self.data_path, return_type=return_type)
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 79, in __call__
+[rank1]:     return self.get_datasamples(data_path, return_type=return_type)
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 100, in get_datasamples
+[rank1]:     return orjson_load(data_path)
+[rank1]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 942, in orjson_load
+[rank1]:     with open(data_path, 'rb') as file:
+[rank1]: FileNotFoundError: [Errno 2] No such file or directory: './sora_features/data.jsonl'
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 183, in <module>
+[rank0]:     pretrain(
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 263, in pretrain
+[rank0]:     build_train_valid_test_data_iterators(train_valid_test_dataset_provider)
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2413, in build_train_valid_test_data_iterators
+[rank0]:     build_train_valid_test_data_loaders(
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2374, in build_train_valid_test_data_loaders
+[rank0]:     train_ds, valid_ds, test_ds = build_train_valid_test_datasets(
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2344, in build_train_valid_test_datasets
+[rank0]:     return build_train_valid_test_datasets_provider(train_valid_test_num_samples)
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 160, in train_valid_test_datasets_provider
+[rank0]:     train_dataset = build_mm_dataset(data_config.dataset_param)
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/__init__.py", line 59, in build_mm_dataset
+[rank0]:     return FeatureDataset(basic_param)
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/feature_dataset.py", line 40, in __init__
+[rank0]:     super().__init__(**basic_param)
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/mm_base_dataset.py", line 33, in __init__
+[rank0]:     self.data_samples = self.get_data(self.data_path, return_type=return_type)
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 79, in __call__
+[rank0]:     return self.get_datasamples(data_path, return_type=return_type)
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 100, in get_datasamples
+[rank0]:     return orjson_load(data_path)
+[rank0]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 942, in orjson_load
+[rank0]:     with open(data_path, 'rb') as file:
+[rank0]: FileNotFoundError: [Errno 2] No such file or directory: './sora_features/data.jsonl'
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 183, in <module>
+[rank4]:     pretrain(
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 263, in pretrain
+[rank4]:     build_train_valid_test_data_iterators(train_valid_test_dataset_provider)
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2413, in build_train_valid_test_data_iterators
+[rank4]:     build_train_valid_test_data_loaders(
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2374, in build_train_valid_test_data_loaders
+[rank4]:     train_ds, valid_ds, test_ds = build_train_valid_test_datasets(
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2344, in build_train_valid_test_datasets
+[rank4]:     return build_train_valid_test_datasets_provider(train_valid_test_num_samples)
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 160, in train_valid_test_datasets_provider
+[rank4]:     train_dataset = build_mm_dataset(data_config.dataset_param)
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/__init__.py", line 59, in build_mm_dataset
+[rank4]:     return FeatureDataset(basic_param)
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/feature_dataset.py", line 40, in __init__
+[rank4]:     super().__init__(**basic_param)
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/mm_base_dataset.py", line 33, in __init__
+[rank4]:     self.data_samples = self.get_data(self.data_path, return_type=return_type)
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 79, in __call__
+[rank4]:     return self.get_datasamples(data_path, return_type=return_type)
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 100, in get_datasamples
+[rank4]:     return orjson_load(data_path)
+[rank4]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 942, in orjson_load
+[rank4]:     with open(data_path, 'rb') as file:
+[rank4]: FileNotFoundError: [Errno 2] No such file or directory: './sora_features/data.jsonl'
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 183, in <module>
+[rank2]:     pretrain(
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/training.py", line 263, in pretrain
+[rank2]:     build_train_valid_test_data_iterators(train_valid_test_dataset_provider)
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2413, in build_train_valid_test_data_iterators
+[rank2]:     build_train_valid_test_data_loaders(
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2374, in build_train_valid_test_data_loaders
+[rank2]:     train_ds, valid_ds, test_ds = build_train_valid_test_datasets(
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/megatron/training/training.py", line 2344, in build_train_valid_test_datasets
+[rank2]:     return build_train_valid_test_datasets_provider(train_valid_test_num_samples)
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/pretrain_sora.py", line 160, in train_valid_test_datasets_provider
+[rank2]:     train_dataset = build_mm_dataset(data_config.dataset_param)
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/__init__.py", line 59, in build_mm_dataset
+[rank2]:     return FeatureDataset(basic_param)
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/feature_dataset.py", line 40, in __init__
+[rank2]:     super().__init__(**basic_param)
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/datasets/mm_base_dataset.py", line 33, in __init__
+[rank2]:     self.data_samples = self.get_data(self.data_path, return_type=return_type)
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 79, in __call__
+[rank2]:     return self.get_datasamples(data_path, return_type=return_type)
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 100, in get_datasamples
+[rank2]:     return orjson_load(data_path)
+[rank2]:   File "/train28/bitbrain/permanent/gblu2/version_release/wan2.1/MindSpeed-MM-master/mindspeed_mm/data/data_utils/utils.py", line 942, in orjson_load
+[rank2]:     with open(data_path, 'rb') as file:
+[rank2]: FileNotFoundError: [Errno 2] No such file or directory: './sora_features/data.jsonl'
+[ERROR] 2026-04-28-14:40:38 (PID:1289324, Device:0, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+[ERROR] 2026-04-28-14:40:38 (PID:1289332, Device:4, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+[ERROR] 2026-04-28-14:40:38 (PID:1289338, Device:6, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+[ERROR] 2026-04-28-14:40:38 (PID:1289340, Device:7, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+[ERROR] 2026-04-28-14:40:38 (PID:1289327, Device:2, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+[ERROR] 2026-04-28-14:40:38 (PID:1289331, Device:3, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+[ERROR] 2026-04-28-14:40:38 (PID:1289325, Device:1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+[ERROR] 2026-04-28-14:40:38 (PID:1289337, Device:5, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+W0428 14:40:42.416000 1274887 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 1289325 closing signal SIGTERM
+W0428 14:40:42.419000 1274887 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 1289327 closing signal SIGTERM
+W0428 14:40:42.420000 1274887 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 1289331 closing signal SIGTERM
+W0428 14:40:42.420000 1274887 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 1289332 closing signal SIGTERM
+W0428 14:40:42.421000 1274887 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 1289337 closing signal SIGTERM
+W0428 14:40:42.421000 1274887 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 1289338 closing signal SIGTERM
+W0428 14:40:42.421000 1274887 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 1289340 closing signal SIGTERM
+E0428 14:40:44.754000 1274887 /home5/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 0 (pid: 1289324) of binary: /home3/bitbrain/gblu2/miniforge3/envs/wan2.1/bin/python3.1
+Traceback (most recent call last):
+  File "/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+  File "/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
+    return f(*args, **kwargs)
+  File "/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/run.py", line 892, in main
+    run(args)
+  File "/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/run.py", line 883, in run
+    elastic_launch(
+  File "/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 139, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home3/bitbrain/gblu2/miniforge3/envs/wan2.1/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 270, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+pretrain_sora.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-04-28_14:40:42
+  host      : dlp2-24-206
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 1289324)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+[ERROR] 2026-04-28-14:40:44 (PID:1274887, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+find: ‘/train28/bitbrain/permanent/gblu2/version_release/wan2.1/output-t2v’: No such file or directory
+find: ‘/train28/bitbrain/permanent/gblu2/version_release/wan2.1/output-t2v’: No such file or directory
+awk: cmd. line:1: BEGIN{printf "%.3f\n", 8*1000/}
+awk: cmd. line:1:                               ^ syntax error
+Elapsed Time Per iteration: , Average Samples per Second: 
